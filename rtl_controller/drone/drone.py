@@ -12,9 +12,14 @@ import time
 # initial_gains = {'kp_roll': 0.006, 'ki_roll': 0.0, 'kd_roll': 0.0001, 
 #                  'kp_pitch': 0.006, 'ki_pitch': 0.0, 'kd_pitch': 0.0001, 
 #                  'kp_yaw': 0.003, 'ki_yaw': 0.0, 'kd_yaw': 0.0}
-initial_gains = {'kp_roll': 0.0, 'ki_roll': 0.0, 'kd_roll': 0.0, 
-                 'kp_pitch': 0.0, 'ki_pitch': 0.0, 'kd_pitch': 0.0, 
-                 'kp_yaw': 0.0, 'ki_yaw': 0.0, 'kd_yaw': 0.0}
+# Real units: kp = throttle/deg, ki = throttle/(deg*s), kd = throttle/(deg/s).
+# The older gains above were written straight to the registers and are not in these units.
+# Starting point from simulation, to be tuned on the real drone.
+initial_gains = {'kp_roll': 0.012, 'ki_roll': 0.056, 'kd_roll': 0.0025, 
+                 'kp_pitch': 0.012, 'ki_pitch': 0.056, 'kd_pitch': 0.0025, 
+                 'kp_yaw': 0.006, 'ki_yaw': 0.0, 'kd_yaw': 0.0053}
+
+settle_time:float = 3.0 # seconds at idle after start, for the attitude estimate to converge
 
 
 throttle_idle:float = 0.2 # the minumum throttle needed to apply to the four motors for them all to spin up, but not provide lift (idling on the ground). 
@@ -22,13 +27,14 @@ throttle_max:float = 0.8 # Max throttle that can be applied by user
 throttle_range:float = throttle_max - throttle_idle
 
 class Drone:
-    def __init__(self, tune_motor=True):
+    def __init__(self, tune_motor=False):
         self.flc = FlightController()
         self.logger = logging.getLogger()
         self.input_throttle: float = 0.0
         self.input_pitch: float = 0.0
         self.input_roll: float = 0.0
         self.input_yaw: float = 0.0
+        self.settled: bool = False # throttle is held at idle until True
         
         self.init_sensors()
         self.logger.info("Setting initial PID gains...")
@@ -64,6 +70,8 @@ class Drone:
         self.flc.set_setpoints(self.input_roll, self.input_pitch, self.input_yaw)
     
     def get_throttle(self):
+        if not self.settled:
+            return throttle_idle
         return throttle_idle + (throttle_range * self.input_throttle)
     
     def set_throttle(self):
@@ -81,6 +89,14 @@ class Drone:
         self.set_setpoints()
         self.set_throttle()
         self.flc.start()
+        
+        # The attitude estimate only starts now. Wait for it to converge, then reset the PID so that
+        # it holds the real heading and starts with empty integrators.
+        self.logger.info("Keep the drone still, attitude estimate is converging...")
+        time.sleep(settle_time)
+        self.flc.reset_pid_states()
+        self.settled = True
+        self.set_throttle()
         self.logger.info("Running...")
 
     def stop(self):

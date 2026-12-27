@@ -111,6 +111,9 @@ architecture rtl of control_manager is
     -- Reg 5-7: Setpoints (Roll, Pitch, Yaw)
     -- Reg 8-16: PID Gains (Roll, Pitch, Yaw)
     -- Reg 17: Reset States Flag
+    -- Reg 27 (read-only): design version. Python uses it to scale the PID gains.
+    --   0 = PID block assumes 100 Hz (older bitstreams), 1 = PID block uses the real 1125 Hz
+    constant DESIGN_VERSION : std_logic_vector(31 downto 0) := x"00000001";
     type reg_array_t is array (0 to 17) of std_logic_vector(31 downto 0);
     signal slv_reg : reg_array_t := (others => (others => '0'));
 
@@ -218,6 +221,8 @@ begin
                         axi_rdata <= motor_4;
                     elsif loc_addr = 26 then
                         axi_rdata <= dt;
+                    elsif loc_addr = 27 then
+                        axi_rdata <= DESIGN_VERSION;
                     else
                         axi_rdata <= (others => '0');
                     end if;

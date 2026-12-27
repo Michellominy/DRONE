@@ -40,6 +40,10 @@ class FlightController:
     REG_MOTOR_3      = 0x60 # Reg 24
     REG_MOTOR_4      = 0x64 # Reg 25
     REG_DT           = 0x68 # Reg 26
+    REG_VERSION      = 0x6C # Reg 27: 0 = PID block assumes 100 Hz, 1 = PID block uses the real rate
+
+    # Rate at which the PID really runs (IMU output data rate)
+    PID_RATE_HZ = 1125.0
 
     # State Constants
     STATE_IDLE    = 0
@@ -53,6 +57,14 @@ class FlightController:
         ol = Overlay(overlay_path)
         self.control = ol.flight_controller.control_manager_0
         print("Overlay Loaded")
+        
+        # Gains are given in real units (ki per second, kd per deg/s). Older bitstreams compute
+        # the I and D terms as if they ran at 100 Hz, so compensate when talking to one of them.
+        rate_error = 1.0 if self.control.read(self.REG_VERSION) == 1 else self.PID_RATE_HZ / 100.0
+        self.ki_scale = 1.0 / rate_error
+        self.kd_scale = rate_error
+        print(f"PID gain scaling: ki x{self.ki_scale:.4f}, kd x{self.kd_scale:.4f}")
+        
         self.set_state(self.STATE_IDLE)
         self.set_throttles(0.0, 0.0, 0.0, 0.0)
 
@@ -99,18 +111,18 @@ class FlightController:
 
     def set_pid_roll(self, kp, ki, kd):
         self.write_float(self.REG_KP_ROLL, kp)
-        self.write_float(self.REG_KI_ROLL, ki)
-        self.write_float(self.REG_KD_ROLL, kd)
+        self.write_float(self.REG_KI_ROLL, ki * self.ki_scale)
+        self.write_float(self.REG_KD_ROLL, kd * self.kd_scale)
     
     def set_pid_pitch(self, kp, ki, kd):
         self.write_float(self.REG_KP_PITCH, kp)
-        self.write_float(self.REG_KI_PITCH, ki)
-        self.write_float(self.REG_KD_PITCH, kd)
+        self.write_float(self.REG_KI_PITCH, ki * self.ki_scale)
+        self.write_float(self.REG_KD_PITCH, kd * self.kd_scale)
     
     def set_pid_yaw(self, kp, ki, kd):
         self.write_float(self.REG_KP_YAW, kp)
-        self.write_float(self.REG_KI_YAW, ki)
-        self.write_float(self.REG_KD_YAW, kd)
+        self.write_float(self.REG_KI_YAW, ki * self.ki_scale)
+        self.write_float(self.REG_KD_YAW, kd * self.kd_scale)
     
     def reset_pid_states(self):
         """Pulses the manual reset register"""

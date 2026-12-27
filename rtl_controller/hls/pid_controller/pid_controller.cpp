@@ -7,6 +7,10 @@
 typedef ap_fixed<32, 16> q16_t;
 typedef ap_axiu<128,0,0,0> axis_128_t;
 
+// PID update rate = ICM-20948 output data rate (gyro/accel SMPLRT_DIV = 0 in imu.vhd).
+// Must be changed together with the sample rate divider in imu.vhd.
+const double PID_RATE_HZ = 1125.0;
+
 struct PID_State {
     q16_t integral;
     q16_t prev_error;
@@ -35,8 +39,8 @@ inline q16_t compute_pid(q16_t current, q16_t setpoint,
         error = wrap_180(error);
     }
 
-    // Fixed dt of 0.01 seconds (100 Hz)
-    q16_t dt = 0.01;
+    // Time between two IMU samples
+    q16_t dt = 1.0 / PID_RATE_HZ;
     
     // Calculate raw tentative integral
     q16_t tentative_integral = state.integral + (error * dt);
@@ -51,8 +55,13 @@ inline q16_t compute_pid(q16_t current, q16_t setpoint,
         state.integral = tentative_integral;
     }
     
-    q16_t dt_inv = 100.0;
-    q16_t derivative = (error - state.prev_error) * dt_inv;
+    q16_t dt_inv = PID_RATE_HZ;
+    q16_t error_delta = error - state.prev_error;
+    if (is_yaw) {
+        // A +/-180 crossing is a 360 degree jump and would overflow the derivative
+        error_delta = wrap_180(error_delta);
+    }
+    q16_t derivative = error_delta * dt_inv;
     
     state.prev_error = error;
     
@@ -144,13 +153,13 @@ void pid_controller(
         q16_t correction_roll = compute_pid(
             current_roll, setpoint_roll, 
             kp_roll, ki_roll, kd_roll, 
-            state_roll, -10.0, 10.0, -0.3, 0.3, false
+            state_roll, -2.0, 2.0, -0.3, 0.3, false
         );
         
         q16_t correction_pitch = compute_pid(
             current_pitch, setpoint_pitch, 
             kp_pitch, ki_pitch, kd_pitch, 
-            state_pitch,  -10.0, 10.0, -0.3, 0.3, false
+            state_pitch,  -2.0, 2.0, -0.3, 0.3, false
         );
         
         q16_t correction_yaw = compute_pid(

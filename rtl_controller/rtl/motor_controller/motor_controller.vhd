@@ -95,44 +95,60 @@ architecture rtl of motor_controller is
 
 
     --------------------------------------------------------------------
-    -- Convert Q16.16 throttle [0.0, 1.0] into pulse-width ticks.
+    -- Throttle to pulse-width pipeline (one register per step, so that
+    -- each step fits in one clock period)
+    --   stage 1: clamp Q16.16 throttle to [0.0, 1.0]
+    --   stage 2: multiply by the allowed pulse-width range
+    --   stage 3: divide by 65536 and add the minimum -> mX_ticks
     --------------------------------------------------------------------
 
-    function q16_to_ticks(
+    constant MIN_ALLOWED_TICKS : integer :=
+        MIN_ALLOWED_MOTOR_US * TICKS_PER_US;
+
+    constant RANGE_TICKS : integer :=
+        (MAX_ALLOWED_MOTOR_US - MIN_ALLOWED_MOTOR_US) * TICKS_PER_US;
+
+    type throttle_array_t is array (0 to 3) of unsigned(16 downto 0);
+    type product_array_t  is array (0 to 3) of unsigned(34 downto 0);
+
+    signal throttle_s1 : throttle_array_t := (others => (others => '0'));
+    signal product_s2  : product_array_t  := (others => (others => '0'));
+    signal valid_s1    : std_logic := '0';
+    signal valid_s2    : std_logic := '0';
+
+
+    --------------------------------------------------------------------
+    -- Pulse widths used by the PWM. Loaded only at the start of a PWM
+    -- period so that a pulse can never change while it is being sent.
+    --------------------------------------------------------------------
+
+    signal m1_active : integer range 0 to PERIOD_TICKS := MIN_TICKS;
+    signal m2_active : integer range 0 to PERIOD_TICKS := MIN_TICKS;
+    signal m3_active : integer range 0 to PERIOD_TICKS := MIN_TICKS;
+    signal m4_active : integer range 0 to PERIOD_TICKS := MIN_TICKS;
+
+
+    function clamp_throttle(
         q16_val : std_logic_vector(31 downto 0)
-    ) return integer is
-
-        variable val_int     : integer;
-        variable throttle_us : integer;
-
+    ) return unsigned is
     begin
 
-        val_int := to_integer(signed(q16_val));
-
-        -- Clamp Q16.16 to [0.0, 1.0].
-        if val_int < 0 then
-            val_int := 0;
-        elsif val_int > 65536 then
-            val_int := 65536;
+        if q16_val(31) = '1' then
+            return to_unsigned(0, 17);
+        elsif unsigned(q16_val(30 downto 16)) /= 0 then
+            return to_unsigned(65536, 17);
+        else
+            return unsigned('0' & q16_val(15 downto 0));
         end if;
 
-        -- Linear mapping:
-        -- 0.0 -> minimum pulse width
-        -- 1.0 -> maximum allowed pulse width.
-        throttle_us :=
-            MIN_ALLOWED_MOTOR_US
-            + (val_int * (
-                MAX_ALLOWED_MOTOR_US - MIN_ALLOWED_MOTOR_US
-            )) / 65536;
+    end function;
 
-        if throttle_us < MIN_ALLOWED_MOTOR_US then
-            throttle_us := MIN_ALLOWED_MOTOR_US;
-        elsif throttle_us > MAX_ALLOWED_MOTOR_US then
-            throttle_us := MAX_ALLOWED_MOTOR_US;
-        end if;
 
-        return throttle_us * TICKS_PER_US;
-
+    function product_to_ticks(
+        product : unsigned(34 downto 0)
+    ) return integer is
+    begin
+        return MIN_ALLOWED_TICKS + to_integer(product(34 downto 16));
     end function;
 
 
@@ -160,12 +176,19 @@ begin
                 state <= S_UNINIT;
                 timer <= 0;
 
+                valid_s1 <= '0';
+                valid_s2 <= '0';
+
                 m1_ticks <= MIN_TICKS;
                 m2_ticks <= MIN_TICKS;
                 m3_ticks <= MIN_TICKS;
                 m4_ticks <= MIN_TICKS;
 
             else
+
+                -- Empty the pipeline unless S_IDLE fills it below
+                valid_s1 <= '0';
+                valid_s2 <= '0';
 
                 case state is
 
@@ -219,23 +242,29 @@ begin
 
                             state <= S_ESTOP;
 
-                        elsif s_axis_tvalid = '1' then
+                        else
 
-                            m1_ticks <= q16_to_ticks(
-                                s_axis_tdata(31 downto 0)
-                            );
+                            -- Stage 1
+                            valid_s1 <= s_axis_tvalid;
+                            for i in 0 to 3 loop
+                                throttle_s1(i) <= clamp_throttle(
+                                    s_axis_tdata(32*i + 31 downto 32*i)
+                                );
+                            end loop;
 
-                            m2_ticks <= q16_to_ticks(
-                                s_axis_tdata(63 downto 32)
-                            );
+                            -- Stage 2
+                            valid_s2 <= valid_s1;
+                            for i in 0 to 3 loop
+                                product_s2(i) <= throttle_s1(i) * to_unsigned(RANGE_TICKS, 18);
+                            end loop;
 
-                            m3_ticks <= q16_to_ticks(
-                                s_axis_tdata(95 downto 64)
-                            );
-
-                            m4_ticks <= q16_to_ticks(
-                                s_axis_tdata(127 downto 96)
-                            );
+                            -- Stage 3
+                            if valid_s2 = '1' then
+                                m1_ticks <= product_to_ticks(product_s2(0));
+                                m2_ticks <= product_to_ticks(product_s2(1));
+                                m3_ticks <= product_to_ticks(product_s2(2));
+                                m4_ticks <= product_to_ticks(product_s2(3));
+                            end if;
 
                         end if;
 
@@ -282,37 +311,47 @@ begin
                 pwm_counter <= 0;
                 motor_pins  <= (others => '0');
 
+                m1_active <= MIN_TICKS;
+                m2_active <= MIN_TICKS;
+                m3_active <= MIN_TICKS;
+                m4_active <= MIN_TICKS;
+
             else
                 if pwm_counter = PERIOD_TICKS - 1 then
                     pwm_counter <= 0;
+
+                    m1_active <= m1_ticks;
+                    m2_active <= m2_ticks;
+                    m3_active <= m3_ticks;
+                    m4_active <= m4_ticks;
                 else
                     pwm_counter <= pwm_counter + 1;
 
                 end if;
 
 
-                if pwm_enabled and (pwm_counter < m1_ticks) then
+                if pwm_enabled and (pwm_counter < m1_active) then
                     motor_pins(0) <= '1';
                 else
                     motor_pins(0) <= '0';
                 end if;
 
 
-                if pwm_enabled and (pwm_counter < m2_ticks) then
+                if pwm_enabled and (pwm_counter < m2_active) then
                     motor_pins(1) <= '1';
                 else
                     motor_pins(1) <= '0';
                 end if;
 
 
-                if pwm_enabled and (pwm_counter < m3_ticks) then
+                if pwm_enabled and (pwm_counter < m3_active) then
                     motor_pins(2) <= '1';
                 else
                     motor_pins(2) <= '0';
                 end if;
 
 
-                if pwm_enabled and (pwm_counter < m4_ticks) then
+                if pwm_enabled and (pwm_counter < m4_active) then
                     motor_pins(3) <= '1';
                 else
                     motor_pins(3) <= '0';

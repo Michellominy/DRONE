@@ -2,27 +2,24 @@
 
 
 // EKF process and measurement noise parameters
-const float GYRO_NOISE_STD   = 0.015f;   // rad/s
-const float GYRO_BIAS_RW_STD = 0.0005f;  // rad/s^(3/2)
-const float ACC_NOISE_STD    = 0.05f;    // normalized gravity observation noise
-const float MAG_NOISE_STD    = 0.08f;    // normalized magnetic observation noise
+// Gyro values come from the Allan deviation measurement in "Gyro Calibration.ipynb"
+// (4.6e-4 and 4.0e-5), with margin on the noise for vibrations.
+// In flight the accelerometer measures thrust, not tilt, so it must only correct slowly (~seconds).
+const float GYRO_NOISE_STD   = 0.001f;   // rad/s/sqrt(Hz)
+const float GYRO_BIAS_RW_STD = 0.00004f;  // rad/s^(3/2)
+const float ACC_NOISE_STD    = 0.30f;    // normalized gravity observation noise
+const float MAG_NOISE_STD    = 0.50f;    // heading observation noise (rad)
 
 // Measurement validity thresholds
 const float ACC_NORM_MIN     = 0.85f;    // g
 const float ACC_NORM_MAX     = 1.15f;    // g
 const float MAG_NORM_MIN     = 0.50f;
 const float MAG_NORM_MAX     = 2.00f;
+const float MAG_HORIZ_MIN_SQ = 1.0e-3f;  // horizontal field too small to give a heading
 
 // Initial covariance diagonal values
 const float INIT_ATT_VAR     = 0.1f;     // rad^2
 const float INIT_BIAS_VAR    = 0.01f;    // (rad/s)^2
-
-// Configurable world magnetic reference vector (normalized at init/use)
-const float MAG_REF_WORLD_RAW[3] = {
-    0.60f,
-    0.00f,
-   -0.80f
-};
 
 
 namespace {
@@ -209,9 +206,7 @@ bool invert_3x3(const float M[3][3], float invM[3][3]) {
 // 3-dimensional vector observation EKF update. H is the 3x3 nonzero block of
 // the full measurement Jacobian [H 0], r is 3x1, and meas_var is scalar.
 // LUT OPTIMIZATION:
-// The accelerometer and magnetometer share this implementation. Keeping the
-// helper boundary allows HLS to consider sharing the sequential update
-// arithmetic; actual sharing depends on synthesis scheduling and directives.
+// Used by the accelerometer only; the magnetometer uses a scalar heading update.
 void ekf_vector_update(
     const float H[3][3],
     const float r[3],
@@ -401,7 +396,6 @@ void quat_to_euler_deg(const float q[4], q16_t &roll_deg, q16_t &pitch_deg, q16_
 
 void six_state_mekf(float acc_meas[3], float gyro_meas[3], float mag_meas[3], float dt,
                 q16_t &roll_deg, q16_t &pitch_deg, q16_t &yaw_deg){
-        // #pragma HLS ARRAY_PARTITION variable=MAG_REF_WORLD_RAW complete dim=1
 
     // Persistent 6-state MEKF state: nominal quaternion q, gyro bias bg, and 6x6 covariance P
     static float q_nom[4]  = {1.0f, 0.0f, 0.0f, 0.0f};
@@ -548,46 +542,53 @@ void six_state_mekf(float acc_meas[3], float gyro_meas[3], float mag_meas[3], fl
         reset_cov_6x6(dtheta_a, P);
     }
 
-    // Step 5: Magnetometer correction (heading / 3D magnetic reference vector observation)
+    // Step 5: Magnetometer correction (heading only)
     float mag_norm_sq = mag_meas[0]*mag_meas[0] + mag_meas[1]*mag_meas[1] + mag_meas[2]*mag_meas[2];
     float mag_norm = (mag_norm_sq > EPS_F) ? hls::sqrt(mag_norm_sq) : 0.0f;
 
-    float m_ref_norm_sq = MAG_REF_WORLD_RAW[0]*MAG_REF_WORLD_RAW[0] +
-                          MAG_REF_WORLD_RAW[1]*MAG_REF_WORLD_RAW[1] +
-                          MAG_REF_WORLD_RAW[2]*MAG_REF_WORLD_RAW[2];
-
-    if (mag_norm >= MAG_NORM_MIN && mag_norm <= MAG_NORM_MAX && m_ref_norm_sq > EPS_F) {
-        float inv_m = 1.0f / mag_norm;
-        float z_mag[3] = {
-            mag_meas[0] * inv_m,
-            mag_meas[1] * inv_m,
-            mag_meas[2] * inv_m
-        };
-
-        float inv_ref = hls::rsqrt(m_ref_norm_sq);
-        float m_world[3] = {
-            MAG_REF_WORLD_RAW[0] * inv_ref,
-            MAG_REF_WORLD_RAW[1] * inv_ref,
-            MAG_REF_WORLD_RAW[2] * inv_ref
-        };
-
+    if (mag_norm >= MAG_NORM_MIN && mag_norm <= MAG_NORM_MAX) {
+        // The magnetometer only corrects heading. Using the full 3D vector would turn any error in
+        // the local magnetic dip, or any field from the motor wires, into a false roll/pitch angle.
         quat_to_rot_bw(q_nom, R_bw);
-        float m_pred_body[3];
-        world_to_body_vec(R_bw, m_world, m_pred_body);
 
-        float r_mag[3] = {
-            z_mag[0] - m_pred_body[0],
-            z_mag[1] - m_pred_body[1],
-            z_mag[2] - m_pred_body[2]
-        };
+        // Horizontal field in world frame. World X is magnetic north, so hy should be 0.
+        float hx = R_bw[0][0]*mag_meas[0] + R_bw[0][1]*mag_meas[1] + R_bw[0][2]*mag_meas[2];
+        float hy = R_bw[1][0]*mag_meas[0] + R_bw[1][1]*mag_meas[1] + R_bw[1][2]*mag_meas[2];
+        float h_norm_sq = hx*hx + hy*hy;
 
-        float M_skew[3][3];
-        // #pragma HLS ARRAY_PARTITION variable=M_skew complete dim=0
-        skew_symmetric(m_pred_body, M_skew);
+        // yaw_err = -sin(heading error), saturated when the error is larger than 90 degrees
+        float yaw_err = 0.0f;
+        if (h_norm_sq > MAG_HORIZ_MIN_SQ) {
+            if (hx > 0.0f) yaw_err = -hy * hls::rsqrt(h_norm_sq);
+            else           yaw_err = (hy > 0.0f) ? -1.0f : 1.0f;
+        }
+
+        // Scalar Kalman update. H = [up 0], where up is the world vertical axis in body frame.
+        float up[3] = {R_bw[2][0], R_bw[2][1], R_bw[2][2]};
+        float PHt[6];
+        for (int i = 0; i < 6; i++) {
+            PHt[i] = P[i][0]*up[0] + P[i][1]*up[1] + P[i][2]*up[2];
+        }
+        float S = up[0]*PHt[0] + up[1]*PHt[1] + up[2]*PHt[2] + MAG_NOISE_STD*MAG_NOISE_STD;
+        float inv_S = 1.0f / S;
 
         float dx_mag[6];
-        // #pragma HLS ARRAY_PARTITION variable=dx_mag complete dim=1
-        ekf_vector_update(M_skew, r_mag, MAG_NOISE_STD * MAG_NOISE_STD, P, dx_mag);
+        for (int i = 0; i < 6; i++) {
+            dx_mag[i] = PHt[i] * inv_S * yaw_err;
+        }
+        for (int r = 0; r < 6; r++) {
+            for (int c = r; c < 6; c++) {
+                float value = P[r][c] - PHt[r] * PHt[c] * inv_S;
+                P[r][c] = value;
+                P[c][r] = value;
+            }
+        }
+
+        // Keep only the rotation about the vertical axis, so roll and pitch are untouched
+        float dpsi = dx_mag[0]*up[0] + dx_mag[1]*up[1] + dx_mag[2]*up[2];
+        for (int i = 0; i < 3; i++) {
+            dx_mag[i] = dpsi * up[i];
+        }
 
         // Step 6b: Error injection, quaternion normalization & covariance reset for mag update
         float dtheta_m[3] = {dx_mag[0], dx_mag[1], dx_mag[2]};
