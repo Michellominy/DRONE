@@ -44,7 +44,7 @@ architecture behav of mixer_module is
     attribute DowngradeIPIdentifiedWarnings of behav : architecture is "yes";
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "mixer_module_mixer_module,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-1,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=6.095000,HLS_SYN_LAT=2,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=324,HLS_SYN_LUT=490,HLS_VERSION=2025_2}";
+    "mixer_module_mixer_module,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-1,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=6.095000,HLS_SYN_LAT=2,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=356,HLS_SYN_LUT=490,HLS_VERSION=2025_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_fsm_state1 : STD_LOGIC_VECTOR (2 downto 0) := "001";
@@ -71,32 +71,33 @@ architecture behav of mixer_module is
     attribute fsm_encoding of ap_CS_fsm_state2 : signal is "none";
     signal ap_CS_fsm_state3 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state3 : signal is "none";
-    signal p_s_reg_268 : STD_LOGIC_VECTOR (0 downto 0);
-    signal out_pitch_reg_273 : STD_LOGIC_VECTOR (31 downto 0);
-    signal out_yaw_fu_182_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal out_yaw_reg_281 : STD_LOGIC_VECTOR (31 downto 0);
-    signal sub_ln42_fu_190_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal sub_ln42_reg_288 : STD_LOGIC_VECTOR (31 downto 0);
-    signal sub_ln43_fu_196_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal sub_ln43_reg_293 : STD_LOGIC_VECTOR (31 downto 0);
-    signal add_ln44_1_fu_202_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal add_ln44_1_reg_298 : STD_LOGIC_VECTOR (31 downto 0);
-    signal add_ln45_fu_208_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal add_ln45_reg_303 : STD_LOGIC_VECTOR (31 downto 0);
-    signal ap_block_state1 : BOOLEAN;
-    signal sub_ln42_1_fu_218_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal motor_1_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
-    signal add_ln43_fu_228_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal motor_2_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
-    signal add_ln44_2_fu_239_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal motor_3_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
-    signal sub_ln45_1_fu_249_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal motor_4_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal p_s_reg_267 : STD_LOGIC_VECTOR (0 downto 0);
     signal out_roll_fu_170_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal out_roll_reg_272 : STD_LOGIC_VECTOR (31 downto 0);
+    signal out_pitch_fu_174_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal out_pitch_reg_277 : STD_LOGIC_VECTOR (31 downto 0);
+    signal out_yaw_reg_284 : STD_LOGIC_VECTOR (31 downto 0);
+    signal sub_ln42_fu_190_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal sub_ln42_reg_292 : STD_LOGIC_VECTOR (31 downto 0);
+    signal sub_ln43_fu_196_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal sub_ln43_reg_297 : STD_LOGIC_VECTOR (31 downto 0);
+    signal add_ln44_fu_202_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal add_ln44_reg_302 : STD_LOGIC_VECTOR (31 downto 0);
+    signal add_ln45_fu_208_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal add_ln45_reg_307 : STD_LOGIC_VECTOR (31 downto 0);
+    signal ap_block_state1 : BOOLEAN;
+    signal add_ln42_1_fu_218_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal motor_1_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal sub_ln43_2_fu_228_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal motor_2_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal sub_ln44_fu_238_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal motor_3_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal add_ln45_1_fu_248_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal motor_4_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     signal add_ln42_fu_214_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal sub_ln43_1_fu_224_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal add_ln44_fu_234_p2 : STD_LOGIC_VECTOR (31 downto 0);
-    signal sub_ln45_fu_245_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal add_ln44_1_fu_234_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal sub_ln45_fu_244_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal regslice_both_motor_out_V_data_V_U_apdone_blk : STD_LOGIC;
     signal ap_block_state3 : BOOLEAN;
     signal ap_NS_fsm : STD_LOGIC_VECTOR (2 downto 0);
@@ -257,7 +258,7 @@ begin
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_n_inv,
-        data_in => p_s_reg_268,
+        data_in => p_s_reg_267,
         vld_in => motor_out_TVALID_int_regslice,
         ack_in => regslice_both_motor_out_V_last_V_U_ack_in_dummy,
         data_out => motor_out_TLAST,
@@ -288,7 +289,7 @@ begin
                 motor_1_preg <= ap_const_lv32_0;
             else
                 if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-                    motor_1_preg <= sub_ln42_1_fu_218_p2;
+                    motor_1_preg <= add_ln42_1_fu_218_p2;
                 end if; 
             end if;
         end if;
@@ -302,7 +303,7 @@ begin
                 motor_2_preg <= ap_const_lv32_0;
             else
                 if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-                    motor_2_preg <= add_ln43_fu_228_p2;
+                    motor_2_preg <= sub_ln43_2_fu_228_p2;
                 end if; 
             end if;
         end if;
@@ -316,7 +317,7 @@ begin
                 motor_3_preg <= ap_const_lv32_0;
             else
                 if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-                    motor_3_preg <= add_ln44_2_fu_239_p2;
+                    motor_3_preg <= sub_ln44_fu_238_p2;
                 end if; 
             end if;
         end if;
@@ -330,7 +331,7 @@ begin
                 motor_4_preg <= ap_const_lv32_0;
             else
                 if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-                    motor_4_preg <= sub_ln45_1_fu_249_p2;
+                    motor_4_preg <= add_ln45_1_fu_248_p2;
                 end if; 
             end if;
         end if;
@@ -340,13 +341,14 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state1)) then
-                add_ln44_1_reg_298 <= add_ln44_1_fu_202_p2;
-                add_ln45_reg_303 <= add_ln45_fu_208_p2;
-                out_pitch_reg_273 <= correction_in_TDATA_int_regslice(63 downto 32);
-                out_yaw_reg_281 <= correction_in_TDATA_int_regslice(95 downto 64);
-                p_s_reg_268 <= correction_in_TLAST_int_regslice;
-                sub_ln42_reg_288 <= sub_ln42_fu_190_p2;
-                sub_ln43_reg_293 <= sub_ln43_fu_196_p2;
+                add_ln44_reg_302 <= add_ln44_fu_202_p2;
+                add_ln45_reg_307 <= add_ln45_fu_208_p2;
+                out_pitch_reg_277 <= correction_in_TDATA_int_regslice(63 downto 32);
+                out_roll_reg_272 <= out_roll_fu_170_p1;
+                out_yaw_reg_284 <= correction_in_TDATA_int_regslice(95 downto 64);
+                p_s_reg_267 <= correction_in_TLAST_int_regslice;
+                sub_ln42_reg_292 <= sub_ln42_fu_190_p2;
+                sub_ln43_reg_297 <= sub_ln43_fu_196_p2;
             end if;
         end if;
     end process;
@@ -376,11 +378,11 @@ begin
                 ap_NS_fsm <= "XXX";
         end case;
     end process;
-    add_ln42_fu_214_p2 <= std_logic_vector(unsigned(sub_ln42_reg_288) + unsigned(out_pitch_reg_273));
-    add_ln43_fu_228_p2 <= std_logic_vector(unsigned(sub_ln43_1_fu_224_p2) + unsigned(out_yaw_reg_281));
-    add_ln44_1_fu_202_p2 <= std_logic_vector(unsigned(out_roll_fu_170_p1) + unsigned(out_yaw_fu_182_p3));
-    add_ln44_2_fu_239_p2 <= std_logic_vector(unsigned(add_ln44_1_reg_298) + unsigned(add_ln44_fu_234_p2));
-    add_ln44_fu_234_p2 <= std_logic_vector(unsigned(out_pitch_reg_273) + unsigned(adj_throttle_m3));
+    add_ln42_1_fu_218_p2 <= std_logic_vector(unsigned(add_ln42_fu_214_p2) + unsigned(sub_ln42_reg_292));
+    add_ln42_fu_214_p2 <= std_logic_vector(unsigned(out_pitch_reg_277) + unsigned(out_yaw_reg_284));
+    add_ln44_1_fu_234_p2 <= std_logic_vector(unsigned(add_ln44_reg_302) + unsigned(out_roll_reg_272));
+    add_ln44_fu_202_p2 <= std_logic_vector(unsigned(out_pitch_fu_174_p3) + unsigned(adj_throttle_m3));
+    add_ln45_1_fu_248_p2 <= std_logic_vector(unsigned(sub_ln45_fu_244_p2) + unsigned(out_yaw_reg_284));
     add_ln45_fu_208_p2 <= std_logic_vector(unsigned(out_roll_fu_170_p1) + unsigned(adj_throttle_m4));
     ap_CS_fsm_state1 <= ap_CS_fsm(0);
     ap_CS_fsm_state2 <= ap_CS_fsm(1);
@@ -485,40 +487,40 @@ begin
     end process;
 
 
-    motor_1_assign_proc : process(ap_CS_fsm_state2, sub_ln42_1_fu_218_p2, motor_1_preg, motor_out_TREADY_int_regslice)
+    motor_1_assign_proc : process(ap_CS_fsm_state2, add_ln42_1_fu_218_p2, motor_1_preg, motor_out_TREADY_int_regslice)
     begin
         if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-            motor_1 <= sub_ln42_1_fu_218_p2;
+            motor_1 <= add_ln42_1_fu_218_p2;
         else 
             motor_1 <= motor_1_preg;
         end if; 
     end process;
 
 
-    motor_2_assign_proc : process(ap_CS_fsm_state2, add_ln43_fu_228_p2, motor_2_preg, motor_out_TREADY_int_regslice)
+    motor_2_assign_proc : process(ap_CS_fsm_state2, sub_ln43_2_fu_228_p2, motor_2_preg, motor_out_TREADY_int_regslice)
     begin
         if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-            motor_2 <= add_ln43_fu_228_p2;
+            motor_2 <= sub_ln43_2_fu_228_p2;
         else 
             motor_2 <= motor_2_preg;
         end if; 
     end process;
 
 
-    motor_3_assign_proc : process(ap_CS_fsm_state2, add_ln44_2_fu_239_p2, motor_3_preg, motor_out_TREADY_int_regslice)
+    motor_3_assign_proc : process(ap_CS_fsm_state2, sub_ln44_fu_238_p2, motor_3_preg, motor_out_TREADY_int_regslice)
     begin
         if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-            motor_3 <= add_ln44_2_fu_239_p2;
+            motor_3 <= sub_ln44_fu_238_p2;
         else 
             motor_3 <= motor_3_preg;
         end if; 
     end process;
 
 
-    motor_4_assign_proc : process(ap_CS_fsm_state2, sub_ln45_1_fu_249_p2, motor_4_preg, motor_out_TREADY_int_regslice)
+    motor_4_assign_proc : process(ap_CS_fsm_state2, add_ln45_1_fu_248_p2, motor_4_preg, motor_out_TREADY_int_regslice)
     begin
         if (((motor_out_TREADY_int_regslice = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state2))) then 
-            motor_4 <= sub_ln45_1_fu_249_p2;
+            motor_4 <= add_ln45_1_fu_248_p2;
         else 
             motor_4 <= motor_4_preg;
         end if; 
@@ -534,7 +536,7 @@ begin
         end if; 
     end process;
 
-    motor_out_TDATA_int_regslice <= (((sub_ln45_1_fu_249_p2 & add_ln44_2_fu_239_p2) & add_ln43_fu_228_p2) & sub_ln42_1_fu_218_p2);
+    motor_out_TDATA_int_regslice <= (((add_ln45_1_fu_248_p2 & sub_ln44_fu_238_p2) & sub_ln43_2_fu_228_p2) & add_ln42_1_fu_218_p2);
     motor_out_TVALID <= regslice_both_motor_out_V_data_V_U_vld_out;
 
     motor_out_TVALID_int_regslice_assign_proc : process(ap_CS_fsm_state2, motor_out_TREADY_int_regslice)
@@ -546,12 +548,12 @@ begin
         end if; 
     end process;
 
+    out_pitch_fu_174_p3 <= correction_in_TDATA_int_regslice(63 downto 32);
     out_roll_fu_170_p1 <= correction_in_TDATA_int_regslice(32 - 1 downto 0);
-    out_yaw_fu_182_p3 <= correction_in_TDATA_int_regslice(95 downto 64);
-    sub_ln42_1_fu_218_p2 <= std_logic_vector(unsigned(add_ln42_fu_214_p2) - unsigned(out_yaw_reg_281));
     sub_ln42_fu_190_p2 <= std_logic_vector(unsigned(adj_throttle_m1) - unsigned(out_roll_fu_170_p1));
-    sub_ln43_1_fu_224_p2 <= std_logic_vector(unsigned(sub_ln43_reg_293) - unsigned(out_pitch_reg_273));
+    sub_ln43_1_fu_224_p2 <= std_logic_vector(unsigned(sub_ln43_reg_297) - unsigned(out_pitch_reg_277));
+    sub_ln43_2_fu_228_p2 <= std_logic_vector(unsigned(sub_ln43_1_fu_224_p2) - unsigned(out_yaw_reg_284));
     sub_ln43_fu_196_p2 <= std_logic_vector(unsigned(adj_throttle_m2) - unsigned(out_roll_fu_170_p1));
-    sub_ln45_1_fu_249_p2 <= std_logic_vector(unsigned(sub_ln45_fu_245_p2) - unsigned(out_yaw_reg_281));
-    sub_ln45_fu_245_p2 <= std_logic_vector(unsigned(add_ln45_reg_303) - unsigned(out_pitch_reg_273));
+    sub_ln44_fu_238_p2 <= std_logic_vector(unsigned(add_ln44_1_fu_234_p2) - unsigned(out_yaw_reg_284));
+    sub_ln45_fu_244_p2 <= std_logic_vector(unsigned(add_ln45_reg_307) - unsigned(out_pitch_reg_277));
 end behav;

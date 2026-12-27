@@ -1,6 +1,6 @@
 <ENTRY>
 {
- "thisFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module\\mixer_module\\mixer_module.hlsrun_package_summary",
+ "thisFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/mixer_module.hlsrun_package_summary",
  "connectId": "",
  "serverToken": "",
  "timestamp": "0"
@@ -9,34 +9,34 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "10/18/26 20:36:52",
- "timestampMillis": "1792370212061",
+ "dateTimestamp": "Sun Dec 13 14:56:40 2026",
+ "timestampMillis": "1797191800866",
  "buildStep": {
-  "cmdId": "0496db5c-e783-478a-b3bf-9be9dee8dcad",
+  "cmdId": "1c32c496-360d-462e-8799-276309323079",
   "name": "vitis-run",
-  "logFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module\\mixer_module\\logs\\mixer_module.steps.log",
-  "commandLine": "C:/AMDDesignTools/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module\\hls_config.cfg --work_dir mixer_module ",
+  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/logs/mixer_module.steps.log",
+  "commandLine": "/tools/xilinx/2025.2/Vitis/bin/unwrapped/lnx64.o/vitis-run  --mode hls --package --config /home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/hls_config.cfg --work_dir mixer_module ",
   "args": [
    "--mode",
    "hls",
    "--package",
    "--config",
-   "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module\\hls_config.cfg",
+   "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/hls_config.cfg",
    "--work_dir",
    "mixer_module"
   ],
   "iniFiles": [],
-  "cwd": "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module"
+  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/18/26 20:36:52",
- "timestampMillis": "1792370212062",
+ "dateTimestamp": "Sun Dec 13 14:56:40 2026",
+ "timestampMillis": "1797191800867",
  "status": {
-  "cmdId": "0496db5c-e783-478a-b3bf-9be9dee8dcad",
+  "cmdId": "1c32c496-360d-462e-8799-276309323079",
   "state": "CS_RUNNING"
  }
 }
@@ -44,8 +44,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "10/18/26 20:36:55",
- "timestampMillis": "1792370215044",
+ "dateTimestamp": "Sun Dec 13 14:56:42 2026",
+ "timestampMillis": "1797191802183",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -59,12 +59,12 @@
     "base": {
      "type": "KERNEL",
      "name": "mixer_module",
-     "file": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\ip_repo\\mixer_module.zip",
+     "file": "/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/mixer_module.zip",
      "reports": [],
      "uuid": ""
     },
     "sources": [
-     "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module\\mixer_module.cpp"
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module.cpp"
     ],
     "psSources": [],
     "cuNames": [],
@@ -80,26 +80,26 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "10/18/26 20:36:55",
- "timestampMillis": "1792370215045",
+ "dateTimestamp": "Sun Dec 13 14:56:42 2026",
+ "timestampMillis": "1797191802184",
  "buildStep": {
-  "cmdId": "19c14b01-a7f4-4eaf-8f3b-452635e69195",
+  "cmdId": "f30bd376-6053-46fa-8c5b-005a9cd20172",
   "name": "",
-  "logFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module\\mixer_module\\hls\\hls.log",
+  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls/hls.log",
   "commandLine": "",
   "args": [],
   "iniFiles": [],
-  "cwd": "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\mixer_module"
+  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/18/26 20:36:55",
- "timestampMillis": "1792370215045",
+ "dateTimestamp": "Sun Dec 13 14:56:42 2026",
+ "timestampMillis": "1797191802184",
  "status": {
-  "cmdId": "19c14b01-a7f4-4eaf-8f3b-452635e69195",
+  "cmdId": "f30bd376-6053-46fa-8c5b-005a9cd20172",
   "state": "CS_RUNNING"
  }
 }
@@ -107,10 +107,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/18/26 20:37:04",
- "timestampMillis": "1792370224370",
+ "dateTimestamp": "Sun Dec 13 14:56:45 2026",
+ "timestampMillis": "1797191805689",
  "status": {
-  "cmdId": "19c14b01-a7f4-4eaf-8f3b-452635e69195",
+  "cmdId": "f30bd376-6053-46fa-8c5b-005a9cd20172",
   "state": "CS_PASSED"
  }
 }
@@ -118,10 +118,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/18/26 20:37:04",
- "timestampMillis": "1792370224454",
+ "dateTimestamp": "Sun Dec 13 14:56:45 2026",
+ "timestampMillis": "1797191805728",
  "status": {
-  "cmdId": "0496db5c-e783-478a-b3bf-9be9dee8dcad",
+  "cmdId": "1c32c496-360d-462e-8799-276309323079",
   "state": "CS_PASSED"
  }
 }
@@ -129,8 +129,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "10/18/26 20:37:04",
- "timestampMillis": "1792370224455",
+ "dateTimestamp": "Sun Dec 13 14:56:45 2026",
+ "timestampMillis": "1797191805729",
  "report": {
   "path": "",
   "name": "",
@@ -143,8 +143,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "10/18/26 20:37:04",
- "timestampMillis": "1792370224455",
+ "dateTimestamp": "Sun Dec 13 14:56:45 2026",
+ "timestampMillis": "1797191805729",
  "report": {
   "path": "",
   "name": "",

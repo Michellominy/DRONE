@@ -89,9 +89,8 @@ drone_block_design_sv your_instance_name (
   .DDR_dqs_p(DDR_dqs_p), // inout wire [3:0] DDR_dqs_p
   .imu_scl(imu_scl), // inout wire [0:0] imu_scl
   .imu_sda(imu_sda), // inout wire [0:0] imu_sda
-  .pca_scl(pca_scl), // inout wire [0:0] pca_scl
-  .pca_sda(pca_sda), // inout wire [0:0] pca_sda
-  .imu_int_0(imu_int_0) // input wire imu_int_0
+  .imu_int_0(imu_int_0), // input wire imu_int_0
+  .motor_pins_0(motor_pins_0) // output wire [3:0] motor_pins_0
 );
 // INST_TAG_END ------  End cut for WRAPPER INSTANTIATION Template  ------
 

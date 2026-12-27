@@ -57,9 +57,9 @@ wire   [31:0] c_4_fu_136_p3;
 reg   [31:0] c_1_fu_44;
 wire   [31:0] c_5_fu_128_p3;
 wire   [0:0] icmp_ln283_1_fu_100_p2;
-wire   [31:0] tmp_13_fu_114_p1;
+wire   [31:0] tmp_1_fu_114_p1;
 wire   [0:0] icmp_ln283_fu_122_p2;
-wire   [31:0] tmp_13_fu_114_p3;
+wire   [31:0] tmp_1_fu_114_p3;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -68,8 +68,8 @@ reg    ap_ST_fsm_state1_blk;
 wire    ap_start_int;
 wire    ap_ready_sig;
 wire    ap_done_sig;
-wire   [31:0] tmp_13_fu_114_p0;
-wire   [0:0] tmp_13_fu_114_p2;
+wire   [31:0] tmp_1_fu_114_p0;
+wire   [0:0] tmp_1_fu_114_p2;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -85,8 +85,8 @@ sensor_fusion_ctlz_32_32_1_1 #(
     .din_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
 ctlz_32_32_1_1_U64(
-    .din(tmp_13_fu_114_p1),
-    .dout(tmp_13_fu_114_p3)
+    .din(tmp_1_fu_114_p1),
+    .dout(tmp_1_fu_114_p3)
 );
 
 sensor_fusion_flow_control_loop_pipe_sequential_init flow_control_loop_pipe_sequential_init_U(
@@ -232,9 +232,9 @@ assign ap_ready = ap_ready_sig;
 
 assign c_1_out = c_1_fu_44;
 
-assign c_4_fu_136_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? tmp_13_fu_114_p3 : c_fu_40);
+assign c_4_fu_136_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? tmp_1_fu_114_p3 : c_fu_40);
 
-assign c_5_fu_128_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? c_1_fu_44 : tmp_13_fu_114_p3);
+assign c_5_fu_128_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? c_1_fu_44 : tmp_1_fu_114_p3);
 
 assign c_out = c_fu_40;
 
@@ -244,6 +244,6 @@ assign icmp_ln283_1_fu_100_p2 = ((ap_sig_allocacmp_i_2 == 2'd1) ? 1'b1 : 1'b0);
 
 assign icmp_ln283_fu_122_p2 = ((ap_sig_allocacmp_i_2 == 2'd0) ? 1'b1 : 1'b0);
 
-assign tmp_13_fu_114_p1 = ((icmp_ln283_1_fu_100_p2[0:0] == 1'b1) ? out_bits_1 : out_bits);
+assign tmp_1_fu_114_p1 = ((icmp_ln283_1_fu_100_p2[0:0] == 1'b1) ? out_bits_1 : out_bits);
 
 endmodule //sensor_fusion_scaled_fixed2ieee_29_1_Pipeline_1

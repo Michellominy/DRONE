@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="mixer_module_mixer_module,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-1,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=6.095000,HLS_SYN_LAT=2,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=324,HLS_SYN_LUT=490,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="mixer_module_mixer_module,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-1,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=6.095000,HLS_SYN_LAT=2,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=356,HLS_SYN_LUT=490,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module mixer_module (
@@ -84,32 +84,33 @@ reg    correction_in_TDATA_blk_n;
 reg    motor_out_TDATA_blk_n;
 wire    ap_CS_fsm_state2;
 wire    ap_CS_fsm_state3;
-reg   [0:0] p_s_reg_268;
-reg   [31:0] out_pitch_reg_273;
-wire   [31:0] out_yaw_fu_182_p3;
-reg   [31:0] out_yaw_reg_281;
-wire   [31:0] sub_ln42_fu_190_p2;
-reg   [31:0] sub_ln42_reg_288;
-wire   [31:0] sub_ln43_fu_196_p2;
-reg   [31:0] sub_ln43_reg_293;
-wire   [31:0] add_ln44_1_fu_202_p2;
-reg   [31:0] add_ln44_1_reg_298;
-wire   [31:0] add_ln45_fu_208_p2;
-reg   [31:0] add_ln45_reg_303;
-reg    ap_block_state1;
-wire   [31:0] sub_ln42_1_fu_218_p2;
-reg   [31:0] motor_1_preg;
-wire   [31:0] add_ln43_fu_228_p2;
-reg   [31:0] motor_2_preg;
-wire   [31:0] add_ln44_2_fu_239_p2;
-reg   [31:0] motor_3_preg;
-wire   [31:0] sub_ln45_1_fu_249_p2;
-reg   [31:0] motor_4_preg;
+reg   [0:0] p_s_reg_267;
 wire   [31:0] out_roll_fu_170_p1;
+reg   [31:0] out_roll_reg_272;
+wire   [31:0] out_pitch_fu_174_p3;
+reg   [31:0] out_pitch_reg_277;
+reg   [31:0] out_yaw_reg_284;
+wire   [31:0] sub_ln42_fu_190_p2;
+reg   [31:0] sub_ln42_reg_292;
+wire   [31:0] sub_ln43_fu_196_p2;
+reg   [31:0] sub_ln43_reg_297;
+wire   [31:0] add_ln44_fu_202_p2;
+reg   [31:0] add_ln44_reg_302;
+wire   [31:0] add_ln45_fu_208_p2;
+reg   [31:0] add_ln45_reg_307;
+reg    ap_block_state1;
+wire   [31:0] add_ln42_1_fu_218_p2;
+reg   [31:0] motor_1_preg;
+wire   [31:0] sub_ln43_2_fu_228_p2;
+reg   [31:0] motor_2_preg;
+wire   [31:0] sub_ln44_fu_238_p2;
+reg   [31:0] motor_3_preg;
+wire   [31:0] add_ln45_1_fu_248_p2;
+reg   [31:0] motor_4_preg;
 wire   [31:0] add_ln42_fu_214_p2;
 wire   [31:0] sub_ln43_1_fu_224_p2;
-wire   [31:0] add_ln44_fu_234_p2;
-wire   [31:0] sub_ln45_fu_245_p2;
+wire   [31:0] add_ln44_1_fu_234_p2;
+wire   [31:0] sub_ln45_fu_244_p2;
 wire    regslice_both_motor_out_V_data_V_U_apdone_blk;
 reg    ap_block_state3;
 reg   [2:0] ap_NS_fsm;
@@ -260,7 +261,7 @@ mixer_module_regslice_both #(
 regslice_both_motor_out_V_last_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
-    .data_in(p_s_reg_268),
+    .data_in(p_s_reg_267),
     .vld_in(motor_out_TVALID_int_regslice),
     .ack_in(regslice_both_motor_out_V_last_V_U_ack_in_dummy),
     .data_out(motor_out_TLAST),
@@ -282,7 +283,7 @@ always @ (posedge ap_clk) begin
         motor_1_preg <= 32'd0;
     end else begin
         if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-            motor_1_preg <= sub_ln42_1_fu_218_p2;
+            motor_1_preg <= add_ln42_1_fu_218_p2;
         end
     end
 end
@@ -292,7 +293,7 @@ always @ (posedge ap_clk) begin
         motor_2_preg <= 32'd0;
     end else begin
         if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-            motor_2_preg <= add_ln43_fu_228_p2;
+            motor_2_preg <= sub_ln43_2_fu_228_p2;
         end
     end
 end
@@ -302,7 +303,7 @@ always @ (posedge ap_clk) begin
         motor_3_preg <= 32'd0;
     end else begin
         if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-            motor_3_preg <= add_ln44_2_fu_239_p2;
+            motor_3_preg <= sub_ln44_fu_238_p2;
         end
     end
 end
@@ -312,20 +313,21 @@ always @ (posedge ap_clk) begin
         motor_4_preg <= 32'd0;
     end else begin
         if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-            motor_4_preg <= sub_ln45_1_fu_249_p2;
+            motor_4_preg <= add_ln45_1_fu_248_p2;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state1)) begin
-        add_ln44_1_reg_298 <= add_ln44_1_fu_202_p2;
-        add_ln45_reg_303 <= add_ln45_fu_208_p2;
-        out_pitch_reg_273 <= {{correction_in_TDATA_int_regslice[63:32]}};
-        out_yaw_reg_281 <= {{correction_in_TDATA_int_regslice[95:64]}};
-        p_s_reg_268 <= correction_in_TLAST_int_regslice;
-        sub_ln42_reg_288 <= sub_ln42_fu_190_p2;
-        sub_ln43_reg_293 <= sub_ln43_fu_196_p2;
+        add_ln44_reg_302 <= add_ln44_fu_202_p2;
+        add_ln45_reg_307 <= add_ln45_fu_208_p2;
+        out_pitch_reg_277 <= {{correction_in_TDATA_int_regslice[63:32]}};
+        out_roll_reg_272 <= out_roll_fu_170_p1;
+        out_yaw_reg_284 <= {{correction_in_TDATA_int_regslice[95:64]}};
+        p_s_reg_267 <= correction_in_TLAST_int_regslice;
+        sub_ln42_reg_292 <= sub_ln42_fu_190_p2;
+        sub_ln43_reg_297 <= sub_ln43_fu_196_p2;
     end
 end
 
@@ -395,7 +397,7 @@ end
 
 always @ (*) begin
     if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-        motor_1 = sub_ln42_1_fu_218_p2;
+        motor_1 = add_ln42_1_fu_218_p2;
     end else begin
         motor_1 = motor_1_preg;
     end
@@ -403,7 +405,7 @@ end
 
 always @ (*) begin
     if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-        motor_2 = add_ln43_fu_228_p2;
+        motor_2 = sub_ln43_2_fu_228_p2;
     end else begin
         motor_2 = motor_2_preg;
     end
@@ -411,7 +413,7 @@ end
 
 always @ (*) begin
     if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-        motor_3 = add_ln44_2_fu_239_p2;
+        motor_3 = sub_ln44_fu_238_p2;
     end else begin
         motor_3 = motor_3_preg;
     end
@@ -419,7 +421,7 @@ end
 
 always @ (*) begin
     if (((motor_out_TREADY_int_regslice == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-        motor_4 = sub_ln45_1_fu_249_p2;
+        motor_4 = add_ln45_1_fu_248_p2;
     end else begin
         motor_4 = motor_4_preg;
     end
@@ -470,15 +472,15 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln42_fu_214_p2 = (sub_ln42_reg_288 + out_pitch_reg_273);
+assign add_ln42_1_fu_218_p2 = (add_ln42_fu_214_p2 + sub_ln42_reg_292);
 
-assign add_ln43_fu_228_p2 = (sub_ln43_1_fu_224_p2 + out_yaw_reg_281);
+assign add_ln42_fu_214_p2 = (out_pitch_reg_277 + out_yaw_reg_284);
 
-assign add_ln44_1_fu_202_p2 = (out_roll_fu_170_p1 + out_yaw_fu_182_p3);
+assign add_ln44_1_fu_234_p2 = (add_ln44_reg_302 + out_roll_reg_272);
 
-assign add_ln44_2_fu_239_p2 = (add_ln44_1_reg_298 + add_ln44_fu_234_p2);
+assign add_ln44_fu_202_p2 = (out_pitch_fu_174_p3 + adj_throttle_m3);
 
-assign add_ln44_fu_234_p2 = (out_pitch_reg_273 + adj_throttle_m3);
+assign add_ln45_1_fu_248_p2 = (sub_ln45_fu_244_p2 + out_yaw_reg_284);
 
 assign add_ln45_fu_208_p2 = (out_roll_fu_170_p1 + adj_throttle_m4);
 
@@ -502,25 +504,25 @@ end
 
 assign correction_in_TREADY = regslice_both_correction_in_V_data_V_U_ack_in;
 
-assign motor_out_TDATA_int_regslice = {{{{sub_ln45_1_fu_249_p2}, {add_ln44_2_fu_239_p2}}, {add_ln43_fu_228_p2}}, {sub_ln42_1_fu_218_p2}};
+assign motor_out_TDATA_int_regslice = {{{{add_ln45_1_fu_248_p2}, {sub_ln44_fu_238_p2}}, {sub_ln43_2_fu_228_p2}}, {add_ln42_1_fu_218_p2}};
 
 assign motor_out_TVALID = regslice_both_motor_out_V_data_V_U_vld_out;
 
+assign out_pitch_fu_174_p3 = {{correction_in_TDATA_int_regslice[63:32]}};
+
 assign out_roll_fu_170_p1 = correction_in_TDATA_int_regslice[31:0];
-
-assign out_yaw_fu_182_p3 = {{correction_in_TDATA_int_regslice[95:64]}};
-
-assign sub_ln42_1_fu_218_p2 = (add_ln42_fu_214_p2 - out_yaw_reg_281);
 
 assign sub_ln42_fu_190_p2 = (adj_throttle_m1 - out_roll_fu_170_p1);
 
-assign sub_ln43_1_fu_224_p2 = (sub_ln43_reg_293 - out_pitch_reg_273);
+assign sub_ln43_1_fu_224_p2 = (sub_ln43_reg_297 - out_pitch_reg_277);
+
+assign sub_ln43_2_fu_228_p2 = (sub_ln43_1_fu_224_p2 - out_yaw_reg_284);
 
 assign sub_ln43_fu_196_p2 = (adj_throttle_m2 - out_roll_fu_170_p1);
 
-assign sub_ln45_1_fu_249_p2 = (sub_ln45_fu_245_p2 - out_yaw_reg_281);
+assign sub_ln44_fu_238_p2 = (add_ln44_1_fu_234_p2 - out_yaw_reg_284);
 
-assign sub_ln45_fu_245_p2 = (add_ln45_reg_303 - out_pitch_reg_273);
+assign sub_ln45_fu_244_p2 = (add_ln45_reg_307 - out_pitch_reg_277);
 
 
 reg find_kernel_block = 0;

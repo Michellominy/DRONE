@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/Vivado/droneLink/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper.tcl"
+  variable script "/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper.tcl"
   variable category "vivado_impl"
 }
 
@@ -109,38 +109,37 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
+  set_param chipscope.maxJobs 1
   set_param general.usePosixSpawnForFork 1
-  set_param chipscope.maxJobs 3
-  set_param runs.launchOptions { -jobs 6  }
+  set_param runs.launchOptions { -jobs 4  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xc7z020clg400-1
-  set_property board_part_repo_paths {C:/Users/lomin/AppData/Roaming/Xilinx/Vivado/2025.2/xhub/board_store/xilinx_board_store} [current_project]
-  set_property board_part tul.com.tw:pynq-z2:part0:1.0 [current_project]
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir C:/Vivado/droneLink/drone_overlay/drone_overlay.cache/wt [current_project]
-  set_property parent.project_path C:/Vivado/droneLink/drone_overlay/drone_overlay.xpr [current_project]
+  set_property webtalk.parent_dir /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.cache/wt [current_project]
+  set_property parent.project_path /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.xpr [current_project]
   set_property ip_repo_paths {
-  C:/Vivado/droneLink/ip_repo/motor_controller_1_0
-  C:/Vivado/droneLink/ip_repo/pca9685_controller_1_0
-  C:/Vivado/droneLink/ip_repo/control_manager_1_0
-  C:/Vivado/droneLink/ip_repo
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/motor_controller_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/imu_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo
 } [current_project]
   update_ip_catalog
-  set_property ip_output_repo C:/Vivado/droneLink/drone_overlay/drone_overlay.cache/ip [current_project]
+  set_property ip_output_repo /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
   set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet C:/Vivado/droneLink/drone_overlay/drone_overlay.runs/synth_1/drone_block_design_wrapper.dcp
+  add_files -quiet /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/synth_1/drone_block_design_wrapper.dcp
   set_msg_config -source 4 -id {BD 41-1661} -limit 0
   set_param project.isImplRun true
-  add_files C:/Vivado/droneLink/drone_overlay/drone_overlay.srcs/sources_1/bd/drone_block_design/drone_block_design.bd
+  add_files /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.srcs/sources_1/bd/drone_block_design/drone_block_design.bd
   set_param project.isImplRun false
 OPTRACE "read constraints: implementation" START { }
-  read_xdc C:/Vivado/droneLink/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc
+  read_xdc /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

@@ -1,9 +1,9 @@
 --Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 --Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
---Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
---Date        : Sat Oct 24 23:04:17 2026
---Host        : Michel-PC running 64-bit major release  (build 9200)
+--Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+--Date        : Sun Dec 20 14:21:47 2026
+--Host        : xilinx-Standard-PC-Q35-ICH9-2009 running 64-bit Ubuntu 24.04.5 LTS
 --Command     : generate_target drone_block_design.bd
 --Design      : drone_block_design
 --Purpose     : IP block netlist
@@ -41,26 +41,7 @@ entity flight_controller_imp_M8VBTD is
 end flight_controller_imp_M8VBTD;
 
 architecture STRUCTURE of flight_controller_imp_M8VBTD is
-  component drone_block_design_mpu6050_axis_ip_0_0 is
-  port (
-    clk : in STD_LOGIC;
-    reset_n : in STD_LOGIC;
-    imu_int : in STD_LOGIC;
-    scl_i : in STD_LOGIC;
-    scl_t : out STD_LOGIC;
-    sda_i : in STD_LOGIC;
-    sda_t : out STD_LOGIC;
-    m_axis_tdata : out STD_LOGIC_VECTOR ( 255 downto 0 );
-    m_axis_tvalid : out STD_LOGIC;
-    m_axis_tready : in STD_LOGIC;
-    m_axis_tlast : out STD_LOGIC;
-    m_axis_tkeep : out STD_LOGIC_VECTOR ( 31 downto 0 );
-    m_axis_tstrb : out STD_LOGIC_VECTOR ( 31 downto 0 );
-    start_init : in STD_LOGIC;
-    ready : out STD_LOGIC
-  );
-  end component drone_block_design_mpu6050_axis_ip_0_0;
-  component drone_block_design_sensor_fusion_0_1 is
+  component drone_block_design_sensor_fusion_0_0 is
   port (
     ap_clk : in STD_LOGIC;
     ap_rst_n : in STD_LOGIC;
@@ -82,10 +63,11 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
     fusion_out_TVALID : out STD_LOGIC;
     roll : out STD_LOGIC_VECTOR ( 31 downto 0 );
     pitch : out STD_LOGIC_VECTOR ( 31 downto 0 );
-    yaw : out STD_LOGIC_VECTOR ( 31 downto 0 )
+    yaw : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    dt : out STD_LOGIC_VECTOR ( 31 downto 0 )
   );
-  end component drone_block_design_sensor_fusion_0_1;
-  component drone_block_design_pid_controller_0_1 is
+  end component drone_block_design_sensor_fusion_0_0;
+  component drone_block_design_pid_controller_0_0 is
   port (
     ap_clk : in STD_LOGIC;
     ap_rst_n : in STD_LOGIC;
@@ -119,7 +101,7 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
     kd_yaw : in STD_LOGIC_VECTOR ( 31 downto 0 );
     reset_states : in STD_LOGIC
   );
-  end component drone_block_design_pid_controller_0_1;
+  end component drone_block_design_pid_controller_0_0;
   component drone_block_design_mixer_module_0_0 is
   port (
     ap_clk : in STD_LOGIC;
@@ -176,7 +158,39 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
     dout : out STD_LOGIC_VECTOR ( 0 to 0 )
   );
   end component drone_block_design_xlconstant_1_0;
-  component drone_block_design_control_manager_0_3 is
+  component drone_block_design_imu_0_0 is
+  port (
+    clk : in STD_LOGIC;
+    reset_n : in STD_LOGIC;
+    imu_int : in STD_LOGIC;
+    scl_i : in STD_LOGIC;
+    scl_t : out STD_LOGIC;
+    sda_i : in STD_LOGIC;
+    sda_t : out STD_LOGIC;
+    m_axis_tdata : out STD_LOGIC_VECTOR ( 255 downto 0 );
+    m_axis_tvalid : out STD_LOGIC;
+    m_axis_tready : in STD_LOGIC;
+    m_axis_tlast : out STD_LOGIC;
+    m_axis_tkeep : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    m_axis_tstrb : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    start_init : in STD_LOGIC;
+    ready : out STD_LOGIC
+  );
+  end component drone_block_design_imu_0_0;
+  component drone_block_design_motor_controller_0_1 is
+  port (
+    clk : in STD_LOGIC;
+    rst : in STD_LOGIC;
+    s_axis_tdata : in STD_LOGIC_VECTOR ( 127 downto 0 );
+    s_axis_tvalid : in STD_LOGIC;
+    s_axis_tready : out STD_LOGIC;
+    start_init : in STD_LOGIC;
+    ready : out STD_LOGIC;
+    e_stop : in STD_LOGIC;
+    motor_pins : out STD_LOGIC_VECTOR ( 3 downto 0 )
+  );
+  end component drone_block_design_motor_controller_0_1;
+  component drone_block_design_control_manager_0_0 is
   port (
     S_AXI_ACLK : in STD_LOGIC;
     S_AXI_ARESETN : in STD_LOGIC;
@@ -219,6 +233,7 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
     pitch : in STD_LOGIC_VECTOR ( 31 downto 0 );
     roll : in STD_LOGIC_VECTOR ( 31 downto 0 );
     yaw : in STD_LOGIC_VECTOR ( 31 downto 0 );
+    dt : in STD_LOGIC_VECTOR ( 31 downto 0 );
     motor_1 : in STD_LOGIC_VECTOR ( 31 downto 0 );
     motor_2 : in STD_LOGIC_VECTOR ( 31 downto 0 );
     motor_3 : in STD_LOGIC_VECTOR ( 31 downto 0 );
@@ -230,21 +245,7 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
     adj_throttle_m4 : out STD_LOGIC_VECTOR ( 31 downto 0 );
     e_stop_out : out STD_LOGIC
   );
-  end component drone_block_design_control_manager_0_3;
-  component drone_block_design_motor_controller_0_0 is
-  port (
-    clk : in STD_LOGIC;
-    rst : in STD_LOGIC;
-    s_axis_tdata : in STD_LOGIC_VECTOR ( 127 downto 0 );
-    s_axis_tvalid : in STD_LOGIC;
-    s_axis_tready : out STD_LOGIC;
-    start_init : in STD_LOGIC;
-    ready : out STD_LOGIC;
-    e_stop : in STD_LOGIC;
-    motor_pins : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    debug_state : out STD_LOGIC_VECTOR ( 7 downto 0 )
-  );
-  end component drone_block_design_motor_controller_0_0;
+  end component drone_block_design_control_manager_0_0;
   signal control_manager_0_adj_throttle_m1 : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal control_manager_0_adj_throttle_m2 : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal control_manager_0_adj_throttle_m3 : STD_LOGIC_VECTOR ( 31 downto 0 );
@@ -268,15 +269,15 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
   signal control_manager_0_setpoint_pitch : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal control_manager_0_setpoint_roll : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal control_manager_0_setpoint_yaw : STD_LOGIC_VECTOR ( 31 downto 0 );
-  signal imu_axis_ip_0_m_axis_TDATA : STD_LOGIC_VECTOR ( 255 downto 0 );
-  signal imu_axis_ip_0_m_axis_TKEEP : STD_LOGIC_VECTOR ( 31 downto 0 );
-  signal imu_axis_ip_0_m_axis_TLAST : STD_LOGIC;
-  signal imu_axis_ip_0_m_axis_TREADY : STD_LOGIC;
-  signal imu_axis_ip_0_m_axis_TSTRB : STD_LOGIC_VECTOR ( 31 downto 0 );
-  signal imu_axis_ip_0_m_axis_TVALID : STD_LOGIC;
-  signal imu_axis_ip_0_ready : STD_LOGIC;
-  signal imu_axis_ip_0_scl_t : STD_LOGIC;
-  signal imu_axis_ip_0_sda_t : STD_LOGIC;
+  signal imu_0_m_axis_TDATA : STD_LOGIC_VECTOR ( 255 downto 0 );
+  signal imu_0_m_axis_TKEEP : STD_LOGIC_VECTOR ( 31 downto 0 );
+  signal imu_0_m_axis_TLAST : STD_LOGIC;
+  signal imu_0_m_axis_TREADY : STD_LOGIC;
+  signal imu_0_m_axis_TSTRB : STD_LOGIC_VECTOR ( 31 downto 0 );
+  signal imu_0_m_axis_TVALID : STD_LOGIC;
+  signal imu_0_ready : STD_LOGIC;
+  signal imu_0_scl_t : STD_LOGIC;
+  signal imu_0_sda_t : STD_LOGIC;
   signal mixer_module_0_motor_1 : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal mixer_module_0_motor_2 : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal mixer_module_0_motor_3 : STD_LOGIC_VECTOR ( 31 downto 0 );
@@ -291,6 +292,7 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
   signal pid_controller_0_correction_out_TREADY : STD_LOGIC;
   signal pid_controller_0_correction_out_TSTRB : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal pid_controller_0_correction_out_TVALID : STD_LOGIC;
+  signal sensor_fusion_0_dt : STD_LOGIC_VECTOR ( 31 downto 0 );
   signal sensor_fusion_0_fusion_out_TDATA : STD_LOGIC_VECTOR ( 127 downto 0 );
   signal sensor_fusion_0_fusion_out_TKEEP : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal sensor_fusion_0_fusion_out_TLAST : STD_LOGIC_VECTOR ( 0 to 0 );
@@ -310,7 +312,6 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
   signal NLW_mixer_module_0_motor_out_TKEEP_UNCONNECTED : STD_LOGIC_VECTOR ( 15 downto 0 );
   signal NLW_mixer_module_0_motor_out_TLAST_UNCONNECTED : STD_LOGIC_VECTOR ( 0 to 0 );
   signal NLW_mixer_module_0_motor_out_TSTRB_UNCONNECTED : STD_LOGIC_VECTOR ( 15 downto 0 );
-  signal NLW_motor_controller_0_debug_state_UNCONNECTED : STD_LOGIC_VECTOR ( 7 downto 0 );
   signal NLW_pid_controller_0_ap_done_UNCONNECTED : STD_LOGIC;
   signal NLW_pid_controller_0_ap_idle_UNCONNECTED : STD_LOGIC;
   signal NLW_pid_controller_0_ap_ready_UNCONNECTED : STD_LOGIC;
@@ -318,7 +319,7 @@ architecture STRUCTURE of flight_controller_imp_M8VBTD is
   signal NLW_sensor_fusion_0_ap_idle_UNCONNECTED : STD_LOGIC;
   signal NLW_sensor_fusion_0_ap_ready_UNCONNECTED : STD_LOGIC;
 begin
-control_manager_0: component drone_block_design_control_manager_0_3
+control_manager_0: component drone_block_design_control_manager_0_0
      port map (
       S_AXI_ACLK => S_AXI_ACLK,
       S_AXI_ARADDR(6 downto 0) => S_AXI_araddr(6 downto 0),
@@ -343,9 +344,10 @@ control_manager_0: component drone_block_design_control_manager_0_3
       adj_throttle_m2(31 downto 0) => control_manager_0_adj_throttle_m2(31 downto 0),
       adj_throttle_m3(31 downto 0) => control_manager_0_adj_throttle_m3(31 downto 0),
       adj_throttle_m4(31 downto 0) => control_manager_0_adj_throttle_m4(31 downto 0),
+      dt(31 downto 0) => sensor_fusion_0_dt(31 downto 0),
       e_stop_out => control_manager_0_e_stop_out,
       fusion_ap_start => control_manager_0_fusion_ap_start,
-      imu_ready => imu_axis_ip_0_ready,
+      imu_ready => imu_0_ready,
       imu_start_init => control_manager_0_imu_start_init,
       kd_pitch(31 downto 0) => control_manager_0_kd_pitch(31 downto 0),
       kd_roll(31 downto 0) => control_manager_0_kd_roll(31 downto 0),
@@ -372,22 +374,22 @@ control_manager_0: component drone_block_design_control_manager_0_3
       setpoint_yaw(31 downto 0) => control_manager_0_setpoint_yaw(31 downto 0),
       yaw(31 downto 0) => sensor_fusion_0_yaw(31 downto 0)
     );
-imu_axis_ip_0: component drone_block_design_mpu6050_axis_ip_0_0
+imu_0: component drone_block_design_imu_0_0
      port map (
       clk => S_AXI_ACLK,
       imu_int => imu_int_0,
-      m_axis_tdata(255 downto 0) => imu_axis_ip_0_m_axis_TDATA(255 downto 0),
-      m_axis_tkeep(31 downto 0) => imu_axis_ip_0_m_axis_TKEEP(31 downto 0),
-      m_axis_tlast => imu_axis_ip_0_m_axis_TLAST,
-      m_axis_tready => imu_axis_ip_0_m_axis_TREADY,
-      m_axis_tstrb(31 downto 0) => imu_axis_ip_0_m_axis_TSTRB(31 downto 0),
-      m_axis_tvalid => imu_axis_ip_0_m_axis_TVALID,
-      ready => imu_axis_ip_0_ready,
+      m_axis_tdata(255 downto 0) => imu_0_m_axis_TDATA(255 downto 0),
+      m_axis_tkeep(31 downto 0) => imu_0_m_axis_TKEEP(31 downto 0),
+      m_axis_tlast => imu_0_m_axis_TLAST,
+      m_axis_tready => imu_0_m_axis_TREADY,
+      m_axis_tstrb(31 downto 0) => imu_0_m_axis_TSTRB(31 downto 0),
+      m_axis_tvalid => imu_0_m_axis_TVALID,
+      ready => imu_0_ready,
       reset_n => S_AXI_ARESETN,
       scl_i => util_ds_buf_0_IOBUF_IO_O(0),
-      scl_t => imu_axis_ip_0_scl_t,
+      scl_t => imu_0_scl_t,
       sda_i => util_ds_buf_1_IOBUF_IO_O(0),
-      sda_t => imu_axis_ip_0_sda_t,
+      sda_t => imu_0_sda_t,
       start_init => control_manager_0_imu_start_init
     );
 mixer_module_0: component drone_block_design_mixer_module_0_0
@@ -419,10 +421,9 @@ mixer_module_0: component drone_block_design_mixer_module_0_0
       motor_out_TSTRB(15 downto 0) => NLW_mixer_module_0_motor_out_TSTRB_UNCONNECTED(15 downto 0),
       motor_out_TVALID => mixer_module_0_motor_out_TVALID
     );
-motor_controller_0: component drone_block_design_motor_controller_0_0
+motor_controller_0: component drone_block_design_motor_controller_0_1
      port map (
       clk => S_AXI_ACLK,
-      debug_state(7 downto 0) => NLW_motor_controller_0_debug_state_UNCONNECTED(7 downto 0),
       e_stop => control_manager_0_e_stop_out,
       motor_pins(3 downto 0) => motor_pins_0(3 downto 0),
       ready => motor_controller_0_ready,
@@ -432,7 +433,7 @@ motor_controller_0: component drone_block_design_motor_controller_0_0
       s_axis_tvalid => mixer_module_0_motor_out_TVALID,
       start_init => control_manager_0_pca_start_init
     );
-pid_controller_0: component drone_block_design_pid_controller_0_1
+pid_controller_0: component drone_block_design_pid_controller_0_0
      port map (
       ap_clk => S_AXI_ACLK,
       ap_done => NLW_pid_controller_0_ap_done_UNCONNECTED,
@@ -466,7 +467,7 @@ pid_controller_0: component drone_block_design_pid_controller_0_1
       setpoint_roll(31 downto 0) => control_manager_0_setpoint_roll(31 downto 0),
       setpoint_yaw(31 downto 0) => control_manager_0_setpoint_yaw(31 downto 0)
     );
-sensor_fusion_0: component drone_block_design_sensor_fusion_0_1
+sensor_fusion_0: component drone_block_design_sensor_fusion_0_0
      port map (
       ap_clk => S_AXI_ACLK,
       ap_done => NLW_sensor_fusion_0_ap_done_UNCONNECTED,
@@ -474,18 +475,19 @@ sensor_fusion_0: component drone_block_design_sensor_fusion_0_1
       ap_ready => NLW_sensor_fusion_0_ap_ready_UNCONNECTED,
       ap_rst_n => S_AXI_ARESETN,
       ap_start => control_manager_0_fusion_ap_start,
+      dt(31 downto 0) => sensor_fusion_0_dt(31 downto 0),
       fusion_out_TDATA(127 downto 0) => sensor_fusion_0_fusion_out_TDATA(127 downto 0),
       fusion_out_TKEEP(15 downto 0) => sensor_fusion_0_fusion_out_TKEEP(15 downto 0),
       fusion_out_TLAST(0) => sensor_fusion_0_fusion_out_TLAST(0),
       fusion_out_TREADY => sensor_fusion_0_fusion_out_TREADY,
       fusion_out_TSTRB(15 downto 0) => sensor_fusion_0_fusion_out_TSTRB(15 downto 0),
       fusion_out_TVALID => sensor_fusion_0_fusion_out_TVALID,
-      imu_in_TDATA(255 downto 0) => imu_axis_ip_0_m_axis_TDATA(255 downto 0),
-      imu_in_TKEEP(31 downto 0) => imu_axis_ip_0_m_axis_TKEEP(31 downto 0),
-      imu_in_TLAST(0) => imu_axis_ip_0_m_axis_TLAST,
-      imu_in_TREADY => imu_axis_ip_0_m_axis_TREADY,
-      imu_in_TSTRB(31 downto 0) => imu_axis_ip_0_m_axis_TSTRB(31 downto 0),
-      imu_in_TVALID => imu_axis_ip_0_m_axis_TVALID,
+      imu_in_TDATA(255 downto 0) => imu_0_m_axis_TDATA(255 downto 0),
+      imu_in_TKEEP(31 downto 0) => imu_0_m_axis_TKEEP(31 downto 0),
+      imu_in_TLAST(0) => imu_0_m_axis_TLAST,
+      imu_in_TREADY => imu_0_m_axis_TREADY,
+      imu_in_TSTRB(31 downto 0) => imu_0_m_axis_TSTRB(31 downto 0),
+      imu_in_TVALID => imu_0_m_axis_TVALID,
       pitch(31 downto 0) => sensor_fusion_0_pitch(31 downto 0),
       roll(31 downto 0) => sensor_fusion_0_roll(31 downto 0),
       yaw(31 downto 0) => sensor_fusion_0_yaw(31 downto 0)
@@ -495,14 +497,14 @@ util_ds_buf_0: component drone_block_design_util_ds_buf_0_0
       IOBUF_IO_I(0) => xlconstant_1_dout(0),
       IOBUF_IO_IO(0) => imu_scl(0),
       IOBUF_IO_O(0) => util_ds_buf_0_IOBUF_IO_O(0),
-      IOBUF_IO_T(0) => imu_axis_ip_0_scl_t
+      IOBUF_IO_T(0) => imu_0_scl_t
     );
 util_ds_buf_1: component drone_block_design_util_ds_buf_1_0
      port map (
       IOBUF_IO_I(0) => xlconstant_0_dout(0),
       IOBUF_IO_IO(0) => imu_sda(0),
       IOBUF_IO_O(0) => util_ds_buf_1_IOBUF_IO_O(0),
-      IOBUF_IO_T(0) => imu_axis_ip_0_sda_t
+      IOBUF_IO_T(0) => imu_0_sda_t
     );
 xlconstant_0: component drone_block_design_xlconstant_0_0
      port map (
@@ -2648,10 +2650,10 @@ entity drone_block_design is
     imu_sda : inout STD_LOGIC_VECTOR ( 0 to 0 );
     motor_pins_0 : out STD_LOGIC_VECTOR ( 3 downto 0 )
   );
-  attribute core_generation_info : string;
-  attribute core_generation_info of drone_block_design : entity is "drone_block_design,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=drone_block_design,x_ipVersion=1.00.a,x_ipLanguage=VHDL,numBlks=24,numReposBlks=18,numNonXlnxBlks=0,numHierBlks=6,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=3,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=26,da_clkrst_cnt=6,da_ps7_cnt=2,synth_mode=Hierarchical}";
-  attribute hw_handoff : string;
-  attribute hw_handoff of drone_block_design : entity is "drone_block_design.hwdef";
+  attribute CORE_GENERATION_INFO : string;
+  attribute CORE_GENERATION_INFO of drone_block_design : entity is "drone_block_design,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=drone_block_design,x_ipVersion=1.00.a,x_ipLanguage=VHDL,numBlks=24,numReposBlks=18,numNonXlnxBlks=3,numHierBlks=6,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=3,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=26,da_clkrst_cnt=8,da_ps7_cnt=2,synth_mode=Hierarchical}";
+  attribute HW_HANDOFF : string;
+  attribute HW_HANDOFF of drone_block_design : entity is "drone_block_design.hwdef";
 end drone_block_design;
 
 architecture STRUCTURE of drone_block_design is
@@ -2912,34 +2914,34 @@ architecture STRUCTURE of drone_block_design is
   signal NLW_rst_ps7_0_100M_bus_struct_reset_UNCONNECTED : STD_LOGIC_VECTOR ( 0 to 0 );
   signal NLW_rst_ps7_0_100M_interconnect_aresetn_UNCONNECTED : STD_LOGIC_VECTOR ( 0 to 0 );
   signal NLW_rst_ps7_0_100M_peripheral_reset_UNCONNECTED : STD_LOGIC_VECTOR ( 0 to 0 );
-  attribute x_interface_info : string;
-  attribute x_interface_info of DDR_cas_n : signal is "xilinx.com:interface:ddrx:1.0 DDR CAS_N";
-  attribute x_interface_info of DDR_ck_n : signal is "xilinx.com:interface:ddrx:1.0 DDR CK_N";
-  attribute x_interface_info of DDR_ck_p : signal is "xilinx.com:interface:ddrx:1.0 DDR CK_P";
-  attribute x_interface_info of DDR_cke : signal is "xilinx.com:interface:ddrx:1.0 DDR CKE";
-  attribute x_interface_info of DDR_cs_n : signal is "xilinx.com:interface:ddrx:1.0 DDR CS_N";
-  attribute x_interface_info of DDR_odt : signal is "xilinx.com:interface:ddrx:1.0 DDR ODT";
-  attribute x_interface_info of DDR_ras_n : signal is "xilinx.com:interface:ddrx:1.0 DDR RAS_N";
-  attribute x_interface_info of DDR_reset_n : signal is "xilinx.com:interface:ddrx:1.0 DDR RESET_N";
-  attribute x_interface_info of DDR_we_n : signal is "xilinx.com:interface:ddrx:1.0 DDR WE_N";
-  attribute x_interface_info of FIXED_IO_ddr_vrn : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRN";
-  attribute x_interface_mode : string;
-  attribute x_interface_mode of FIXED_IO_ddr_vrn : signal is "Master";
-  attribute x_interface_parameter : string;
-  attribute x_interface_parameter of FIXED_IO_ddr_vrn : signal is "XIL_INTERFACENAME FIXED_IO, CAN_DEBUG false";
-  attribute x_interface_info of FIXED_IO_ddr_vrp : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRP";
-  attribute x_interface_info of FIXED_IO_ps_clk : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_CLK";
-  attribute x_interface_info of FIXED_IO_ps_porb : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_PORB";
-  attribute x_interface_info of FIXED_IO_ps_srstb : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_SRSTB";
-  attribute x_interface_info of DDR_addr : signal is "xilinx.com:interface:ddrx:1.0 DDR ADDR";
-  attribute x_interface_mode of DDR_addr : signal is "Master";
-  attribute x_interface_parameter of DDR_addr : signal is "XIL_INTERFACENAME DDR, AXI_ARBITRATION_SCHEME TDM, BURST_LENGTH 8, CAN_DEBUG false, CAS_LATENCY 11, CAS_WRITE_LATENCY 11, CS_ENABLED true, DATA_MASK_ENABLED true, DATA_WIDTH 8, MEMORY_TYPE COMPONENTS, MEM_ADDR_MAP ROW_COLUMN_BANK, SLOT Single, TIMEPERIOD_PS 1250";
-  attribute x_interface_info of DDR_ba : signal is "xilinx.com:interface:ddrx:1.0 DDR BA";
-  attribute x_interface_info of DDR_dm : signal is "xilinx.com:interface:ddrx:1.0 DDR DM";
-  attribute x_interface_info of DDR_dq : signal is "xilinx.com:interface:ddrx:1.0 DDR DQ";
-  attribute x_interface_info of DDR_dqs_n : signal is "xilinx.com:interface:ddrx:1.0 DDR DQS_N";
-  attribute x_interface_info of DDR_dqs_p : signal is "xilinx.com:interface:ddrx:1.0 DDR DQS_P";
-  attribute x_interface_info of FIXED_IO_mio : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO MIO";
+  attribute X_INTERFACE_INFO : string;
+  attribute X_INTERFACE_INFO of DDR_cas_n : signal is "xilinx.com:interface:ddrx:1.0 DDR CAS_N";
+  attribute X_INTERFACE_INFO of DDR_ck_n : signal is "xilinx.com:interface:ddrx:1.0 DDR CK_N";
+  attribute X_INTERFACE_INFO of DDR_ck_p : signal is "xilinx.com:interface:ddrx:1.0 DDR CK_P";
+  attribute X_INTERFACE_INFO of DDR_cke : signal is "xilinx.com:interface:ddrx:1.0 DDR CKE";
+  attribute X_INTERFACE_INFO of DDR_cs_n : signal is "xilinx.com:interface:ddrx:1.0 DDR CS_N";
+  attribute X_INTERFACE_INFO of DDR_odt : signal is "xilinx.com:interface:ddrx:1.0 DDR ODT";
+  attribute X_INTERFACE_INFO of DDR_ras_n : signal is "xilinx.com:interface:ddrx:1.0 DDR RAS_N";
+  attribute X_INTERFACE_INFO of DDR_reset_n : signal is "xilinx.com:interface:ddrx:1.0 DDR RESET_N";
+  attribute X_INTERFACE_INFO of DDR_we_n : signal is "xilinx.com:interface:ddrx:1.0 DDR WE_N";
+  attribute X_INTERFACE_INFO of FIXED_IO_ddr_vrn : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRN";
+  attribute X_INTERFACE_MODE : string;
+  attribute X_INTERFACE_MODE of FIXED_IO_ddr_vrn : signal is "Master";
+  attribute X_INTERFACE_PARAMETER : string;
+  attribute X_INTERFACE_PARAMETER of FIXED_IO_ddr_vrn : signal is "XIL_INTERFACENAME FIXED_IO, CAN_DEBUG false";
+  attribute X_INTERFACE_INFO of FIXED_IO_ddr_vrp : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRP";
+  attribute X_INTERFACE_INFO of FIXED_IO_ps_clk : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_CLK";
+  attribute X_INTERFACE_INFO of FIXED_IO_ps_porb : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_PORB";
+  attribute X_INTERFACE_INFO of FIXED_IO_ps_srstb : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_SRSTB";
+  attribute X_INTERFACE_INFO of DDR_addr : signal is "xilinx.com:interface:ddrx:1.0 DDR ADDR";
+  attribute X_INTERFACE_MODE of DDR_addr : signal is "Master";
+  attribute X_INTERFACE_PARAMETER of DDR_addr : signal is "XIL_INTERFACENAME DDR, AXI_ARBITRATION_SCHEME TDM, BURST_LENGTH 8, CAN_DEBUG false, CAS_LATENCY 11, CAS_WRITE_LATENCY 11, CS_ENABLED true, DATA_MASK_ENABLED true, DATA_WIDTH 8, MEMORY_TYPE COMPONENTS, MEM_ADDR_MAP ROW_COLUMN_BANK, SLOT Single, TIMEPERIOD_PS 1250";
+  attribute X_INTERFACE_INFO of DDR_ba : signal is "xilinx.com:interface:ddrx:1.0 DDR BA";
+  attribute X_INTERFACE_INFO of DDR_dm : signal is "xilinx.com:interface:ddrx:1.0 DDR DM";
+  attribute X_INTERFACE_INFO of DDR_dq : signal is "xilinx.com:interface:ddrx:1.0 DDR DQ";
+  attribute X_INTERFACE_INFO of DDR_dqs_n : signal is "xilinx.com:interface:ddrx:1.0 DDR DQS_N";
+  attribute X_INTERFACE_INFO of DDR_dqs_p : signal is "xilinx.com:interface:ddrx:1.0 DDR DQS_P";
+  attribute X_INTERFACE_INFO of FIXED_IO_mio : signal is "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO MIO";
 begin
 axi_mem_intercon: entity work.drone_block_design_axi_mem_intercon_0
      port map (

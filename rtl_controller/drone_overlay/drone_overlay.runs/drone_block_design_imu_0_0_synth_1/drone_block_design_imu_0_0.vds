@@ -1,0 +1,333 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Dec 19 16:29:27 2026
+# Process ID         : 3808
+# Current directory  : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_imu_0_0_synth_1
+# Command line       : vivado -log drone_block_design_imu_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source drone_block_design_imu_0_0.tcl
+# Log file           : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_imu_0_0_synth_1/drone_block_design_imu_0_0.vds
+# Journal file       : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_imu_0_0_synth_1/vivado.jou
+# Running On         : xilinx-Standard-PC-Q35-ICH9-2009
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen 5 9600X 6-Core Processor
+# CPU Frequency      : 3899.996 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 16694 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20989 MB
+# Available Virtual  : 18169 MB
+#-----------------------------------------------------------
+source drone_block_design_imu_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-2207] Repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0' already exists; ignoring attempt to add it again.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/motor_controller_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/imu_1_0'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/xilinx/2025.2/data/ip'.
+Command: synth_design -top drone_block_design_imu_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3851
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2228.000 ; gain = 482.188 ; free physical = 6797 ; free virtual = 16071
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'drone_block_design_imu_0_0' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_imu_0_0/synth/drone_block_design_imu_0_0.vhd:76]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter I2C_FREQ bound to: 400000 - type: integer 
+INFO: [Synth 8-3491] module 'imu' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/4f16/3190/imu.vhd:5' bound to instance 'U0' of component 'imu' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_imu_0_0/synth/drone_block_design_imu_0_0.vhd:124]
+INFO: [Synth 8-638] synthesizing module 'imu' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/4f16/3190/imu.vhd:35]
+INFO: [Synth 8-638] synthesizing module 'i2c_master' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/4f16/5de9/i2c_master.vhd:38]
+INFO: [Synth 8-256] done synthesizing module 'i2c_master' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/4f16/5de9/i2c_master.vhd:38]
+INFO: [Synth 8-256] done synthesizing module 'imu' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/4f16/3190/imu.vhd:35]
+INFO: [Synth 8-256] done synthesizing module 'drone_block_design_imu_0_0' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_imu_0_0/synth/drone_block_design_imu_0_0.vhd:76]
+WARNING: [Synth 8-6014] Unused sequential element raw_bytes_reg[20] was removed.  [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/4f16/3190/imu.vhd:162]
+WARNING: [Synth 8-6014] Unused sequential element raw_bytes_reg[21] was removed.  [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/4f16/3190/imu.vhd:162]
+INFO: [Synth 8-7129] Port scl_i in module i2c_master is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2335.938 ; gain = 590.125 ; free physical = 6679 ; free virtual = 15956
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2347.812 ; gain = 602.000 ; free physical = 6679 ; free virtual = 15956
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2347.812 ; gain = 602.000 ; free physical = 6679 ; free virtual = 15956
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2347.812 ; gain = 0.000 ; free physical = 6679 ; free virtual = 15956
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2454.551 ; gain = 0.000 ; free physical = 6674 ; free virtual = 15961
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2454.586 ; gain = 0.000 ; free physical = 6674 ; free virtual = 15962
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2454.586 ; gain = 708.773 ; free physical = 6707 ; free virtual = 15995
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2462.555 ; gain = 716.742 ; free physical = 6707 ; free virtual = 15995
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2462.555 ; gain = 716.742 ; free physical = 6707 ; free virtual = 15995
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'i2c_master'
+INFO: [Synth 8-802] inferred FSM for state register 'imu_state_reg' in module 'imu'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                             0000 |                             0000
+                   start |                             0001 |                             0001
+               chk_phase |                             0010 |                             0010
+               write_bit |                             0011 |                             0011
+                 get_ack |                             0100 |                             0100
+                 restart |                             0101 |                             0101
+                read_bit |                             0110 |                             0110
+                send_ack |                             0111 |                             0111
+                    stop |                             1000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'i2c_master'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 st_idle |                             0000 |                             0000
+                st_reset |                             0001 |                             0001
+         st_hw_reset_cmd |                             0010 |                             0010
+        st_hw_reset_wait |                             0011 |                             0011
+       st_hw_reset_delay |                             0100 |                             0100
+             st_init_cmd |                             0101 |                             0101
+           st_init_delay |                             0110 |                             0111
+            st_init_wait |                             0111 |                             0110
+             st_wait_int |                             1000 |                             1000
+            st_burst_cmd |                             1001 |                             1001
+           st_burst_wait |                             1010 |                             1010
+               st_stream |                             1011 |                             1011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'imu_state_reg' using encoding 'sequential' in module 'imu'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2462.555 ; gain = 716.742 ; free physical = 6701 ; free virtual = 15990
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   24 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    6 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---Registers : 
+	              256 Bit    Registers := 1     
+	               32 Bit    Registers := 2     
+	               24 Bit    Registers := 2     
+	                8 Bit    Registers := 29    
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 17    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 1     
+	  12 Input   32 Bit        Muxes := 2     
+	  12 Input   24 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 1     
+	   9 Input    8 Bit        Muxes := 3     
+	  12 Input    8 Bit        Muxes := 2     
+	  12 Input    6 Bit        Muxes := 1     
+	  12 Input    5 Bit        Muxes := 1     
+	   9 Input    4 Bit        Muxes := 1     
+	   8 Input    4 Bit        Muxes := 1     
+	   5 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 7     
+	  12 Input    4 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   9 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   9 Input    2 Bit        Muxes := 1     
+	  12 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 53    
+	   4 Input    1 Bit        Muxes := 8     
+	   5 Input    1 Bit        Muxes := 2     
+	   8 Input    1 Bit        Muxes := 2     
+	   9 Input    1 Bit        Muxes := 18    
+	  12 Input    1 Bit        Muxes := 37    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7129] Port scl_i in module i2c_master is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 2462.555 ; gain = 716.742 ; free physical = 6696 ; free virtual = 15985
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+--------------------+---------------+----------------+
+|Module Name | RTL Object         | Depth x Width | Implemented As | 
++------------+--------------------+---------------+----------------+
+|imu         | INIT_REGS[0][addr] | 64x7          | LUT            | 
+|imu         | INIT_REGS[0][addr] | 64x7          | LUT            | 
++------------+--------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2462.555 ; gain = 716.742 ; free physical = 6707 ; free virtual = 15996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2462.555 ; gain = 716.742 ; free physical = 6707 ; free virtual = 15996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.367 ; gain = 804.555 ; free physical = 6601 ; free virtual = 15891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.367 ; gain = 804.555 ; free physical = 6601 ; free virtual = 15891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.367 ; gain = 804.555 ; free physical = 6601 ; free virtual = 15891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.367 ; gain = 804.555 ; free physical = 6601 ; free virtual = 15891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.367 ; gain = 804.555 ; free physical = 6601 ; free virtual = 15891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.367 ; gain = 804.555 ; free physical = 6601 ; free virtual = 15891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    29|
+|2     |LUT1   |     3|
+|3     |LUT2   |    92|
+|4     |LUT3   |    68|
+|5     |LUT4   |    61|
+|6     |LUT5   |    36|
+|7     |LUT6   |   124|
+|8     |FDRE   |   599|
+|9     |FDSE   |     3|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.367 ; gain = 804.555 ; free physical = 6601 ; free virtual = 15891
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2550.367 ; gain = 697.781 ; free physical = 6612 ; free virtual = 15901
+Synthesis Optimization Complete : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2550.375 ; gain = 804.555 ; free physical = 6612 ; free virtual = 15901
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2566.211 ; gain = 0.000 ; free physical = 6768 ; free virtual = 16057
+INFO: [Netlist 29-17] Analyzing 29 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2683.848 ; gain = 0.000 ; free physical = 6675 ; free virtual = 15965
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 22edeee5
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 7 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2683.883 ; gain = 1118.773 ; free physical = 6675 ; free virtual = 15965
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1806.610; main = 1806.610; forked = 283.107
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3456.770; main = 2683.852; forked = 994.211
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2707.859 ; gain = 0.000 ; free physical = 6675 ; free virtual = 15964
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_imu_0_0_synth_1/drone_block_design_imu_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP drone_block_design_imu_0_0, cache-ID = 08d5ab02ff0d29cb
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2707.859 ; gain = 0.000 ; free physical = 6676 ; free virtual = 15967
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_imu_0_0_synth_1/drone_block_design_imu_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file drone_block_design_imu_0_0_utilization_synth.rpt -pb drone_block_design_imu_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 19 16:29:45 2026...

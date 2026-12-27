@@ -9,8 +9,8 @@
    "Color Coded_ScaleFactor":"1.0",
    "Color Coded_TopLeft":"-170,-117",
    "Default View_Layers":"/processing_system7_0_FCLK_RESET0_N:true|/processing_system7_0_FCLK_CLK0:true|/rst_ps7_0_100M_peripheral_aresetn:true|",
-   "Default View_ScaleFactor":"0.75793",
-   "Default View_TopLeft":"-112,-206",
+   "Default View_ScaleFactor":"0.987328",
+   "Default View_TopLeft":"184,-52",
    "Display-IntfAXI3":"true",
    "Display-IntfAXI4Lite":"true",
    "Display-IntfAXIStream":"true",
@@ -56,36 +56,36 @@ pagesize -pg 1 -db -bbox -sgen -120 0 1040 440
    "Reduced Jogs_Layers":"/processing_system7_0_FCLK_CLK0:true|/processing_system7_0_FCLK_RESET0_N:true|/rst_ps7_0_100M_peripheral_aresetn:true|",
    "Reduced Jogs_ScaleFactor":"0.42947",
    "Reduced Jogs_TopLeft":"-878,0",
-   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
 #  -string -flagsOSRD
 preplace port FIXED_IO -pg 1 -lvl 4 -x 1520 -y 110 -defaultsOSRD
-preplace port DDR -pg 1 -lvl 4 -x 1520 -y 90 -defaultsOSRD
-preplace port port-id_imu_int_0 -pg 1 -lvl 0 -x 0 -y 500 -defaultsOSRD
+preplace port DDR -pg 1 -lvl 4 -x 1520 -y 80 -defaultsOSRD
+preplace port port-id_imu_int_0 -pg 1 -lvl 0 -x -10 -y 500 -defaultsOSRD
 preplace portBus imu_scl -pg 1 -lvl 4 -x 1520 -y 420 -defaultsOSRD
-preplace portBus imu_sda -pg 1 -lvl 4 -x 1520 -y 480 -defaultsOSRD
+preplace portBus imu_sda -pg 1 -lvl 4 -x 1520 -y 470 -defaultsOSRD
 preplace portBus motor_pins_0 -pg 1 -lvl 4 -x 1520 -y 500 -defaultsOSRD
 preplace inst processing_system7_0 -pg 1 -lvl 3 -x 1146 -y 140 -defaultsOSRD
 preplace inst axi_mem_intercon -pg 1 -lvl 2 -x 560 -y 140 -defaultsOSRD
 preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 200 -y 400 -defaultsOSRD
 preplace inst flight_controller -pg 1 -lvl 3 -x 1146 -y 450 -defaultsOSRD -resize 572 188
-preplace netloc Net 1 3 1 1470J 410n
-preplace netloc Net1 1 3 1 1460J 450n
+preplace netloc Net 1 3 1 1480J 410n
+preplace netloc Net1 1 3 1 1470J 450n
+preplace netloc flight_controller_motor_pins_0 1 3 1 1480 490n
 preplace netloc imu_int_0_1 1 0 3 NJ 500 NJ 500 NJ
-preplace netloc processing_system7_0_FCLK_CLK0 1 0 4 20 220 400 -30 826 250 1460
-preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 4 30 300 NJ 300 NJ 300 1470
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 4 10 220 400 -30 826 250 1470
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 4 20 300 NJ 300 NJ 300 1460
 preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 2 410 460 NJ
-preplace netloc flight_controller_motor_pins_0 1 3 1 1470 490n
 preplace netloc axi_mem_intercon_M00_AXI 1 2 1 836 120n
 preplace netloc axi_mem_intercon_M01_AXI 1 2 1 710 140n
-preplace netloc processing_system7_0_DDR 1 3 1 NJ 90
+preplace netloc processing_system7_0_DDR 1 3 1 1480J 80n
 preplace netloc processing_system7_0_FIXED_IO 1 3 1 NJ 110
-preplace netloc processing_system7_0_M_AXI_GP0 1 1 3 410 -20 NJ -20 1460
-levelinfo -pg 1 0 200 560 1146 1520
-pagesize -pg 1 -db -bbox -sgen -120 -40 3560 1560
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 3 410 -20 NJ -20 1470
+levelinfo -pg 1 -10 200 560 1146 1520
+pagesize -pg 1 -db -bbox -sgen -130 -40 3560 1560
 "
 }
 {
    "da_axi4_cnt":"26",
-   "da_clkrst_cnt":"6",
+   "da_clkrst_cnt":"8",
    "da_ps7_cnt":"2"
 }

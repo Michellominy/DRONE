@@ -29,7 +29,6 @@
       },
       "rst_ps7_0_100M": "",
       "flight_controller": {
-        "imu_axis_ip_0": "",
         "sensor_fusion_0": "",
         "pid_controller_0": "",
         "mixer_module_0": "",
@@ -37,8 +36,9 @@
         "util_ds_buf_1": "",
         "xlconstant_0": "",
         "xlconstant_1": "",
-        "control_manager_0": "",
-        "motor_controller_0": ""
+        "imu_0": "",
+        "motor_controller_0": "",
+        "control_manager_0": ""
       }
     },
     "interface_ports": {
@@ -248,7 +248,7 @@
         "vlnv": "xilinx.com:ip:processing_system7:5.5",
         "ip_revision": "8",
         "xci_name": "drone_block_design_processing_system7_0_0",
-        "xci_path": "ip\\drone_block_design_processing_system7_0_0\\drone_block_design_processing_system7_0_0.xci",
+        "xci_path": "ip/drone_block_design_processing_system7_0_0/drone_block_design_processing_system7_0_0.xci",
         "inst_hier_path": "processing_system7_0",
         "has_run_ip_tcl": "true",
         "parameters": {
@@ -1975,7 +1975,7 @@
       },
       "axi_mem_intercon": {
         "vlnv": "xilinx.com:ip:axi_interconnect:2.1",
-        "xci_path": "ip\\drone_block_design_axi_mem_intercon_0\\drone_block_design_axi_mem_intercon_0.xci",
+        "xci_path": "ip/drone_block_design_axi_mem_intercon_0/drone_block_design_axi_mem_intercon_0.xci",
         "inst_hier_path": "axi_mem_intercon",
         "xci_name": "drone_block_design_axi_mem_intercon_0",
         "parameters": {
@@ -2113,7 +2113,7 @@
             "vlnv": "xilinx.com:ip:axi_crossbar:2.1",
             "ip_revision": "38",
             "xci_name": "drone_block_design_axi_mem_intercon_imp_xbar_0",
-            "xci_path": "ip\\drone_block_design_axi_mem_intercon_imp_xbar_0\\drone_block_design_axi_mem_intercon_imp_xbar_0.xci",
+            "xci_path": "ip/drone_block_design_axi_mem_intercon_imp_xbar_0/drone_block_design_axi_mem_intercon_imp_xbar_0.xci",
             "inst_hier_path": "axi_mem_intercon/xbar",
             "has_run_ip_tcl": "true",
             "parameters": {
@@ -2237,7 +2237,7 @@
                 "vlnv": "xilinx.com:ip:axi_protocol_converter:2.1",
                 "ip_revision": "37",
                 "xci_name": "drone_block_design_axi_mem_intercon_imp_auto_pc_2",
-                "xci_path": "ip\\drone_block_design_axi_mem_intercon_imp_auto_pc_2\\drone_block_design_axi_mem_intercon_imp_auto_pc_2.xci",
+                "xci_path": "ip/drone_block_design_axi_mem_intercon_imp_auto_pc_2/drone_block_design_axi_mem_intercon_imp_auto_pc_2.xci",
                 "inst_hier_path": "axi_mem_intercon/s00_couplers/auto_pc",
                 "has_run_ip_tcl": "true",
                 "parameters": {
@@ -2280,7 +2280,7 @@
                 "vlnv": "xilinx.com:ip:axi_dwidth_converter:2.1",
                 "ip_revision": "37",
                 "xci_name": "drone_block_design_axi_mem_intercon_imp_auto_us_0",
-                "xci_path": "ip\\drone_block_design_axi_mem_intercon_imp_auto_us_0\\drone_block_design_axi_mem_intercon_imp_auto_us_0.xci",
+                "xci_path": "ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0.xci",
                 "inst_hier_path": "axi_mem_intercon/s00_couplers/auto_us",
                 "has_run_ip_tcl": "true",
                 "parameters": {
@@ -2421,7 +2421,7 @@
                 "vlnv": "xilinx.com:ip:axi_protocol_converter:2.1",
                 "ip_revision": "37",
                 "xci_name": "drone_block_design_axi_mem_intercon_imp_auto_pc_0",
-                "xci_path": "ip\\drone_block_design_axi_mem_intercon_imp_auto_pc_0\\drone_block_design_axi_mem_intercon_imp_auto_pc_0.xci",
+                "xci_path": "ip/drone_block_design_axi_mem_intercon_imp_auto_pc_0/drone_block_design_axi_mem_intercon_imp_auto_pc_0.xci",
                 "inst_hier_path": "axi_mem_intercon/m00_couplers/auto_pc",
                 "has_run_ip_tcl": "true",
                 "parameters": {
@@ -2554,7 +2554,7 @@
                 "vlnv": "xilinx.com:ip:axi_dwidth_converter:2.1",
                 "ip_revision": "37",
                 "xci_name": "drone_block_design_axi_mem_intercon_imp_auto_ds_0",
-                "xci_path": "ip\\drone_block_design_axi_mem_intercon_imp_auto_ds_0\\drone_block_design_axi_mem_intercon_imp_auto_ds_0.xci",
+                "xci_path": "ip/drone_block_design_axi_mem_intercon_imp_auto_ds_0/drone_block_design_axi_mem_intercon_imp_auto_ds_0.xci",
                 "inst_hier_path": "axi_mem_intercon/m01_couplers/auto_ds",
                 "has_run_ip_tcl": "true",
                 "parameters": {
@@ -2597,7 +2597,7 @@
                 "vlnv": "xilinx.com:ip:axi_protocol_converter:2.1",
                 "ip_revision": "37",
                 "xci_name": "drone_block_design_axi_mem_intercon_imp_auto_pc_1",
-                "xci_path": "ip\\drone_block_design_axi_mem_intercon_imp_auto_pc_1\\drone_block_design_axi_mem_intercon_imp_auto_pc_1.xci",
+                "xci_path": "ip/drone_block_design_axi_mem_intercon_imp_auto_pc_1/drone_block_design_axi_mem_intercon_imp_auto_pc_1.xci",
                 "inst_hier_path": "axi_mem_intercon/m01_couplers/auto_pc",
                 "has_run_ip_tcl": "true",
                 "parameters": {
@@ -2828,7 +2828,7 @@
         "vlnv": "xilinx.com:ip:proc_sys_reset:5.0",
         "ip_revision": "17",
         "xci_name": "drone_block_design_rst_ps7_0_100M_2",
-        "xci_path": "ip\\drone_block_design_rst_ps7_0_100M_2\\drone_block_design_rst_ps7_0_100M_2.xci",
+        "xci_path": "ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2.xci",
         "inst_hier_path": "rst_ps7_0_100M",
         "has_run_ip_tcl": "true"
       },
@@ -2875,35 +2875,27 @@
           }
         },
         "components": {
-          "imu_axis_ip_0": {
-            "vlnv": "xilinx.com:user:imu_axis_ip:1.0",
-            "ip_revision": "15",
-            "xci_name": "drone_block_design_mpu6050_axis_ip_0_0",
-            "xci_path": "ip\\drone_block_design_mpu6050_axis_ip_0_0\\drone_block_design_mpu6050_axis_ip_0_0.xci",
-            "inst_hier_path": "flight_controller/imu_axis_ip_0",
-            "has_run_ip_tcl": "true"
-          },
           "sensor_fusion_0": {
             "vlnv": "xilinx.com:hls:sensor_fusion:1.0",
-            "ip_revision": "2114823007",
-            "xci_name": "drone_block_design_sensor_fusion_0_1",
-            "xci_path": "ip\\drone_block_design_sensor_fusion_0_1\\drone_block_design_sensor_fusion_0_1.xci",
+            "ip_revision": "2114925379",
+            "xci_name": "drone_block_design_sensor_fusion_0_0",
+            "xci_path": "ip/drone_block_design_sensor_fusion_0_0/drone_block_design_sensor_fusion_0_0.xci",
             "inst_hier_path": "flight_controller/sensor_fusion_0",
             "has_run_ip_tcl": "true"
           },
           "pid_controller_0": {
             "vlnv": "xilinx.com:hls:pid_controller:1.0",
             "ip_revision": "2114825851",
-            "xci_name": "drone_block_design_pid_controller_0_1",
-            "xci_path": "ip\\drone_block_design_pid_controller_0_1\\drone_block_design_pid_controller_0_1.xci",
+            "xci_name": "drone_block_design_pid_controller_0_0",
+            "xci_path": "ip/drone_block_design_pid_controller_0_0/drone_block_design_pid_controller_0_0.xci",
             "inst_hier_path": "flight_controller/pid_controller_0",
             "has_run_ip_tcl": "true"
           },
           "mixer_module_0": {
             "vlnv": "xilinx.com:hls:mixer_module:1.0",
-            "ip_revision": "2114834976",
+            "ip_revision": "2114895400",
             "xci_name": "drone_block_design_mixer_module_0_0",
-            "xci_path": "ip\\drone_block_design_mixer_module_0_0\\drone_block_design_mixer_module_0_0.xci",
+            "xci_path": "ip/drone_block_design_mixer_module_0_0/drone_block_design_mixer_module_0_0.xci",
             "inst_hier_path": "flight_controller/mixer_module_0",
             "has_run_ip_tcl": "true"
           },
@@ -2911,7 +2903,7 @@
             "vlnv": "xilinx.com:ip:util_ds_buf:2.2",
             "ip_revision": "9",
             "xci_name": "drone_block_design_util_ds_buf_0_0",
-            "xci_path": "ip\\drone_block_design_util_ds_buf_0_0\\drone_block_design_util_ds_buf_0_0.xci",
+            "xci_path": "ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0.xci",
             "inst_hier_path": "flight_controller/util_ds_buf_0",
             "has_run_ip_tcl": "true",
             "parameters": {
@@ -2924,7 +2916,7 @@
             "vlnv": "xilinx.com:ip:util_ds_buf:2.2",
             "ip_revision": "9",
             "xci_name": "drone_block_design_util_ds_buf_1_0",
-            "xci_path": "ip\\drone_block_design_util_ds_buf_1_0\\drone_block_design_util_ds_buf_1_0.xci",
+            "xci_path": "ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0.xci",
             "inst_hier_path": "flight_controller/util_ds_buf_1",
             "has_run_ip_tcl": "true",
             "parameters": {
@@ -2937,7 +2929,7 @@
             "vlnv": "xilinx.com:ip:xlconstant:1.1",
             "ip_revision": "10",
             "xci_name": "drone_block_design_xlconstant_0_0",
-            "xci_path": "ip\\drone_block_design_xlconstant_0_0\\drone_block_design_xlconstant_0_0.xci",
+            "xci_path": "ip/drone_block_design_xlconstant_0_0/drone_block_design_xlconstant_0_0.xci",
             "inst_hier_path": "flight_controller/xlconstant_0",
             "has_run_ip_tcl": "true",
             "parameters": {
@@ -2950,7 +2942,7 @@
             "vlnv": "xilinx.com:ip:xlconstant:1.1",
             "ip_revision": "10",
             "xci_name": "drone_block_design_xlconstant_1_0",
-            "xci_path": "ip\\drone_block_design_xlconstant_1_0\\drone_block_design_xlconstant_1_0.xci",
+            "xci_path": "ip/drone_block_design_xlconstant_1_0/drone_block_design_xlconstant_1_0.xci",
             "inst_hier_path": "flight_controller/xlconstant_1",
             "has_run_ip_tcl": "true",
             "parameters": {
@@ -2959,21 +2951,70 @@
               }
             }
           },
-          "control_manager_0": {
-            "vlnv": "xilinx.com:user:control_manager:1.0",
-            "ip_revision": "17",
-            "xci_name": "drone_block_design_control_manager_0_3",
-            "xci_path": "ip\\drone_block_design_control_manager_0_3\\drone_block_design_control_manager_0_3.xci",
-            "inst_hier_path": "flight_controller/control_manager_0",
-            "has_run_ip_tcl": "true"
+          "imu_0": {
+            "vlnv": "user.org:user:imu:1.0",
+            "ip_revision": "13",
+            "xci_name": "drone_block_design_imu_0_0",
+            "xci_path": "ip/drone_block_design_imu_0_0/drone_block_design_imu_0_0.xci",
+            "inst_hier_path": "flight_controller/imu_0",
+            "has_run_ip_tcl": "true",
+            "interface_ports": {
+              "m_axis": {
+                "bd_attributes": {
+                  "TYPE": {
+                    "value": "END_POINT",
+                    "value_src": "auto"
+                  }
+                },
+                "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+                "mode": "Master",
+                "address_space_ref": "m_axis",
+                "base_address": {
+                  "minimum": "0x00000000",
+                  "maximum": "0x0000FFFF",
+                  "width": "16"
+                }
+              }
+            },
+            "addressing": {
+              "address_spaces": {
+                "m_axis": {
+                  "range": "64K",
+                  "width": "1"
+                }
+              }
+            }
           },
           "motor_controller_0": {
-            "vlnv": "xilinx.com:user:motor_controller:1.0",
+            "vlnv": "user.org:user:motor_controller:1.0",
             "ip_revision": "8",
-            "xci_name": "drone_block_design_motor_controller_0_0",
-            "xci_path": "ip\\drone_block_design_motor_controller_0_0\\drone_block_design_motor_controller_0_0.xci",
+            "xci_name": "drone_block_design_motor_controller_0_1",
+            "xci_path": "ip/drone_block_design_motor_controller_0_1/drone_block_design_motor_controller_0_1.xci",
             "inst_hier_path": "flight_controller/motor_controller_0",
-            "has_run_ip_tcl": "true"
+            "has_run_ip_tcl": "true",
+            "parameters": {
+              "MAX_ALLOWED_MOTOR_US": {
+                "value": "1800"
+              },
+              "MIN_ALLOWED_MOTOR_US": {
+                "value": "1100"
+              }
+            }
+          },
+          "control_manager_0": {
+            "vlnv": "user.org:user:control_manager:1.0",
+            "ip_revision": "4",
+            "xci_name": "drone_block_design_control_manager_0_0",
+            "xci_path": "ip/drone_block_design_control_manager_0_0/drone_block_design_control_manager_0_0.xci",
+            "inst_hier_path": "flight_controller/control_manager_0",
+            "has_run_ip_tcl": "true",
+            "interface_ports": {
+              "S_AXI": {
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+                "mode": "Slave",
+                "memory_map_ref": "S_AXI"
+              }
+            }
           }
         },
         "interface_nets": {
@@ -2983,16 +3024,16 @@
               "control_manager_0/S_AXI"
             ]
           },
-          "imu_axis_ip_0_m_axis": {
+          "imu_0_m_axis": {
             "interface_ports": [
-              "imu_axis_ip_0/m_axis",
+              "imu_0/m_axis",
               "sensor_fusion_0/imu_in"
             ]
           },
           "mixer_module_0_motor_out": {
             "interface_ports": [
               "mixer_module_0/motor_out",
-              "motor_controller_0/S_AXIS"
+              "motor_controller_0/mixer_out"
             ]
           },
           "pid_controller_0_correction_out": {
@@ -3024,23 +3065,23 @@
           "S_AXI_ACLK_1": {
             "ports": [
               "S_AXI_ACLK",
-              "imu_axis_ip_0/clk",
-              "sensor_fusion_0/ap_clk",
               "pid_controller_0/ap_clk",
+              "motor_controller_0/clk",
               "mixer_module_0/ap_clk",
               "control_manager_0/S_AXI_ACLK",
-              "motor_controller_0/clk"
+              "imu_0/clk",
+              "sensor_fusion_0/ap_clk"
             ]
           },
           "S_AXI_ARESETN_1": {
             "ports": [
               "S_AXI_ARESETN",
-              "imu_axis_ip_0/reset_n",
-              "sensor_fusion_0/ap_rst_n",
               "pid_controller_0/ap_rst_n",
+              "motor_controller_0/rst",
               "mixer_module_0/ap_rst_n",
               "control_manager_0/S_AXI_ARESETN",
-              "motor_controller_0/rst"
+              "imu_0/reset_n",
+              "sensor_fusion_0/ap_rst_n"
             ]
           },
           "control_manager_0_adj_throttle_m1": {
@@ -3082,7 +3123,7 @@
           "control_manager_0_imu_start_init": {
             "ports": [
               "control_manager_0/imu_start_init",
-              "imu_axis_ip_0/start_init"
+              "imu_0/start_init"
             ]
           },
           "control_manager_0_kd_pitch": {
@@ -3181,28 +3222,28 @@
               "pid_controller_0/setpoint_yaw"
             ]
           },
-          "imu_axis_ip_0_ready": {
+          "imu_0_ready": {
             "ports": [
-              "imu_axis_ip_0/ready",
+              "imu_0/ready",
               "control_manager_0/imu_ready"
             ]
           },
-          "imu_axis_ip_0_scl_t": {
+          "imu_0_scl_t": {
             "ports": [
-              "imu_axis_ip_0/scl_t",
+              "imu_0/scl_t",
               "util_ds_buf_0/IOBUF_IO_T"
             ]
           },
-          "imu_axis_ip_0_sda_t": {
+          "imu_0_sda_t": {
             "ports": [
-              "imu_axis_ip_0/sda_t",
+              "imu_0/sda_t",
               "util_ds_buf_1/IOBUF_IO_T"
             ]
           },
           "imu_int_0_1": {
             "ports": [
               "imu_int_0",
-              "imu_axis_ip_0/imu_int"
+              "imu_0/imu_int"
             ]
           },
           "mixer_module_0_motor_1": {
@@ -3241,6 +3282,12 @@
               "control_manager_0/pca_ready"
             ]
           },
+          "sensor_fusion_0_dt": {
+            "ports": [
+              "sensor_fusion_0/dt",
+              "control_manager_0/dt"
+            ]
+          },
           "sensor_fusion_0_pitch": {
             "ports": [
               "sensor_fusion_0/pitch",
@@ -3262,13 +3309,13 @@
           "util_ds_buf_0_IOBUF_IO_O": {
             "ports": [
               "util_ds_buf_0/IOBUF_IO_O",
-              "imu_axis_ip_0/scl_i"
+              "imu_0/scl_i"
             ]
           },
           "util_ds_buf_1_IOBUF_IO_O": {
             "ports": [
               "util_ds_buf_1/IOBUF_IO_O",
-              "imu_axis_ip_0/sda_i"
+              "imu_0/sda_i"
             ]
           },
           "xlconstant_0_dout": {
@@ -3382,8 +3429,8 @@
             "segments": {
               "SEG_control_manager_0_reg0": {
                 "address_block": "/flight_controller/control_manager_0/S_AXI/reg0",
-                "offset": "0x43C00000",
-                "range": "64K"
+                "offset": "0x40000000",
+                "range": "4K"
               },
               "SEG_processing_system7_0_HP0_DDR_LOWOCM": {
                 "address_block": "/processing_system7_0/S_AXI_HP0/HP0_DDR_LOWOCM",

@@ -60,9 +60,9 @@ attribute shreg_extract : string;
     signal c_1_fu_44 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     signal c_3_fu_128_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal icmp_ln283_1_fu_100_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal tmp_7_fu_114_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_9_fu_114_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal icmp_ln283_fu_122_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal tmp_7_fu_114_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_9_fu_114_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_done_reg : STD_LOGIC := '0';
     signal ap_continue_int : STD_LOGIC;
     signal ap_done_int : STD_LOGIC;
@@ -71,8 +71,8 @@ attribute shreg_extract : string;
     signal ap_start_int : STD_LOGIC;
     signal ap_ready_sig : STD_LOGIC;
     signal ap_done_sig : STD_LOGIC;
-    signal tmp_7_fu_114_p0 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_7_fu_114_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal tmp_9_fu_114_p0 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_9_fu_114_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_ce_reg : STD_LOGIC;
 
     component sensor_fusion_ctlz_32_32_1_1 IS
@@ -109,8 +109,8 @@ begin
         din_WIDTH => 32,
         dout_WIDTH => 32)
     port map (
-        din => tmp_7_fu_114_p1,
-        dout => tmp_7_fu_114_p3);
+        din => tmp_9_fu_114_p1,
+        dout => tmp_9_fu_114_p3);
 
     flow_control_loop_pipe_sequential_init_U : component sensor_fusion_flow_control_loop_pipe_sequential_init
     port map (
@@ -273,11 +273,11 @@ begin
     end process;
 
     c_2_fu_136_p3 <= 
-        tmp_7_fu_114_p3 when (icmp_ln283_fu_122_p2(0) = '1') else 
+        tmp_9_fu_114_p3 when (icmp_ln283_fu_122_p2(0) = '1') else 
         c_fu_40;
     c_3_fu_128_p3 <= 
         c_1_fu_44 when (icmp_ln283_fu_122_p2(0) = '1') else 
-        tmp_7_fu_114_p3;
+        tmp_9_fu_114_p3;
     c_out <= c_fu_40;
 
     c_out_ap_vld_assign_proc : process(ap_CS_fsm_state1, ap_block_state1_pp0_stage0_iter0, icmp_ln282_fu_82_p2, ap_loop_exit_ready)
@@ -292,7 +292,7 @@ begin
     icmp_ln282_fu_82_p2 <= "1" when (ap_sig_allocacmp_i_1 = ap_const_lv2_2) else "0";
     icmp_ln283_1_fu_100_p2 <= "1" when (ap_sig_allocacmp_i_1 = ap_const_lv2_1) else "0";
     icmp_ln283_fu_122_p2 <= "1" when (ap_sig_allocacmp_i_1 = ap_const_lv2_0) else "0";
-    tmp_7_fu_114_p1 <= 
+    tmp_9_fu_114_p1 <= 
         out_bits_1 when (icmp_ln283_1_fu_100_p2(0) = '1') else 
         out_bits;
 end behav;

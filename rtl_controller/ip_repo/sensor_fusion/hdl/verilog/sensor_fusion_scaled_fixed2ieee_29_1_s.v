@@ -77,7 +77,7 @@ wire   [12:0] trunc_ln276_fu_108_p1;
 wire   [8:0] sub_ln300_fu_140_p2;
 wire  signed [31:0] sext_ln300_fu_146_p1;
 wire   [31:0] newexp_fu_150_p2;
-wire   [0:0] tmp_25_fu_156_p3;
+wire   [0:0] tmp_11_fu_156_p3;
 wire   [0:0] or_ln306_fu_164_p2;
 wire   [22:0] phitmp1_fu_173_p4;
 wire   [7:0] empty_fu_169_p1;
@@ -348,7 +348,7 @@ assign icmp_ln306_fu_129_p2 = ((in_r == 29'd0) ? 1'b1 : 1'b0);
 
 assign newexp_fu_150_p2 = ($signed(sext_ln300_fu_146_p1) - $signed(shift_2_loc_fu_50));
 
-assign or_ln306_fu_164_p2 = (tmp_25_fu_156_p3 | icmp_ln306_reg_261);
+assign or_ln306_fu_164_p2 = (tmp_11_fu_156_p3 | icmp_ln306_reg_261);
 
 assign out_bits_1_fu_112_p3 = {{trunc_ln276_fu_108_p1}, {19'd262144}};
 
@@ -366,7 +366,7 @@ assign sub_ln300_fu_140_p2 = (9'd127 - prescale);
 
 assign t_fu_199_p3 = {{out_exp_fu_191_p3}, {significand_fu_183_p3}};
 
-assign tmp_25_fu_156_p3 = newexp_fu_150_p2[32'd31];
+assign tmp_11_fu_156_p3 = newexp_fu_150_p2[32'd31];
 
 assign tmp_fu_91_p3 = {{in_r[28:13]}};
 

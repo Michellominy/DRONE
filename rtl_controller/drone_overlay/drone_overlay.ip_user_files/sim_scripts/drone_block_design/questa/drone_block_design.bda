@@ -196,8 +196,8 @@
             },
             "V3": {
                 "VT": "AC",
-                "BA": "0x43C00000",
-                "HA": "0x43C0FFFF",
+                "BA": "0x40000000",
+                "HA": "0x40000FFF",
                 "BP": "C_BASEADDR",
                 "HP": "C_HIGHADDR",
                 "MA": "Data",
@@ -208,7 +208,7 @@
                 "SX": "/flight_controller/control_manager_0",
                 "SI": "S_AXI",
                 "SS": "reg0",
-                "SV": "xilinx.com:user:control_manager:1.0",
+                "SV": "user.org:user:control_manager:1.0",
                 "TM": "both",
                 "TU": "register"
             },

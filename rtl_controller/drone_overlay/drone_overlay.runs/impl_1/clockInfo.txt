@@ -1,7 +1,7 @@
 -------------------------------------
 | Tool Version : Vivado v.2025.2
-| Date         : Sat Oct 24 23:08:48 2026
-| Host         : Michel-PC
+| Date         : Sun Dec 20 14:25:07 2026
+| Host         : xilinx-Standard-PC-Q35-ICH9-2009
 | Design       : design_1
 | Device       : xc7z020-clg400-1--
 -------------------------------------

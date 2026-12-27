@@ -91,7 +91,7 @@ reg   [2:0] k_reg_1307;
 wire    ap_CS_fsm_state8;
 wire   [57:0] Mx_bits_6_fu_468_p3;
 reg   [57:0] Mx_bits_6_reg_1313;
-reg   [28:0] tmp_s_reg_1318;
+reg   [28:0] tmp_3_reg_1318;
 wire  signed [7:0] Ex_4_fu_523_p2;
 reg  signed [7:0] Ex_4_reg_1323;
 wire    ap_CS_fsm_state9;
@@ -112,25 +112,25 @@ wire    ap_CS_fsm_state11;
 reg   [26:0] cos_t1_reg_1406;
 wire    ap_CS_fsm_state12;
 reg   [21:0] second_order_float_cos_K1_load_reg_1411;
-reg   [14:0] tmp_3_reg_1416;
+reg   [14:0] tmp_5_reg_1416;
 reg   [13:0] second_order_float_cos_K2_load_reg_1422;
 reg  signed [20:0] second_order_float_sin_K1_load_reg_1427;
 reg  signed [12:0] second_order_float_sin_K2_load_reg_1432;
-reg   [27:0] trunc_ln3_reg_1437;
-reg   [20:0] tmp_2_reg_1442;
+reg   [27:0] trunc_ln8_reg_1437;
+reg   [20:0] tmp_4_reg_1442;
 wire    ap_CS_fsm_state13;
 reg   [12:0] cos_t3_reg_1447;
 wire  signed [27:0] conv5_i_i_i369_i_neg_fu_714_p2;
 reg  signed [27:0] conv5_i_i_i369_i_neg_reg_1452;
-reg   [19:0] trunc_ln1_reg_1458;
-reg   [11:0] trunc_ln2_reg_1463;
+reg   [19:0] trunc_ln6_reg_1458;
+reg   [11:0] trunc_ln7_reg_1463;
 wire   [28:0] cos_result_fu_796_p2;
 reg   [28:0] cos_result_reg_1468;
 wire    ap_CS_fsm_state14;
 wire   [27:0] add_ln80_1_fu_813_p2;
 reg   [27:0] add_ln80_1_reg_1473;
 wire    ap_CS_fsm_state15;
-reg   [27:0] tmp_6_reg_1488;
+reg   [27:0] tmp_8_reg_1488;
 wire    ap_CS_fsm_state16;
 wire   [8:0] sub_ln163_fu_840_p2;
 reg   [8:0] sub_ln163_reg_1493;
@@ -216,14 +216,14 @@ wire  signed [27:0] sext_ln80_1_fu_810_p1;
 wire   [56:0] grp_fu_328_p2;
 wire  signed [8:0] sext_ln163_fu_837_p1;
 wire    ap_CS_fsm_state19;
-wire   [31:0] data_2_fu_856_p1;
-wire   [31:0] data_3_fu_879_p1;
-wire   [0:0] tmp_19_fu_902_p33;
+wire   [31:0] data_1_fu_856_p1;
+wire   [31:0] data_2_fu_879_p1;
+wire   [0:0] tmp_9_fu_902_p33;
 wire   [3:0] index_fu_850_p3;
-wire   [0:0] tmp_19_fu_902_p35;
+wire   [0:0] tmp_9_fu_902_p35;
 wire   [0:0] sin_results_sign_fu_859_p3;
-wire   [0:0] tmp_20_fu_980_p33;
-wire   [0:0] tmp_20_fu_980_p35;
+wire   [0:0] tmp_s_fu_980_p33;
+wire   [0:0] tmp_s_fu_980_p35;
 wire   [0:0] cos_results_sign_fu_882_p3;
 wire   [0:0] sin_results_sign_1_fu_974_p2;
 wire   [0:0] xor_ln186_fu_1058_p2;
@@ -239,7 +239,7 @@ wire   [0:0] cos_results_sign_3_fu_1069_p2;
 wire   [7:0] cos_results_exp_2_fu_1128_p3;
 wire   [7:0] cos_results_exp_fu_890_p3;
 wire   [22:0] cos_results_sig_fu_898_p1;
-wire   [0:0] tmp_21_fu_1151_p17;
+wire   [0:0] tmp_2_fu_1151_p17;
 wire   [0:0] cos_results_sign_2_fu_1122_p2;
 wire   [7:0] cos_results_exp_1_fu_1135_p3;
 wire   [22:0] cos_results_sig_1_fu_1143_p3;
@@ -248,7 +248,7 @@ wire   [7:0] sin_results_exp_1_fu_1098_p3;
 wire   [22:0] sin_results_sig_1_fu_1114_p3;
 wire   [31:0] t_5_fu_1190_p4;
 wire   [31:0] t_6_fu_1200_p4;
-wire   [0:0] tmp_21_fu_1151_p19;
+wire   [0:0] tmp_2_fu_1151_p19;
 wire   [31:0] s_out_fu_1210_p1;
 wire   [31:0] c_out_fu_1214_p1;
 wire   [31:0] s_out_1_fu_1218_p3;
@@ -285,46 +285,46 @@ wire   [42:0] mul_ln78_fu_320_p00;
 wire   [27:0] mul_ln79_fu_744_p00;
 wire   [29:0] Mx_zeros_fu_502_p0;
 wire   [0:0] Mx_zeros_fu_502_p2;
-wire   [3:0] tmp_19_fu_902_p1;
-wire   [3:0] tmp_19_fu_902_p3;
-wire   [3:0] tmp_19_fu_902_p5;
-wire   [3:0] tmp_19_fu_902_p7;
-wire   [3:0] tmp_19_fu_902_p9;
-wire   [3:0] tmp_19_fu_902_p11;
-wire   [3:0] tmp_19_fu_902_p13;
-wire   [3:0] tmp_19_fu_902_p15;
-wire  signed [3:0] tmp_19_fu_902_p17;
-wire  signed [3:0] tmp_19_fu_902_p19;
-wire  signed [3:0] tmp_19_fu_902_p21;
-wire  signed [3:0] tmp_19_fu_902_p23;
-wire  signed [3:0] tmp_19_fu_902_p25;
-wire  signed [3:0] tmp_19_fu_902_p27;
-wire  signed [3:0] tmp_19_fu_902_p29;
-wire  signed [3:0] tmp_19_fu_902_p31;
-wire   [3:0] tmp_20_fu_980_p1;
-wire   [3:0] tmp_20_fu_980_p3;
-wire   [3:0] tmp_20_fu_980_p5;
-wire   [3:0] tmp_20_fu_980_p7;
-wire   [3:0] tmp_20_fu_980_p9;
-wire   [3:0] tmp_20_fu_980_p11;
-wire   [3:0] tmp_20_fu_980_p13;
-wire   [3:0] tmp_20_fu_980_p15;
-wire  signed [3:0] tmp_20_fu_980_p17;
-wire  signed [3:0] tmp_20_fu_980_p19;
-wire  signed [3:0] tmp_20_fu_980_p21;
-wire  signed [3:0] tmp_20_fu_980_p23;
-wire  signed [3:0] tmp_20_fu_980_p25;
-wire  signed [3:0] tmp_20_fu_980_p27;
-wire  signed [3:0] tmp_20_fu_980_p29;
-wire  signed [3:0] tmp_20_fu_980_p31;
-wire   [2:0] tmp_21_fu_1151_p1;
-wire   [2:0] tmp_21_fu_1151_p3;
-wire   [2:0] tmp_21_fu_1151_p5;
-wire   [2:0] tmp_21_fu_1151_p7;
-wire  signed [2:0] tmp_21_fu_1151_p9;
-wire  signed [2:0] tmp_21_fu_1151_p11;
-wire  signed [2:0] tmp_21_fu_1151_p13;
-wire  signed [2:0] tmp_21_fu_1151_p15;
+wire   [3:0] tmp_9_fu_902_p1;
+wire   [3:0] tmp_9_fu_902_p3;
+wire   [3:0] tmp_9_fu_902_p5;
+wire   [3:0] tmp_9_fu_902_p7;
+wire   [3:0] tmp_9_fu_902_p9;
+wire   [3:0] tmp_9_fu_902_p11;
+wire   [3:0] tmp_9_fu_902_p13;
+wire   [3:0] tmp_9_fu_902_p15;
+wire  signed [3:0] tmp_9_fu_902_p17;
+wire  signed [3:0] tmp_9_fu_902_p19;
+wire  signed [3:0] tmp_9_fu_902_p21;
+wire  signed [3:0] tmp_9_fu_902_p23;
+wire  signed [3:0] tmp_9_fu_902_p25;
+wire  signed [3:0] tmp_9_fu_902_p27;
+wire  signed [3:0] tmp_9_fu_902_p29;
+wire  signed [3:0] tmp_9_fu_902_p31;
+wire   [3:0] tmp_s_fu_980_p1;
+wire   [3:0] tmp_s_fu_980_p3;
+wire   [3:0] tmp_s_fu_980_p5;
+wire   [3:0] tmp_s_fu_980_p7;
+wire   [3:0] tmp_s_fu_980_p9;
+wire   [3:0] tmp_s_fu_980_p11;
+wire   [3:0] tmp_s_fu_980_p13;
+wire   [3:0] tmp_s_fu_980_p15;
+wire  signed [3:0] tmp_s_fu_980_p17;
+wire  signed [3:0] tmp_s_fu_980_p19;
+wire  signed [3:0] tmp_s_fu_980_p21;
+wire  signed [3:0] tmp_s_fu_980_p23;
+wire  signed [3:0] tmp_s_fu_980_p25;
+wire  signed [3:0] tmp_s_fu_980_p27;
+wire  signed [3:0] tmp_s_fu_980_p29;
+wire  signed [3:0] tmp_s_fu_980_p31;
+wire   [2:0] tmp_2_fu_1151_p1;
+wire   [2:0] tmp_2_fu_1151_p3;
+wire   [2:0] tmp_2_fu_1151_p5;
+wire   [2:0] tmp_2_fu_1151_p7;
+wire  signed [2:0] tmp_2_fu_1151_p9;
+wire  signed [2:0] tmp_2_fu_1151_p11;
+wire  signed [2:0] tmp_2_fu_1151_p13;
+wire  signed [2:0] tmp_2_fu_1151_p15;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -595,9 +595,9 @@ sparsemux_33_4_1_1_1_U84(
     .din13(1'd1),
     .din14(1'd0),
     .din15(1'd0),
-    .def(tmp_19_fu_902_p33),
+    .def(tmp_9_fu_902_p33),
     .sel(index_fu_850_p3),
-    .dout(tmp_19_fu_902_p35)
+    .dout(tmp_9_fu_902_p35)
 );
 
 (* dissolve_hierarchy = "yes" *) sensor_fusion_sparsemux_33_4_1_1_1 #(
@@ -655,9 +655,9 @@ sparsemux_33_4_1_1_1_U85(
     .din13(1'd0),
     .din14(1'd0),
     .din15(1'd0),
-    .def(tmp_20_fu_980_p33),
+    .def(tmp_s_fu_980_p33),
     .sel(index_fu_850_p3),
-    .dout(tmp_20_fu_980_p35)
+    .dout(tmp_s_fu_980_p35)
 );
 
 (* dissolve_hierarchy = "yes" *) sensor_fusion_sparsemux_17_3_1_1_1 #(
@@ -691,9 +691,9 @@ sparsemux_17_3_1_1_1_U86(
     .din5(1'd1),
     .din6(1'd1),
     .din7(1'd0),
-    .def(tmp_21_fu_1151_p17),
+    .def(tmp_2_fu_1151_p17),
     .sel(k_reg_1307),
-    .dout(tmp_21_fu_1151_p19)
+    .dout(tmp_2_fu_1151_p19)
 );
 
 always @ (posedge ap_clk) begin
@@ -757,7 +757,7 @@ always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state8)) begin
         Mx_bits_6_reg_1313 <= Mx_bits_6_fu_468_p3;
         k_reg_1307 <= k_fu_453_p3;
-        tmp_s_reg_1318 <= {{Mx_bits_6_fu_468_p3[57:29]}};
+        tmp_3_reg_1318 <= {{Mx_bits_6_fu_468_p3[57:29]}};
     end
 end
 
@@ -789,9 +789,9 @@ always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state13)) begin
         conv5_i_i_i369_i_neg_reg_1452 <= conv5_i_i_i369_i_neg_fu_714_p2;
         cos_t3_reg_1447 <= {{mul_ln74_fu_698_p2[28:16]}};
-        tmp_2_reg_1442 <= {{mul_ln73_fu_324_p2[43:23]}};
-        trunc_ln1_reg_1458 <= {{mul_ln78_fu_320_p2[42:23]}};
-        trunc_ln2_reg_1463 <= {{mul_ln79_fu_744_p2[27:16]}};
+        tmp_4_reg_1442 <= {{mul_ln73_fu_324_p2[43:23]}};
+        trunc_ln6_reg_1458 <= {{mul_ln78_fu_320_p2[42:23]}};
+        trunc_ln7_reg_1463 <= {{mul_ln79_fu_744_p2[27:16]}};
     end
 end
 
@@ -809,8 +809,8 @@ always @ (posedge ap_clk) begin
         second_order_float_cos_K2_load_reg_1422 <= second_order_float_cos_K2_q0;
         second_order_float_sin_K1_load_reg_1427 <= second_order_float_sin_K1_q0;
         second_order_float_sin_K2_load_reg_1432 <= second_order_float_sin_K2_q0;
-        tmp_3_reg_1416 <= {{mul_ln69_fu_635_p2[29:15]}};
-        trunc_ln3_reg_1437 <= {{second_order_float_sin_K0_q0[28:1]}};
+        tmp_5_reg_1416 <= {{mul_ln69_fu_635_p2[29:15]}};
+        trunc_ln8_reg_1437 <= {{second_order_float_sin_K0_q0[28:1]}};
     end
 end
 
@@ -823,7 +823,7 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state16)) begin
         sub_ln163_reg_1493 <= sub_ln163_fu_840_p2;
-        tmp_6_reg_1488 <= {{grp_fu_328_p2[56:29]}};
+        tmp_8_reg_1488 <= {{grp_fu_328_p2[56:29]}};
     end
 end
 
@@ -1046,7 +1046,7 @@ assign Mx_bits_4_fu_463_p2 = (58'd0 - Mx_bits_reg_1296);
 
 assign Mx_bits_6_fu_468_p3 = ((trunc_ln491_fu_459_p1[0:0] == 1'b1) ? Mx_bits_4_fu_463_p2 : Mx_bits_reg_1296);
 
-assign Mx_zeros_fu_502_p1 = {{tmp_s_reg_1318}, {1'd1}};
+assign Mx_zeros_fu_502_p1 = {{tmp_3_reg_1318}, {1'd1}};
 
 assign X_fu_416_p3 = {{1'd1}, {din_sig_reg_1259}};
 
@@ -1054,7 +1054,7 @@ assign add_ln376_fu_366_p2 = ($signed(din_exp_fu_348_p3) + $signed(8'd194));
 
 assign add_ln80_1_fu_813_p2 = ($signed(add_ln80_fu_805_p2) + $signed(sext_ln80_1_fu_810_p1));
 
-assign add_ln80_fu_805_p2 = ($signed(trunc_ln3_reg_1437) + $signed(sext_ln80_fu_802_p1));
+assign add_ln80_fu_805_p2 = ($signed(trunc_ln8_reg_1437) + $signed(sext_ln80_fu_802_p1));
 
 assign addr_fu_372_p3 = ((closepath_fu_360_p2[0:0] == 1'b1) ? 8'd63 : add_ln376_fu_366_p2);
 
@@ -1102,7 +1102,7 @@ assign ap_return_1 = c_out_1_fu_1226_p3;
 
 assign bit_sel_fu_769_p3 = sext_ln75_fu_766_p1[29'd28];
 
-assign c_out_1_fu_1226_p3 = ((tmp_21_fu_1151_p19[0:0] == 1'b1) ? c_out_fu_1214_p1 : s_out_fu_1210_p1);
+assign c_out_1_fu_1226_p3 = ((tmp_2_fu_1151_p19[0:0] == 1'b1) ? c_out_fu_1214_p1 : s_out_fu_1210_p1);
 
 assign c_out_fu_1214_p1 = t_6_fu_1200_p4;
 
@@ -1116,23 +1116,23 @@ assign cos_results_exp_1_fu_1135_p3 = ((empty_fu_1094_p2[0:0] == 1'b1) ? cos_res
 
 assign cos_results_exp_2_fu_1128_p3 = ((and_ln179_reg_1346[0:0] == 1'b1) ? 8'd127 : 8'd255);
 
-assign cos_results_exp_fu_890_p3 = {{data_3_fu_879_p1[30:23]}};
+assign cos_results_exp_fu_890_p3 = {{data_2_fu_879_p1[30:23]}};
 
 assign cos_results_sig_1_fu_1143_p3 = ((empty_fu_1094_p2[0:0] == 1'b1) ? sin_results_sig_2_cast_fu_1106_p3 : cos_results_sig_fu_898_p1);
 
-assign cos_results_sig_fu_898_p1 = data_3_fu_879_p1[22:0];
+assign cos_results_sig_fu_898_p1 = data_2_fu_879_p1[22:0];
 
-assign cos_results_sign_1_fu_1052_p2 = (tmp_20_fu_980_p35 | cos_results_sign_fu_882_p3);
+assign cos_results_sign_1_fu_1052_p2 = (tmp_s_fu_980_p35 | cos_results_sign_fu_882_p3);
 
 assign cos_results_sign_2_fu_1122_p2 = (not_and_ln17919_fu_1081_p2 & cos_results_sign_3_fu_1069_p2);
 
 assign cos_results_sign_3_fu_1069_p2 = (xor_ln186_fu_1058_p2 & cos_results_sign_1_fu_1052_p2);
 
-assign cos_results_sign_fu_882_p3 = data_3_fu_879_p1[32'd31];
+assign cos_results_sign_fu_882_p3 = data_2_fu_879_p1[32'd31];
 
-assign data_2_fu_856_p1 = sin_resultf_reg_1508;
+assign data_1_fu_856_p1 = sin_resultf_reg_1508;
 
-assign data_3_fu_879_p1 = cos_resultf_reg_1503;
+assign data_2_fu_879_p1 = cos_resultf_reg_1503;
 
 assign data_fu_336_p1 = t_in;
 
@@ -1186,7 +1186,7 @@ assign mul_ln73_fu_324_p10 = B_reg_1360;
 
 assign mul_ln74_fu_698_p0 = mul_ln74_fu_698_p00;
 
-assign mul_ln74_fu_698_p00 = tmp_3_reg_1416;
+assign mul_ln74_fu_698_p00 = tmp_5_reg_1416;
 
 assign mul_ln74_fu_698_p1 = mul_ln74_fu_698_p10;
 
@@ -1198,13 +1198,13 @@ assign mul_ln78_fu_320_p00 = B_reg_1360;
 
 assign mul_ln79_fu_744_p0 = mul_ln79_fu_744_p00;
 
-assign mul_ln79_fu_744_p00 = tmp_3_reg_1416;
+assign mul_ln79_fu_744_p00 = tmp_5_reg_1416;
 
 assign not_and_ln17919_fu_1081_p2 = (1'd1 ^ and_ln179_reg_1346);
 
 assign ref_4oPi_table_100_address0 = zext_ln378_fu_390_p1;
 
-assign s_out_1_fu_1218_p3 = ((tmp_21_fu_1151_p19[0:0] == 1'b1) ? s_out_fu_1210_p1 : c_out_fu_1214_p1);
+assign s_out_1_fu_1218_p3 = ((tmp_2_fu_1151_p19[0:0] == 1'b1) ? s_out_fu_1210_p1 : c_out_fu_1214_p1);
 
 assign s_out_fu_1210_p1 = t_5_fu_1190_p4;
 
@@ -1230,9 +1230,9 @@ assign sext_ln163_fu_837_p1 = Ex_4_reg_1323;
 
 assign sext_ln75_fu_766_p1 = conv5_i_i_i369_i_neg_reg_1452;
 
-assign sext_ln80_1_fu_810_p1 = $signed(trunc_ln2_reg_1463);
+assign sext_ln80_1_fu_810_p1 = $signed(trunc_ln7_reg_1463);
 
-assign sext_ln80_fu_802_p1 = $signed(trunc_ln1_reg_1458);
+assign sext_ln80_fu_802_p1 = $signed(trunc_ln6_reg_1458);
 
 assign shl_ln379_fu_402_p2 = ref_4oPi_table_100_q0 << zext_ln379_fu_399_p1;
 
@@ -1244,21 +1244,21 @@ assign sin_results_exp_1_fu_1098_p3 = ((empty_fu_1094_p2[0:0] == 1'b1) ? sin_res
 
 assign sin_results_exp_2_cast_fu_1086_p3 = ((not_and_ln17919_fu_1081_p2[0:0] == 1'b1) ? 8'd255 : 8'd0);
 
-assign sin_results_exp_fu_867_p3 = {{data_2_fu_856_p1[30:23]}};
+assign sin_results_exp_fu_867_p3 = {{data_1_fu_856_p1[30:23]}};
 
 assign sin_results_sig_1_fu_1114_p3 = ((empty_fu_1094_p2[0:0] == 1'b1) ? sin_results_sig_2_cast_fu_1106_p3 : sin_results_sig_fu_875_p1);
 
 assign sin_results_sig_2_cast_fu_1106_p3 = ((not_and_ln17919_fu_1081_p2[0:0] == 1'b1) ? 23'd8388607 : 23'd0);
 
-assign sin_results_sig_fu_875_p1 = data_2_fu_856_p1[22:0];
+assign sin_results_sig_fu_875_p1 = data_1_fu_856_p1[22:0];
 
-assign sin_results_sign_1_fu_974_p2 = (tmp_19_fu_902_p35 | sin_results_sign_fu_859_p3);
+assign sin_results_sign_1_fu_974_p2 = (tmp_9_fu_902_p35 | sin_results_sign_fu_859_p3);
 
 assign sin_results_sign_2_fu_1075_p3 = ((and_ln179_reg_1346[0:0] == 1'b1) ? din_sign_reg_1246 : sin_results_sign_3_fu_1063_p2);
 
 assign sin_results_sign_3_fu_1063_p2 = (xor_ln186_fu_1058_p2 & sin_results_sign_1_fu_974_p2);
 
-assign sin_results_sign_fu_859_p3 = data_2_fu_856_p1[32'd31];
+assign sin_results_sign_fu_859_p3 = data_1_fu_856_p1[32'd31];
 
 assign sub_ln163_fu_840_p2 = ($signed(9'd0) - $signed(sext_ln163_fu_837_p1));
 
@@ -1270,11 +1270,11 @@ assign t_5_fu_1190_p4 = {{{cos_results_sign_2_fu_1122_p2}, {cos_results_exp_1_fu
 
 assign t_6_fu_1200_p4 = {{{sin_results_sign_2_fu_1075_p3}, {sin_results_exp_1_fu_1098_p3}}, {sin_results_sig_1_fu_1114_p3}};
 
-assign tmp_19_fu_902_p33 = 'bx;
+assign tmp_2_fu_1151_p17 = 'bx;
 
-assign tmp_20_fu_980_p33 = 'bx;
+assign tmp_9_fu_902_p33 = 'bx;
 
-assign tmp_21_fu_1151_p17 = 'bx;
+assign tmp_s_fu_980_p33 = 'bx;
 
 assign trunc_ln379_fu_395_p1 = addr_fu_372_p3[3:0];
 
@@ -1304,11 +1304,11 @@ assign zext_ln72_1_fu_671_p1 = cos_t1_reg_1406;
 
 assign zext_ln72_fu_623_p1 = A_reg_1366;
 
-assign zext_ln73_2_fu_760_p1 = tmp_2_reg_1442;
+assign zext_ln73_2_fu_760_p1 = tmp_4_reg_1442;
 
 assign zext_ln74_2_fu_763_p1 = cos_t3_reg_1447;
 
-assign zext_ln80_2_fu_846_p1 = tmp_6_reg_1488;
+assign zext_ln80_2_fu_846_p1 = tmp_8_reg_1488;
 
 always @ (posedge ap_clk) begin
     zext_ln80_2_reg_1498[28] <= 1'b0;

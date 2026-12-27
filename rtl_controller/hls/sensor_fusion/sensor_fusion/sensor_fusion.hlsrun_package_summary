@@ -1,6 +1,6 @@
 <ENTRY>
 {
- "thisFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion\\sensor_fusion\\sensor_fusion.hlsrun_package_summary",
+ "thisFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/sensor_fusion.hlsrun_package_summary",
  "connectId": "",
  "serverToken": "",
  "timestamp": "0"
@@ -9,34 +9,34 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "10/10/26 13:07:40",
- "timestampMillis": "1791652060893",
+ "dateTimestamp": "Sun Dec 20 14:19:33 2026",
+ "timestampMillis": "1797794373844",
  "buildStep": {
-  "cmdId": "5eee4200-1861-4743-bb7c-5b8bd3f6d739",
+  "cmdId": "d40c11c1-2245-410e-964d-1b39bffbdf4b",
   "name": "vitis-run",
-  "logFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion\\sensor_fusion\\logs\\sensor_fusion.steps.log",
-  "commandLine": "C:/AMDDesignTools/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion\\hls_config.cfg --work_dir sensor_fusion ",
+  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/logs/sensor_fusion.steps.log",
+  "commandLine": "/tools/xilinx/2025.2/Vitis/bin/unwrapped/lnx64.o/vitis-run  --mode hls --package --config /home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/hls_config.cfg --work_dir sensor_fusion ",
   "args": [
    "--mode",
    "hls",
    "--package",
    "--config",
-   "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion\\hls_config.cfg",
+   "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/hls_config.cfg",
    "--work_dir",
    "sensor_fusion"
   ],
   "iniFiles": [],
-  "cwd": "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion"
+  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/10/26 13:07:40",
- "timestampMillis": "1791652060893",
+ "dateTimestamp": "Sun Dec 20 14:19:33 2026",
+ "timestampMillis": "1797794373844",
  "status": {
-  "cmdId": "5eee4200-1861-4743-bb7c-5b8bd3f6d739",
+  "cmdId": "d40c11c1-2245-410e-964d-1b39bffbdf4b",
   "state": "CS_RUNNING"
  }
 }
@@ -44,8 +44,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "10/10/26 13:07:43",
- "timestampMillis": "1791652063377",
+ "dateTimestamp": "Sun Dec 20 14:19:35 2026",
+ "timestampMillis": "1797794375203",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -59,13 +59,18 @@
     "base": {
      "type": "KERNEL",
      "name": "sensor_fusion",
-     "file": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\ip_repo\\sensor_fusion.zip",
+     "file": "/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/sensor_fusion.zip",
      "reports": [],
      "uuid": ""
     },
     "sources": [
-     "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion\\sensor_fusion.cpp",
-     "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion\\sensor_fusion.h"
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion.cpp",
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion.h",
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/comp_filter.cpp",
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/6-state_mekf.cpp",
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/common.h",
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/comp_filter.h",
+     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/6-state_mekf.h"
     ],
     "psSources": [],
     "cuNames": [],
@@ -81,26 +86,26 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "10/10/26 13:07:43",
- "timestampMillis": "1791652063378",
+ "dateTimestamp": "Sun Dec 20 14:19:35 2026",
+ "timestampMillis": "1797794375203",
  "buildStep": {
-  "cmdId": "de16cf96-e4fd-48a7-a7f4-700068fc32b8",
+  "cmdId": "1a33263c-96c9-4c32-8c3c-417a187639fe",
   "name": "",
-  "logFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion\\sensor_fusion\\hls\\hls.log",
+  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls/hls.log",
   "commandLine": "",
   "args": [],
   "iniFiles": [],
-  "cwd": "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\sensor_fusion"
+  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/10/26 13:07:43",
- "timestampMillis": "1791652063379",
+ "dateTimestamp": "Sun Dec 20 14:19:35 2026",
+ "timestampMillis": "1797794375203",
  "status": {
-  "cmdId": "de16cf96-e4fd-48a7-a7f4-700068fc32b8",
+  "cmdId": "1a33263c-96c9-4c32-8c3c-417a187639fe",
   "state": "CS_RUNNING"
  }
 }
@@ -108,10 +113,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/10/26 13:08:05",
- "timestampMillis": "1791652085978",
+ "dateTimestamp": "Sun Dec 20 14:19:48 2026",
+ "timestampMillis": "1797794388046",
  "status": {
-  "cmdId": "de16cf96-e4fd-48a7-a7f4-700068fc32b8",
+  "cmdId": "1a33263c-96c9-4c32-8c3c-417a187639fe",
   "state": "CS_PASSED"
  }
 }
@@ -119,10 +124,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/10/26 13:08:06",
- "timestampMillis": "1791652086045",
+ "dateTimestamp": "Sun Dec 20 14:19:48 2026",
+ "timestampMillis": "1797794388093",
  "status": {
-  "cmdId": "5eee4200-1861-4743-bb7c-5b8bd3f6d739",
+  "cmdId": "d40c11c1-2245-410e-964d-1b39bffbdf4b",
   "state": "CS_PASSED"
  }
 }
@@ -130,8 +135,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "10/10/26 13:08:06",
- "timestampMillis": "1791652086046",
+ "dateTimestamp": "Sun Dec 20 14:19:48 2026",
+ "timestampMillis": "1797794388093",
  "report": {
   "path": "",
   "name": "",
@@ -144,8 +149,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "10/10/26 13:08:06",
- "timestampMillis": "1791652086046",
+ "dateTimestamp": "Sun Dec 20 14:19:48 2026",
+ "timestampMillis": "1797794388094",
  "report": {
   "path": "",
   "name": "",

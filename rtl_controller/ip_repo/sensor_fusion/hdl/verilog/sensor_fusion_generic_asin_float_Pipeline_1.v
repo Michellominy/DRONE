@@ -57,8 +57,8 @@ wire    ap_block_pp0_stage1_11001;
 wire   [5:0] n_2_fu_142_p2;
 reg   [5:0] n_2_reg_451;
 reg   [54:0] t_load_reg_456;
-wire   [0:0] tmp_31_fu_166_p3;
-reg   [0:0] tmp_31_reg_463;
+wire   [0:0] tmp_14_fu_166_p3;
+reg   [0:0] tmp_14_reg_463;
 wire   [6:0] select_ln147_fu_180_p3;
 reg   [6:0] select_ln147_reg_469;
 wire   [0:0] icmp_ln166_fu_196_p2;
@@ -126,7 +126,7 @@ wire   [54:0] zext_ln167_fu_202_p1;
 wire  signed [31:0] sext_ln147_fu_239_p1;
 wire   [54:0] zext_ln147_fu_242_p1;
 wire   [54:0] t_7_fu_270_p2;
-wire   [51:0] tmp_7_fu_280_p4;
+wire   [51:0] tmp_9_fu_280_p4;
 wire   [52:0] z_s_fu_290_p3;
 wire   [54:0] zext_ln173_fu_298_p1;
 wire    ap_block_pp0_stage0;
@@ -281,7 +281,7 @@ always @ (posedge ap_clk) begin
         sub_ln159_reg_577 <= sub_ln159_fu_377_p2;
         t_load_reg_456 <= t_fu_78;
         t_s_reg_479 <= t_s_fu_206_p2;
-        tmp_31_reg_463 <= add_ln147_fu_160_p2[32'd6];
+        tmp_14_reg_463 <= add_ln147_fu_160_p2[32'd6];
     end
 end
 
@@ -477,7 +477,7 @@ assign icmp_ln166_fu_196_p2 = ((shl_ln_fu_188_p3 < 7'd55) ? 1'b1 : 1'b0);
 
 assign n_2_fu_142_p2 = (n_fu_74 + 6'd1);
 
-assign select_ln147_fu_180_p3 = ((tmp_31_fu_166_p3[0:0] == 1'b1) ? sub_ln147_fu_174_p2 : add_ln147_fu_160_p2);
+assign select_ln147_fu_180_p3 = ((tmp_14_fu_166_p3[0:0] == 1'b1) ? sub_ln147_fu_174_p2 : add_ln147_fu_160_p2);
 
 assign select_ln154_1_fu_392_p3 = ((d_reg_539[0:0] == 1'b1) ? sub_ln156_reg_572 : add_ln160_reg_582);
 
@@ -511,21 +511,21 @@ assign t_8_fu_274_p3 = ((icmp_ln166_reg_474[0:0] == 1'b1) ? t_7_fu_270_p2 : t_lo
 
 assign t_s_fu_206_p2 = $signed(t_fu_78) >>> zext_ln167_fu_202_p1;
 
-assign tmp_31_fu_166_p3 = add_ln147_fu_160_p2[32'd6];
+assign tmp_14_fu_166_p3 = add_ln147_fu_160_p2[32'd6];
 
-assign tmp_7_fu_280_p4 = {{cordic_apfixed_circ_table_arctan_128_q0[125:74]}};
+assign tmp_9_fu_280_p4 = {{cordic_apfixed_circ_table_arctan_128_q0[125:74]}};
 
 assign tz_0_0_0_07_i_out = tz_0_0_0_07_i_fu_70;
 
 assign x_s2_fu_336_p2 = $signed(x_s_fu_323_p3) >>> zext_ln149_fu_333_p1;
 
-assign x_s_fu_323_p3 = ((tmp_31_reg_463[0:0] == 1'b1) ? shl_ln147_reg_509 : ashr_ln147_reg_514);
+assign x_s_fu_323_p3 = ((tmp_14_reg_463[0:0] == 1'b1) ? shl_ln147_reg_509 : ashr_ln147_reg_514);
 
 assign y_s2_fu_342_p2 = $signed(y_s_fu_328_p3) >>> zext_ln149_fu_333_p1;
 
-assign y_s_fu_328_p3 = ((tmp_31_reg_463[0:0] == 1'b1) ? shl_ln148_reg_519 : ashr_ln148_reg_524);
+assign y_s_fu_328_p3 = ((tmp_14_reg_463[0:0] == 1'b1) ? shl_ln148_reg_519 : ashr_ln148_reg_524);
 
-assign z_s_fu_290_p3 = {{tmp_7_fu_280_p4}, {1'd0}};
+assign z_s_fu_290_p3 = {{tmp_9_fu_280_p4}, {1'd0}};
 
 assign zext_ln114_1_fu_156_p1 = n_fu_74;
 

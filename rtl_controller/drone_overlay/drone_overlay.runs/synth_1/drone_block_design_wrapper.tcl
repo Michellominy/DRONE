@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Vivado/droneLink/drone_overlay/drone_overlay.runs/synth_1/drone_block_design_wrapper.tcl"
+  variable script "/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/synth_1/drone_block_design_wrapper.tcl"
   variable category "vivado_synth"
 }
 
@@ -57,7 +57,6 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 3
 set_msg_config  -id {IP_Flow 19-5905}  -string {{WARNING: [IP_Flow 19-5905] All packaged files should be located below the IP definition file (xml)}}  -suppress 
 set_msg_config  -id {IP_Flow 19-625}  -string {{CRITICAL WARNING: [IP_Flow 19-625] File Group 'xilinx_verilogsynthesis (Verilog Synthesis)': One or more vhdlSource files found added to the pure language Verilog file group: ../mpu6050_axis.vhd,...}}  -suppress 
 set_msg_config  -id {IP_Flow 19-2187}  -string {{WARNING: [IP_Flow 19-2187] The Product Guide file is missing.}}  -suppress 
@@ -70,47 +69,46 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir C:/Vivado/droneLink/drone_overlay/drone_overlay.cache/wt [current_project]
-set_property parent.project_path C:/Vivado/droneLink/drone_overlay/drone_overlay.xpr [current_project]
+set_property webtalk.parent_dir /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.cache/wt [current_project]
+set_property parent.project_path /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.xpr [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language VHDL [current_project]
-set_property board_part_repo_paths {C:/Users/lomin/AppData/Roaming/Xilinx/Vivado/2025.2/xhub/board_store/xilinx_board_store} [current_project]
-set_property board_part tul.com.tw:pynq-z2:part0:1.0 [current_project]
 set_property ip_repo_paths {
-  c:/Vivado/droneLink/ip_repo/motor_controller_1_0
-  c:/Vivado/droneLink/ip_repo/pca9685_controller_1_0
-  c:/Vivado/droneLink/ip_repo/control_manager_1_0
-  c:/Vivado/droneLink/ip_repo
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/motor_controller_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo/imu_1_0
+  /home/xilinx/Documents/DRONE/fpga_controller/ip_repo
 } [current_project]
 update_ip_catalog
-set_property ip_output_repo c:/Vivado/droneLink/drone_overlay/drone_overlay.cache/ip [current_project]
+set_property ip_output_repo /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_vhdl -library xil_defaultlib C:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/hdl/drone_block_design_wrapper.vhd
-add_files C:/Vivado/droneLink/drone_overlay/drone_overlay.srcs/sources_1/bd/drone_block_design/drone_block_design.bd
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_processing_system7_0_0/drone_block_design_processing_system7_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_xbar_0/drone_block_design_axi_mem_intercon_imp_xbar_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_sensor_fusion_0_1/constraints/sensor_fusion_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_1/constraints/pid_controller_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_mixer_module_0_0/constraints/mixer_module_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_pc_2/drone_block_design_axi_mem_intercon_imp_auto_pc_2_ooc.xdc]
-set_property used_in_synthesis false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_pc_0/drone_block_design_axi_mem_intercon_imp_auto_pc_0_ooc.xdc]
-set_property used_in_synthesis false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_ds_0/drone_block_design_axi_mem_intercon_imp_auto_ds_0_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_ds_0/drone_block_design_axi_mem_intercon_imp_auto_ds_0_clocks.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_ds_0/drone_block_design_axi_mem_intercon_imp_auto_ds_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_pc_1/drone_block_design_axi_mem_intercon_imp_auto_pc_1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/Vivado/droneLink/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/drone_block_design_ooc.xdc]
+read_vhdl -library xil_defaultlib /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/hdl/drone_block_design_wrapper.vhd
+add_files /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.srcs/sources_1/bd/drone_block_design/drone_block_design.bd
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_processing_system7_0_0/drone_block_design_processing_system7_0_0.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_xbar_0/drone_block_design_axi_mem_intercon_imp_xbar_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2_board.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_sensor_fusion_0_0/constraints/sensor_fusion_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/constraints/pid_controller_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_mixer_module_0_0/constraints/mixer_module_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0_board.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0_board.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_pc_2/drone_block_design_axi_mem_intercon_imp_auto_pc_2_ooc.xdc]
+set_property used_in_synthesis false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0_clocks.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0_clocks.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_pc_0/drone_block_design_axi_mem_intercon_imp_auto_pc_0_ooc.xdc]
+set_property used_in_synthesis false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_ds_0/drone_block_design_axi_mem_intercon_imp_auto_ds_0_clocks.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_ds_0/drone_block_design_axi_mem_intercon_imp_auto_ds_0_clocks.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_ds_0/drone_block_design_axi_mem_intercon_imp_auto_ds_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_pc_1/drone_block_design_axi_mem_intercon_imp_auto_pc_1_ooc.xdc]
+set_property used_in_implementation false [get_files -all /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/drone_block_design_ooc.xdc]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -121,14 +119,14 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Vivado/droneLink/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc
-set_property used_in_implementation false [get_files C:/Vivado/droneLink/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc]
+read_xdc /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc
+set_property used_in_implementation false [get_files /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]
 set_param ips.enableIPCacheLiteLoad 1
 
-read_checkpoint -auto_incremental -incremental C:/Vivado/droneLink/drone_overlay/drone_overlay.srcs/utils_1/imports/synth_1/drone_block_design_wrapper.dcp
+read_checkpoint -auto_incremental -incremental /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.srcs/utils_1/imports/synth_1/drone_block_design_wrapper.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

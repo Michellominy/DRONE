@@ -39,10 +39,10 @@ void mixer_module(
     out_pitch.range(31, 0) = packet_in.data.range(63, 32);
     out_yaw.range(31, 0)   = packet_in.data.range(95, 64);
 
-    *motor_1 = adj_throttle_m1 + out_pitch - out_roll - out_yaw;
-    *motor_2 = adj_throttle_m2 - out_pitch - out_roll + out_yaw;
-    *motor_3 = adj_throttle_m3 + out_pitch + out_roll + out_yaw;
-    *motor_4 = adj_throttle_m4 - out_pitch + out_roll - out_yaw;
+    *motor_1 = adj_throttle_m1 + out_pitch - out_roll + out_yaw;
+    *motor_2 = adj_throttle_m2 - out_pitch - out_roll - out_yaw;
+    *motor_3 = adj_throttle_m3 + out_pitch + out_roll - out_yaw;
+    *motor_4 = adj_throttle_m4 - out_pitch + out_roll + out_yaw;
 
     axis_128_t packet_out;
     packet_out.data.range(31, 0)   = motor_1->range(31, 0);

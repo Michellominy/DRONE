@@ -156,7 +156,7 @@ wire   [31:0] zext_ln313_fu_337_p1;
 wire   [30:0] t_15_fu_346_p1;
 wire   [31:0] zext_ln313_1_fu_350_p1;
 wire   [7:0] tmp_fu_365_p4;
-wire   [7:0] tmp_23_fu_375_p4;
+wire   [7:0] tmp_2_fu_375_p4;
 wire    ap_CS_fsm_state2;
 wire   [0:0] or_ln717_fu_397_p2;
 wire   [0:0] or_ln717_1_fu_401_p2;
@@ -166,7 +166,7 @@ wire   [31:0] bitcast_ln793_fu_427_p1;
 wire   [0:0] bit_sel_fu_431_p3;
 wire   [0:0] xor_ln793_fu_439_p2;
 wire   [30:0] trunc_ln793_fu_445_p1;
-wire   [31:0] xor_ln5_fu_449_p3;
+wire   [31:0] xor_ln4_fu_449_p3;
 wire   [31:0] bitcast_ln797_fu_462_p1;
 wire   [0:0] bit_sel1_fu_465_p3;
 wire   [0:0] xor_ln797_fu_473_p2;
@@ -735,7 +735,7 @@ assign bitcast_ln327_6_fu_510_p1 = t_13_fu_503_p3;
 
 assign bitcast_ln327_fu_565_p1 = t_fu_558_p3;
 
-assign bitcast_ln793_1_fu_457_p1 = xor_ln5_fu_449_p3;
+assign bitcast_ln793_1_fu_457_p1 = xor_ln4_fu_449_p3;
 
 assign bitcast_ln793_fu_427_p1 = c_reg_80;
 
@@ -775,7 +775,7 @@ assign icmp_ln18_fu_240_p2 = ((fpsy_exp_fu_228_p3 == 8'd255) ? 1'b1 : 1'b0);
 
 assign icmp_ln715_fu_359_p2 = ((t_15_fu_346_p1 == t_14_fu_333_p1) ? 1'b1 : 1'b0);
 
-assign icmp_ln717_1_fu_391_p2 = ((tmp_23_fu_375_p4 != 8'd255) ? 1'b1 : 1'b0);
+assign icmp_ln717_1_fu_391_p2 = ((tmp_2_fu_375_p4 != 8'd255) ? 1'b1 : 1'b0);
 
 assign icmp_ln717_fu_385_p2 = ((tmp_fu_365_p4 != 8'd255) ? 1'b1 : 1'b0);
 
@@ -811,7 +811,7 @@ assign t_fu_558_p3 = {{fpsy_sign_reg_572}, {31'd1078530011}};
 
 assign tmp_16_fu_312_p3 = {{fpsx_sign_fu_196_p3}, {fpsy_sign_fu_220_p3}};
 
-assign tmp_23_fu_375_p4 = {{data_fu_192_p1[30:23]}};
+assign tmp_2_fu_375_p4 = {{data_fu_192_p1[30:23]}};
 
 assign tmp_fu_365_p4 = {{data_5_fu_216_p1[30:23]}};
 
@@ -819,7 +819,7 @@ assign trunc_ln793_fu_445_p1 = bitcast_ln793_fu_427_p1[30:0];
 
 assign trunc_ln797_fu_479_p1 = bitcast_ln797_fu_462_p1[30:0];
 
-assign xor_ln5_fu_449_p3 = {{xor_ln793_fu_439_p2}, {trunc_ln793_fu_445_p1}};
+assign xor_ln4_fu_449_p3 = {{xor_ln793_fu_439_p2}, {trunc_ln793_fu_445_p1}};
 
 assign xor_ln793_fu_439_p2 = (bit_sel_fu_431_p3 ^ 1'd1);
 
