@@ -9,12 +9,13 @@ import tkinter as tk
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
+from common.constants import DRONE_IP
+from common.zeroMQManager import ZeroMQSubscriber, zeroMQServer
 from BaseStation.Controller import Controller
 from BaseStation.widgets.drone_telemetry import DroneTelemetry
 from BaseStation.widgets.logs import Logs
 from BaseStation.widgets.throttles import Throttles
-from common.constants import DRONE_IP
-from common.zeroMQManager import ZeroMQSubscriber, zeroMQServer
+from BaseStation.widgets.motor_visual import MotorVisual
 
 BG = '#0b0f14'
 PANEL = '#10151d'
@@ -27,7 +28,7 @@ ORANGE = '#ffb74d'
 telemetry_queue = queue.Queue(maxsize=100)
 logs_queue = queue.Queue(maxsize=250)
 controller_queue = queue.Queue(maxsize=200)
-
+motor_queue = queue.Queue(maxsize=100)
 
 def enqueue_latest(q, item):
     try:
@@ -61,16 +62,19 @@ def onRollThrottleChange(value):
 
 root = tk.Tk()
 root.title('Quadcopter | Ground Station')
-root.geometry('1400x900')
-root.minsize(1050, 700)
+root.geometry('1600x1000')
+root.minsize(1200, 800)
 root.configure(bg=BG)
-root.columnconfigure(0, weight=4)
-root.columnconfigure(1, weight=7)
-root.rowconfigure(1, weight=4)
-root.rowconfigure(2, weight=1)
+
+# Column proportions: 1/3, 1/2, 1/6
+root.columnconfigure(0, weight=2, uniform='main')
+root.columnconfigure(1, weight=3, uniform='main')
+root.columnconfigure(2, weight=1, uniform='main')
+
+root.rowconfigure(1, weight=1)
 
 header = tk.Frame(root, bg=PANEL, height=70, highlightbackground=BORDER, highlightthickness=1)
-header.grid(row=0, column=0, columnspan=2, sticky='ew')
+header.grid(row=0, column=0, columnspan=3, sticky='ew')
 header.grid_propagate(False)
 heading = tk.Frame(header, bg=PANEL)
 heading.pack(side='left', padx=20, pady=10)
@@ -94,14 +98,44 @@ rate_label.pack(side='right')
 controls_frame = tk.Frame(root, bg=PANEL, highlightbackground=BORDER, highlightthickness=1)
 controls_frame.grid(row=1, column=0, sticky='nsew', padx=(12, 6), pady=12)
 orientation_frame = tk.Frame(root, bg=PANEL, highlightbackground=BORDER, highlightthickness=1)
-orientation_frame.grid(row=1, column=1, sticky='nsew', padx=(6, 12), pady=12)
+orientation_frame.grid(row=1, column=1, sticky='nsew', padx=6, pady=12)
 log_frame = tk.Frame(root, bg=PANEL, highlightbackground=BORDER, highlightthickness=1)
-log_frame.grid(row=2, column=0, columnspan=2, sticky='nsew', padx=12, pady=(0, 12))
+log_frame.grid(row=1, column=2, sticky='nsew', padx=(6, 12), pady=12)
 
 logs = Logs(log_frame)
-throttles = Throttles(controls_frame, onHeightThrottleChange, onYawThrottleChange,
-                      onPitchThrottleChange, onRollThrottleChange)
-telemetry = DroneTelemetry(orientation_frame)
+
+throttles = Throttles(
+    controls_frame,
+    onHeightThrottleChange,
+    onYawThrottleChange,
+    onPitchThrottleChange,
+    onRollThrottleChange
+)
+
+# Split the orientation panel into attitude and motor sections.
+orientation_frame.columnconfigure(0, weight=1)
+orientation_frame.rowconfigure(0, weight=3)
+orientation_frame.rowconfigure(1, weight=2)
+
+attitude_frame = tk.Frame(orientation_frame, bg=PANEL)
+attitude_frame.grid(
+    row=0, column=0, sticky='nsew',
+    padx=5, pady=(5, 2)
+)
+
+motor_frame = tk.Frame(
+    orientation_frame,
+    bg=PANEL,
+    highlightbackground=BORDER,
+    highlightthickness=1
+)
+motor_frame.grid(
+    row=1, column=0, sticky='nsew',
+    padx=5, pady=(2, 5)
+)
+
+telemetry = DroneTelemetry(attitude_frame)
+motor_visual = MotorVisual(motor_frame)
 
 # Controller library callbacks may run on its own thread. Queue only; never touch Tk here.
 def controller_event(axis, value):
@@ -139,12 +173,38 @@ def log_callback(encoded_message):
 def telemetry_callback(json_message):
     try:
         message = json.loads(json_message.decode())
-        roll, pitch = float(message['roll']), float(message['pitch'])
-        if math.isfinite(roll) and math.isfinite(pitch):
-            enqueue_latest(telemetry_queue, (roll, pitch, time.monotonic()))
+
+        roll = float(message['roll'])
+        pitch = float(message['pitch'])
+        yaw = float(message.get('yaw', 0.0))
+        imu_dt = float(message['imu_dt'])
+
+        if all(math.isfinite(v) for v in (roll, pitch, yaw, imu_dt)) and imu_dt > 0:
+            enqueue_latest(
+                telemetry_queue,
+                (roll, pitch, yaw, imu_dt, time.monotonic())
+            )
+
     except (UnicodeError, ValueError, TypeError, KeyError):
         pass
 
+
+def motor_callback(json_message):
+    try:
+        message = json.loads(json_message.decode())
+
+        motors = {
+            'm1': float(message['m1']),
+            'm2': float(message['m2']),
+            'm3': float(message['m3']),
+            'm4': float(message['m4']),
+        }
+
+        if all(math.isfinite(v) for v in motors.values()):
+            enqueue_latest(motor_queue, motors)
+
+    except (UnicodeError, ValueError, TypeError, KeyError):
+        pass
 
 last_packet = None
 last_display = None
@@ -172,16 +232,16 @@ def process_queues():
     for axis, value in latest_controls.items():
         throttles.set_control(axis, value)
 
-    latest = None
+    latest_telem = None
     for _ in range(100):
         try:
-            latest = telemetry_queue.get_nowait()
+            latest_telem = telemetry_queue.get_nowait()
         except queue.Empty:
             break
     now = time.monotonic()
-    if latest is not None:
-        roll, pitch, last_packet = latest
-        telemetry.update(roll, pitch)
+    if latest_telem is not None:
+        roll, pitch, yaw, imu_dt, last_packet = latest_telem
+        telemetry.update(roll, pitch, yaw, imu_dt)
         if last_display is not None and now > last_display:
             rate_label.configure(text=f'DISPLAY: {1 / (now - last_display):.0f} Hz')
         last_display = now
@@ -196,10 +256,19 @@ def process_queues():
     root.after(50, process_queues)
 
 
-# Retain references: subscriber lifecycle is managed by your existing ZeroMQ implementation.
-logs_subscriber = ZeroMQSubscriber(host=DRONE_IP, topic='logs', callback=log_callback)
-telemetry_subscriber = ZeroMQSubscriber(host=DRONE_IP, topic='telemetry', callback=telemetry_callback)
+    latest_motors = None
+    for _ in range(100):
+        try:
+            latest_motors = motor_queue.get_nowait()
+        except queue.Empty:
+            break
 
+    if latest_motors is not None:
+        motor_visual.update(latest_motors)
+
+logs_subscriber = ZeroMQSubscriber(host=DRONE_IP, topic='logs',callback=log_callback)
+telemetry_subscriber = ZeroMQSubscriber( host=DRONE_IP, topic='telemetry', callback=telemetry_callback)
+motor_subscriber = ZeroMQSubscriber(host=DRONE_IP, topic='motor', callback=motor_callback)
 
 def on_close():
     global closing

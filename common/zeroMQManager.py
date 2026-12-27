@@ -19,7 +19,11 @@ class ZeroMQSubscriber:
     def receive(self, callback):
         def listen():
             while True:
-                topic, message = self.socket.recv_multipart()
+                try:
+                    topic, message = self.socket.recv_multipart()
+                except ValueError as error:
+                    print(f"Error receiving ZeroMQ message: {error}", flush=True)
+                    continue
                 callback(message)
         
         thread = threading.Thread(target=listen, daemon=True)
@@ -53,6 +57,9 @@ TOPICS:
 - logs: for log messages
     * DRONE => BASESTATION
     * data: string log message
+- telemetry: for receiving attitude telemetry
+    * DRONE => BASESTATION
+    * data: {roll: float, pitch: float, yaw: float}  (euler angles, degrees)
 - gyro: for receiving gyro data
     * DRONE => BASESTATION
     * data: {yaw: float, pitch: float, roll: float}
