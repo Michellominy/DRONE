@@ -1,6 +1,6 @@
 <ENTRY>
 {
- "thisFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller\\pid_controller\\pid_controller.hlsrun_package_summary",
+ "thisFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller/pid_controller/pid_controller.hlsrun_package_summary",
  "connectId": "",
  "serverToken": "",
  "timestamp": "0"
@@ -9,34 +9,34 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "10/12/26 12:31:28",
- "timestampMillis": "1791822688843",
+ "dateTimestamp": "Sun Dec 27 00:02:30 2026",
+ "timestampMillis": "1798347750920",
  "buildStep": {
-  "cmdId": "d2c04625-0db4-4457-8085-6728da60af54",
+  "cmdId": "c3f38624-d1dc-42b8-95c3-d392e8766bd4",
   "name": "vitis-run",
-  "logFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller\\pid_controller\\logs\\pid_controller.steps.log",
-  "commandLine": "C:/AMDDesignTools/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller\\hls_config.cfg --work_dir pid_controller ",
+  "logFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller/pid_controller/logs/pid_controller.steps.log",
+  "commandLine": "/tools/xilinx/2025.2/Vitis/bin/unwrapped/lnx64.o/vitis-run  --mode hls --package --config /home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller/hls_config.cfg --work_dir pid_controller ",
   "args": [
    "--mode",
    "hls",
    "--package",
    "--config",
-   "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller\\hls_config.cfg",
+   "/home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller/hls_config.cfg",
    "--work_dir",
    "pid_controller"
   ],
   "iniFiles": [],
-  "cwd": "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller"
+  "cwd": "/home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/12/26 12:31:28",
- "timestampMillis": "1791822688843",
+ "dateTimestamp": "Sun Dec 27 00:02:30 2026",
+ "timestampMillis": "1798347750920",
  "status": {
-  "cmdId": "d2c04625-0db4-4457-8085-6728da60af54",
+  "cmdId": "c3f38624-d1dc-42b8-95c3-d392e8766bd4",
   "state": "CS_RUNNING"
  }
 }
@@ -44,8 +44,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "10/12/26 12:31:31",
- "timestampMillis": "1791822691261",
+ "dateTimestamp": "Sun Dec 27 00:02:32 2026",
+ "timestampMillis": "1798347752228",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -59,12 +59,12 @@
     "base": {
      "type": "KERNEL",
      "name": "pid_controller",
-     "file": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\ip_repo\\pid_controller.zip",
+     "file": "/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/pid_controller.zip",
      "reports": [],
      "uuid": ""
     },
     "sources": [
-     "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller\\pid_controller.cpp"
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller/pid_controller.cpp"
     ],
     "psSources": [],
     "cuNames": [],
@@ -80,26 +80,26 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "10/12/26 12:31:31",
- "timestampMillis": "1791822691262",
+ "dateTimestamp": "Sun Dec 27 00:02:32 2026",
+ "timestampMillis": "1798347752228",
  "buildStep": {
-  "cmdId": "3cb69711-7df7-4654-9cb3-2e9613e52067",
+  "cmdId": "afd0405a-c2ad-44cf-a00f-8533ea6c225d",
   "name": "",
-  "logFile": "C:/Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller\\pid_controller\\hls\\hls.log",
+  "logFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller/pid_controller/hls/hls.log",
   "commandLine": "",
   "args": [],
   "iniFiles": [],
-  "cwd": "C:\\Users\\lomin\\Documents\\git\\DRONE\\rtl_controller\\hls\\pid_controller"
+  "cwd": "/home/xilinx/Documents/DRONE/rtl_controller/hls/pid_controller"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/12/26 12:31:31",
- "timestampMillis": "1791822691263",
+ "dateTimestamp": "Sun Dec 27 00:02:32 2026",
+ "timestampMillis": "1798347752228",
  "status": {
-  "cmdId": "3cb69711-7df7-4654-9cb3-2e9613e52067",
+  "cmdId": "afd0405a-c2ad-44cf-a00f-8533ea6c225d",
   "state": "CS_RUNNING"
  }
 }
@@ -107,10 +107,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/12/26 12:31:39",
- "timestampMillis": "1791822699066",
+ "dateTimestamp": "Sun Dec 27 00:02:35 2026",
+ "timestampMillis": "1798347755599",
  "status": {
-  "cmdId": "3cb69711-7df7-4654-9cb3-2e9613e52067",
+  "cmdId": "afd0405a-c2ad-44cf-a00f-8533ea6c225d",
   "state": "CS_PASSED"
  }
 }
@@ -118,10 +118,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "10/12/26 12:31:39",
- "timestampMillis": "1791822699134",
+ "dateTimestamp": "Sun Dec 27 00:02:35 2026",
+ "timestampMillis": "1798347755642",
  "status": {
-  "cmdId": "d2c04625-0db4-4457-8085-6728da60af54",
+  "cmdId": "c3f38624-d1dc-42b8-95c3-d392e8766bd4",
   "state": "CS_PASSED"
  }
 }
@@ -129,8 +129,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "10/12/26 12:31:39",
- "timestampMillis": "1791822699135",
+ "dateTimestamp": "Sun Dec 27 00:02:35 2026",
+ "timestampMillis": "1798347755642",
  "report": {
   "path": "",
   "name": "",
@@ -143,8 +143,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "10/12/26 12:31:39",
- "timestampMillis": "1791822699135",
+ "dateTimestamp": "Sun Dec 27 00:02:35 2026",
+ "timestampMillis": "1798347755643",
  "report": {
   "path": "",
   "name": "",

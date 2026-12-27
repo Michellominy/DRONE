@@ -1,6 +1,6 @@
 <ENTRY>
 {
- "thisFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/mixer_module.hlscompile_summary",
+ "thisFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/mixer_module.hlscompile_summary",
  "connectId": "",
  "serverToken": "",
  "timestamp": "0"
@@ -9,39 +9,39 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "Sun Dec 13 14:56:21 2026",
- "timestampMillis": "1797191781320",
+ "dateTimestamp": "Sun Dec 27 00:01:00 2026",
+ "timestampMillis": "1798347660162",
  "buildStep": {
-  "cmdId": "5584cc62-1d1d-47c7-ade4-6b3713aebc3f",
+  "cmdId": "f165f078-6fa2-4000-85b7-b109e4fc5504",
   "name": "v++",
-  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/logs/mixer_module.steps.log",
-  "commandLine": "/tools/xilinx/2025.2/Vitis/bin/unwrapped/lnx64.o/v++  -c --mode hls --config /home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/hls_config.cfg --work_dir mixer_module ",
+  "logFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/logs/mixer_module.steps.log",
+  "commandLine": "/tools/xilinx/2025.2/Vitis/bin/unwrapped/lnx64.o/v++  -c --mode hls --config /home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/hls_config.cfg --work_dir mixer_module ",
   "args": [
    "-c",
    "--mode",
    "hls",
    "--config",
-   "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/hls_config.cfg",
+   "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/hls_config.cfg",
    "--work_dir",
    "mixer_module"
   ],
   "iniFiles": [
    {
-    "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/hls_config.cfg",
+    "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/hls_config.cfg",
     "content": "part=xc7z020clg400-1\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=100MHz\nsyn.file=mixer_module.cpp\nsyn.top=mixer_module\npackage.output.file=/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/mixer_module.zip"
    }
   ],
-  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module"
+  "cwd": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 13 14:56:21 2026",
- "timestampMillis": "1797191781320",
+ "dateTimestamp": "Sun Dec 27 00:01:00 2026",
+ "timestampMillis": "1798347660163",
  "status": {
-  "cmdId": "5584cc62-1d1d-47c7-ade4-6b3713aebc3f",
+  "cmdId": "f165f078-6fa2-4000-85b7-b109e4fc5504",
   "state": "CS_RUNNING"
  }
 }
@@ -49,8 +49,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "Sun Dec 13 14:56:22 2026",
- "timestampMillis": "1797191782661",
+ "dateTimestamp": "Sun Dec 27 00:01:01 2026",
+ "timestampMillis": "1798347661385",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -69,7 +69,7 @@
      "uuid": ""
     },
     "sources": [
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module.cpp"
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module.cpp"
     ],
     "psSources": [],
     "cuNames": [],
@@ -85,26 +85,26 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "Sun Dec 13 14:56:22 2026",
- "timestampMillis": "1797191782661",
+ "dateTimestamp": "Sun Dec 27 00:01:01 2026",
+ "timestampMillis": "1798347661385",
  "buildStep": {
-  "cmdId": "b87f1307-9df7-446f-a5cc-a4f25f5eef2c",
+  "cmdId": "2deb58b3-b2f8-4f0d-965b-8b23c6ac9cd0",
   "name": "",
-  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls/hls.log",
+  "logFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/hls/hls.log",
   "commandLine": "",
   "args": [],
   "iniFiles": [],
-  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module"
+  "cwd": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 13 14:56:22 2026",
- "timestampMillis": "1797191782662",
+ "dateTimestamp": "Sun Dec 27 00:01:01 2026",
+ "timestampMillis": "1798347661385",
  "status": {
-  "cmdId": "b87f1307-9df7-446f-a5cc-a4f25f5eef2c",
+  "cmdId": "2deb58b3-b2f8-4f0d-965b-8b23c6ac9cd0",
   "state": "CS_RUNNING"
  }
 }
@@ -112,10 +112,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:22 2026",
- "timestampMillis": "1797191782662",
+ "dateTimestamp": "Sun Dec 27 00:01:01 2026",
+ "timestampMillis": "1798347661386",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls/hls_data.json",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/hls/hls_data.json",
   "name": "",
   "fileType": "JSON",
   "reportType": "HLS_SYNTHESIS",
@@ -126,10 +126,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:22 2026",
- "timestampMillis": "1797191782662",
+ "dateTimestamp": "Sun Dec 27 00:01:01 2026",
+ "timestampMillis": "1798347661386",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls/syn/report/csynth.rpt",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/hls/syn/report/csynth.rpt",
   "name": "",
   "fileType": "TEXT",
   "reportType": "HLS_SYNTHESIS",
@@ -140,10 +140,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:22 2026",
- "timestampMillis": "1797191782662",
+ "dateTimestamp": "Sun Dec 27 00:01:01 2026",
+ "timestampMillis": "1798347661386",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls/syn/report/csynth.xml",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/hls/syn/report/csynth.xml",
   "name": "",
   "fileType": "XML",
   "reportType": "HLS_SYNTHESIS",
@@ -154,10 +154,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:33 2026",
- "timestampMillis": "1797191793587",
+ "dateTimestamp": "Sun Dec 27 00:01:12 2026",
+ "timestampMillis": "1798347672047",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/hls",
   "name": "",
   "fileType": "DIR",
   "reportType": "HLS_DATAFLOW",
@@ -168,10 +168,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:33 2026",
- "timestampMillis": "1797191793587",
+ "dateTimestamp": "Sun Dec 27 00:01:12 2026",
+ "timestampMillis": "1798347672047",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/hls",
   "name": "",
   "fileType": "DIR",
   "reportType": "HLS_FUNCTION_CALL_GRAPH",
@@ -182,10 +182,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:33 2026",
- "timestampMillis": "1797191793587",
+ "dateTimestamp": "Sun Dec 27 00:01:12 2026",
+ "timestampMillis": "1798347672047",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/hls",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/hls",
   "name": "",
   "fileType": "DIR",
   "reportType": "HLS_SCHEDULE",
@@ -196,10 +196,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 13 14:56:33 2026",
- "timestampMillis": "1797191793587",
+ "dateTimestamp": "Sun Dec 27 00:01:12 2026",
+ "timestampMillis": "1798347672048",
  "status": {
-  "cmdId": "b87f1307-9df7-446f-a5cc-a4f25f5eef2c",
+  "cmdId": "2deb58b3-b2f8-4f0d-965b-8b23c6ac9cd0",
   "state": "CS_PASSED"
  }
 }
@@ -207,10 +207,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 13 14:56:33 2026",
- "timestampMillis": "1797191793632",
+ "dateTimestamp": "Sun Dec 27 00:01:12 2026",
+ "timestampMillis": "1798347672088",
  "status": {
-  "cmdId": "5584cc62-1d1d-47c7-ade4-6b3713aebc3f",
+  "cmdId": "f165f078-6fa2-4000-85b7-b109e4fc5504",
   "state": "CS_PASSED"
  }
 }
@@ -218,10 +218,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:33 2026",
- "timestampMillis": "1797191793647",
+ "dateTimestamp": "Sun Dec 27 00:01:12 2026",
+ "timestampMillis": "1798347672107",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/reports/v++_compile_mixer_module_guidance.html",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/reports/v++_compile_mixer_module_guidance.html",
   "name": "",
   "fileType": "HTML",
   "reportType": "GLOBAL_RULECHECK_GUIDANCE",
@@ -232,10 +232,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 13 14:56:33 2026",
- "timestampMillis": "1797191793647",
+ "dateTimestamp": "Sun Dec 27 00:01:12 2026",
+ "timestampMillis": "1798347672107",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/mixer_module/mixer_module/reports/.db/v++_compile_mixer_module_guidance.pb3",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/mixer_module/mixer_module/reports/.db/v++_compile_mixer_module_guidance.pb3",
   "name": "",
   "fileType": "BINARY_PROTOBUF",
   "reportType": "GLOBAL_RULECHECK_GUIDANCE",

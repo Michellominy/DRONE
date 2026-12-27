@@ -21,7 +21,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1'
+HD_PWD='/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

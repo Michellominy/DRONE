@@ -3,12 +3,12 @@
 # SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Sun Dec 13 13:42:24 2026
-# Process ID         : 20893
-# Current directory  : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1
+# Start of session at: Sun Dec 27 00:06:26 2026
+# Process ID         : 26838
+# Current directory  : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1
 # Command line       : vivado -log drone_block_design_control_manager_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source drone_block_design_control_manager_0_0.tcl
-# Log file           : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/drone_block_design_control_manager_0_0.vds
-# Journal file       : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/vivado.jou
+# Log file           : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/drone_block_design_control_manager_0_0.vds
+# Journal file       : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/vivado.jou
 # Running On         : xilinx-Standard-PC-Q35-ICH9-2009
 # Platform           : Ubuntu
 # Operating System   : Ubuntu 24.04.5 LTS
@@ -19,16 +19,16 @@
 # Host memory        : 16694 MB
 # Swap memory        : 4294 MB
 # Total Virtual      : 20989 MB
-# Available Virtual  : 16988 MB
+# Available Virtual  : 17542 MB
 #-----------------------------------------------------------
 source drone_block_design_control_manager_0_0.tcl -notrace
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
-WARNING: [IP_Flow 19-2207] Repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0' already exists; ignoring attempt to add it again.
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/motor_controller_1_0'. The path is contained within another repository.
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/imu_1_0'. The path is contained within another repository.
-INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo'.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-2207] Repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0' already exists; ignoring attempt to add it again.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/motor_controller_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/imu_1_0'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/xilinx/2025.2/data/ip'.
 Command: synth_design -top drone_block_design_control_manager_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
 Starting synth_design
@@ -37,64 +37,64 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020
 INFO: [Device 21-403] Loading part xc7z020clg400-1
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 20976
+INFO: [Synth 8-7075] Helper process launched with PID 27030
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 2236.926 ; gain = 491.875 ; free physical = 1724 ; free virtual = 13610
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 2228.078 ; gain = 482.156 ; free physical = 659 ; free virtual = 11879
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'drone_block_design_control_manager_0_0' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_control_manager_0_0/synth/drone_block_design_control_manager_0_0.vhd:113]
+INFO: [Synth 8-638] synthesizing module 'drone_block_design_control_manager_0_0' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_control_manager_0_0/synth/drone_block_design_control_manager_0_0.vhd:113]
 	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
 	Parameter C_S_AXI_ADDR_WIDTH bound to: 7 - type: integer 
-INFO: [Synth 8-3491] module 'control_manager' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/9456/b257/control_manager.vhd:5' bound to instance 'U0' of component 'control_manager' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_control_manager_0_0/synth/drone_block_design_control_manager_0_0.vhd:213]
-INFO: [Synth 8-638] synthesizing module 'control_manager' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/9456/b257/control_manager.vhd:93]
-INFO: [Synth 8-256] done synthesizing module 'control_manager' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/9456/b257/control_manager.vhd:93]
-INFO: [Synth 8-256] done synthesizing module 'drone_block_design_control_manager_0_0' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_control_manager_0_0/synth/drone_block_design_control_manager_0_0.vhd:113]
+INFO: [Synth 8-3491] module 'control_manager' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/5107/b257/control_manager.vhd:5' bound to instance 'U0' of component 'control_manager' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_control_manager_0_0/synth/drone_block_design_control_manager_0_0.vhd:213]
+INFO: [Synth 8-638] synthesizing module 'control_manager' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/5107/b257/control_manager.vhd:93]
+INFO: [Synth 8-256] done synthesizing module 'control_manager' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/5107/b257/control_manager.vhd:93]
+INFO: [Synth 8-256] done synthesizing module 'drone_block_design_control_manager_0_0' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_control_manager_0_0/synth/drone_block_design_control_manager_0_0.vhd:113]
 INFO: [Synth 8-7129] Port S_AXI_AWADDR[1] in module control_manager is either unconnected or has no load
 INFO: [Synth 8-7129] Port S_AXI_AWADDR[0] in module control_manager is either unconnected or has no load
 INFO: [Synth 8-7129] Port S_AXI_ARADDR[1] in module control_manager is either unconnected or has no load
 INFO: [Synth 8-7129] Port S_AXI_ARADDR[0] in module control_manager is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2337.863 ; gain = 592.812 ; free physical = 1555 ; free virtual = 13420
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2330.016 ; gain = 584.094 ; free physical = 286 ; free virtual = 11378
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2346.770 ; gain = 601.719 ; free physical = 1541 ; free virtual = 13406
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2338.922 ; gain = 593.000 ; free physical = 278 ; free virtual = 11368
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2346.770 ; gain = 601.719 ; free physical = 1541 ; free virtual = 13406
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2338.922 ; gain = 593.000 ; free physical = 278 ; free virtual = 11368
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2346.770 ; gain = 0.000 ; free physical = 1541 ; free virtual = 13406
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2338.922 ; gain = 0.000 ; free physical = 276 ; free virtual = 11367
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2455.508 ; gain = 0.000 ; free physical = 1467 ; free virtual = 13331
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2442.691 ; gain = 0.000 ; free physical = 235 ; free virtual = 11326
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2455.543 ; gain = 0.000 ; free physical = 1467 ; free virtual = 13331
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2442.727 ; gain = 0.000 ; free physical = 235 ; free virtual = 11326
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2455.543 ; gain = 710.492 ; free physical = 1411 ; free virtual = 13315
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2442.727 ; gain = 696.805 ; free physical = 219 ; free virtual = 11313
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2463.512 ; gain = 718.461 ; free physical = 1411 ; free virtual = 13315
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2450.695 ; gain = 704.773 ; free physical = 219 ; free virtual = 11313
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2463.512 ; gain = 718.461 ; free physical = 1411 ; free virtual = 13315
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2450.695 ; gain = 704.773 ; free physical = 219 ; free virtual = 11314
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2463.512 ; gain = 718.461 ; free physical = 1396 ; free virtual = 13301
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2450.695 ; gain = 704.773 ; free physical = 217 ; free virtual = 11311
 ---------------------------------------------------------------------------------
 No constraint files found.
 ---------------------------------------------------------------------------------
@@ -132,20 +132,20 @@ INFO: [Synth 8-7129] Port S_AXI_AWADDR[0] in module control_manager is either un
 INFO: [Synth 8-7129] Port S_AXI_ARADDR[1] in module control_manager is either unconnected or has no load
 INFO: [Synth 8-7129] Port S_AXI_ARADDR[0] in module control_manager is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2463.512 ; gain = 718.461 ; free physical = 1308 ; free virtual = 13213
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 2450.695 ; gain = 704.773 ; free physical = 191 ; free virtual = 11188
 ---------------------------------------------------------------------------------
 No constraint files found.
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2463.512 ; gain = 718.461 ; free physical = 1307 ; free virtual = 13213
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 2450.695 ; gain = 704.773 ; free physical = 191 ; free virtual = 11188
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2463.512 ; gain = 718.461 ; free physical = 1308 ; free virtual = 13213
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 2450.695 ; gain = 704.773 ; free physical = 191 ; free virtual = 11188
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -163,37 +163,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.324 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Finished IO Insertion : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.508 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.324 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.508 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.324 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.508 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.324 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.508 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.324 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.508 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.324 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.508 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -221,19 +221,19 @@ Report Cell Usage:
 |10    |FDSE  |     1|
 +------+------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.324 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.508 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2548.324 ; gain = 694.500 ; free physical = 1219 ; free virtual = 13110
-Synthesis Optimization Complete : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 2548.332 ; gain = 803.273 ; free physical = 1219 ; free virtual = 13110
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 2549.508 ; gain = 699.781 ; free physical = 258 ; free virtual = 10926
+Synthesis Optimization Complete : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2549.516 ; gain = 803.586 ; free physical = 258 ; free virtual = 10926
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2564.168 ; gain = 0.000 ; free physical = 1369 ; free virtual = 13260
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2565.383 ; gain = 0.000 ; free physical = 222 ; free virtual = 10890
 INFO: [Netlist 29-17] Analyzing 128 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 WARNING: [Netlist 29-101] Netlist 'drone_block_design_control_manager_0_0' is not ideal for floorplanning, since the cellview 'control_manager' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2685.805 ; gain = 0.000 ; free physical = 1245 ; free virtual = 13123
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2687.957 ; gain = 0.000 ; free physical = 188 ; free virtual = 10855
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
@@ -241,13 +241,13 @@ Synth Design complete | Checksum: 846b8360
 INFO: [Common 17-83] Releasing license: Synthesis
 31 Infos, 6 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2685.840 ; gain = 1062.344 ; free physical = 1245 ; free virtual = 13123
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1683.946; main = 1683.946; forked = 237.406
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3457.730; main = 2685.809; forked = 994.215
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2709.816 ; gain = 0.000 ; free physical = 1245 ; free virtual = 13123
-INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/drone_block_design_control_manager_0_0.dcp' has been generated.
-INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP drone_block_design_control_manager_0_0, cache-ID = 81aeaaf1998e937a
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2709.816 ; gain = 0.000 ; free physical = 1244 ; free virtual = 13123
-INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/drone_block_design_control_manager_0_0.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 2687.992 ; gain = 1079.961 ; free physical = 266 ; free virtual = 10827
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1606.941; main = 1606.941; forked = 206.326
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3444.918; main = 2687.961; forked = 994.219
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2711.969 ; gain = 0.000 ; free physical = 273 ; free virtual = 10833
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/drone_block_design_control_manager_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP drone_block_design_control_manager_0_0, cache-ID = c35e4b1a3064a5e9
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2711.969 ; gain = 0.000 ; free physical = 261 ; free virtual = 10823
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_control_manager_0_0_synth_1/drone_block_design_control_manager_0_0.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file drone_block_design_control_manager_0_0_utilization_synth.rpt -pb drone_block_design_control_manager_0_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sun Dec 13 13:42:44 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 00:06:50 2026...

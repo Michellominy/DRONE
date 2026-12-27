@@ -2,7 +2,7 @@
   "schema": "xilinx.com:schema:json_instance:1.0",
   "ip_inst": {
     "xci_name": "drone_block_design_xlconstant_1_0",
-    "cell_name": "xlconstant_1",
+    "cell_name": "flight_controller/xlconstant_1",
     "component_reference": "xilinx.com:ip:xlconstant:1.1",
     "ip_revision": "10",
     "gen_directory": "../../../../../../drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_xlconstant_1_0",
@@ -46,5 +46,5 @@
       }
     }
   },
-  "checksum": "3fc7a055"
+  "checksum": "53c08dc9"
 }

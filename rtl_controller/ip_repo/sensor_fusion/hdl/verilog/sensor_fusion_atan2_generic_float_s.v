@@ -79,14 +79,14 @@ wire   [0:0] tmp_fu_201_p3;
 reg   [0:0] tmp_reg_571;
 wire   [7:0] select_ln695_fu_215_p3;
 reg   [7:0] select_ln695_reg_576;
-wire   [42:0] y_1_fu_251_p3;
-reg   [42:0] y_1_reg_581;
+wire   [42:0] y_2_fu_251_p3;
+reg   [42:0] y_2_reg_581;
 wire    ap_CS_fsm_state2;
 wire   [39:0] x_fu_258_p4;
 reg   [39:0] x_reg_586;
 wire    ap_CS_fsm_state3;
-wire   [0:0] tmp_33_fu_277_p3;
-reg   [0:0] tmp_33_reg_594;
+wire   [0:0] tmp_23_fu_277_p3;
+reg   [0:0] tmp_23_reg_594;
 wire    ap_CS_fsm_state13;
 wire   [39:0] select_ln702_fu_291_p3;
 reg   [39:0] select_ln702_reg_599;
@@ -115,8 +115,8 @@ wire    grp_atan2_generic_float_Pipeline_1_fu_118_ap_start;
 wire    grp_atan2_generic_float_Pipeline_1_fu_118_ap_done;
 wire    grp_atan2_generic_float_Pipeline_1_fu_118_ap_idle;
 wire    grp_atan2_generic_float_Pipeline_1_fu_118_ap_ready;
-wire   [39:0] grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out;
-wire    grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out_ap_vld;
+wire   [39:0] grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out;
+wire    grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out_ap_vld;
 reg   [31:0] ap_phi_mux_retval_0_phi_fu_106_p8;
 reg   [31:0] retval_0_reg_102;
 wire    ap_CS_fsm_state32;
@@ -125,7 +125,7 @@ wire   [0:0] icmp_ln702_fu_271_p2;
 reg    grp_atan2_generic_float_Pipeline_1_fu_118_ap_start_reg;
 wire    ap_CS_fsm_state4;
 wire   [31:0] data_fu_133_p1;
-wire   [31:0] data_4_fu_145_p1;
+wire   [31:0] data_1_fu_145_p1;
 wire   [7:0] fps_y_exp_fu_149_p3;
 wire   [8:0] zext_ln655_fu_157_p1;
 wire   [7:0] fps_x_exp_fu_137_p3;
@@ -140,17 +140,17 @@ wire   [42:0] zext_ln695_fu_236_p1;
 wire   [42:0] shl_ln695_fu_239_p2;
 wire   [42:0] lshr_ln695_fu_245_p2;
 wire   [39:0] sub_ln702_fu_285_p2;
-wire   [39:0] tmp_19_fu_299_p3;
+wire   [39:0] tmp_s_fu_299_p3;
 wire   [5:0] trunc_ln702_fu_306_p1;
 wire   [5:0] add_ln702_fu_326_p2;
-wire   [4:0] tmp_34_fu_331_p4;
+wire   [4:0] tmp_24_fu_331_p4;
 wire   [39:0] zext_ln702_fu_347_p1;
 wire   [39:0] lshr_ln702_2_fu_350_p2;
 wire   [39:0] and_ln702_1_fu_356_p2;
 wire   [0:0] icmp_ln702_1_fu_341_p2;
 wire   [0:0] icmp_ln702_2_fu_361_p2;
-wire   [0:0] tmp_35_fu_373_p3;
-wire   [0:0] tmp_36_fu_387_p3;
+wire   [0:0] tmp_25_fu_373_p3;
+wire   [0:0] tmp_26_fu_387_p3;
 wire   [0:0] xor_ln702_fu_381_p2;
 wire   [0:0] and_ln702_fu_394_p2;
 wire   [0:0] phi_ln702_fu_367_p2;
@@ -165,13 +165,13 @@ wire   [40:0] zext_ln702_2_fu_453_p1;
 wire   [40:0] zext_ln702_3_fu_457_p1;
 wire   [40:0] add_ln702_2_fu_460_p2;
 wire   [39:0] lshr_ln702_1_fu_466_p4;
-wire   [0:0] tmp_37_fu_480_p3;
+wire   [0:0] tmp_27_fu_480_p3;
 wire   [6:0] sub_ln702_3_fu_496_p2;
 wire  signed [7:0] sext_ln702_2_fu_501_p1;
 wire   [7:0] select_ln702_1_fu_488_p3;
 wire   [7:0] add_ln702_3_fu_505_p2;
 wire   [63:0] zext_ln702_4_fu_476_p1;
-wire   [8:0] tmp_14_fu_511_p3;
+wire   [8:0] tmp_57_fu_511_p3;
 wire   [63:0] pi_assign_fu_518_p5;
 wire   [31:0] LD_fu_530_p1;
 reg   [31:0] ap_return_preg;
@@ -208,9 +208,9 @@ wire    ap_ST_fsm_state29_blk;
 wire    ap_ST_fsm_state30_blk;
 wire    ap_ST_fsm_state31_blk;
 wire    ap_ST_fsm_state32_blk;
-wire   [39:0] tmp_19_fu_299_p0;
-wire   [0:0] tmp_19_fu_299_p2;
-wire   [0:0] tmp_36_fu_387_p0;
+wire   [39:0] tmp_s_fu_299_p0;
+wire   [0:0] tmp_s_fu_299_p2;
+wire   [0:0] tmp_26_fu_387_p0;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -227,10 +227,10 @@ sensor_fusion_atan2_generic_float_Pipeline_1 grp_atan2_generic_float_Pipeline_1_
     .ap_done(grp_atan2_generic_float_Pipeline_1_fu_118_ap_done),
     .ap_idle(grp_atan2_generic_float_Pipeline_1_fu_118_ap_idle),
     .ap_ready(grp_atan2_generic_float_Pipeline_1_fu_118_ap_ready),
-    .y_1(y_1_reg_581),
+    .y_3(y_2_reg_581),
     .zext_ln681(x_reg_586),
-    .z_2_out(grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out),
-    .z_2_out_ap_vld(grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out_ap_vld)
+    .z_4_out(grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out),
+    .z_4_out_ap_vld(grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out_ap_vld)
 );
 
 sensor_fusion_fdiv_32ns_32ns_32_16_no_dsp_1 #(
@@ -239,7 +239,7 @@ sensor_fusion_fdiv_32ns_32ns_32_16_no_dsp_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-fdiv_32ns_32ns_32_16_no_dsp_1_U15(
+fdiv_32ns_32ns_32_16_no_dsp_1_U1152(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(y_in),
@@ -251,18 +251,18 @@ fdiv_32ns_32ns_32_16_no_dsp_1_U15(
 sensor_fusion_ctlz_40_40_1_1 #(
     .din_WIDTH( 40 ),
     .dout_WIDTH( 40 ))
-ctlz_40_40_1_1_U16(
+ctlz_40_40_1_1_U1153(
     .din(select_ln702_reg_599),
-    .dout(tmp_19_fu_299_p3)
+    .dout(tmp_s_fu_299_p3)
 );
 
 sensor_fusion_bitselect_1ns_40ns_6ns_1_1_1 #(
     .DATAWIDTH( 40 ),
     .ADDRWIDTH( 6 ))
-bitselect_1ns_40ns_6ns_1_1_1_U17(
+bitselect_1ns_40ns_6ns_1_1_1_U1154(
     .din(select_ln702_reg_599),
     .sel(add_ln702_fu_326_p2),
-    .dout(tmp_36_fu_387_p3)
+    .dout(tmp_26_fu_387_p3)
 );
 
 always @ (posedge ap_clk) begin
@@ -333,7 +333,7 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state13)) begin
         select_ln702_reg_599 <= select_ln702_fu_291_p3;
-        tmp_33_reg_594 <= grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out[32'd39];
+        tmp_23_reg_594 <= grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out[32'd39];
     end
 end
 
@@ -353,7 +353,7 @@ end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
-        y_1_reg_581 <= y_1_fu_251_p3;
+        y_2_reg_581 <= y_2_fu_251_p3;
     end
 end
 
@@ -607,7 +607,7 @@ assign add_ln702_fu_326_p2 = ($signed(sub_ln702_1_reg_613) + $signed(6'd40));
 
 assign and_ln702_1_fu_356_p2 = (select_ln702_reg_599 & lshr_ln702_2_fu_350_p2);
 
-assign and_ln702_fu_394_p2 = (xor_ln702_fu_381_p2 & tmp_36_fu_387_p3);
+assign and_ln702_fu_394_p2 = (xor_ln702_fu_381_p2 & tmp_26_fu_387_p3);
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -635,13 +635,13 @@ assign cond49_i_i_in_fu_448_p3 = ((icmp_ln702_3_reg_630[0:0] == 1'b1) ? lshr_ln7
 
 assign d_exp_fu_183_p2 = (zext_ln655_1_fu_167_p1 - zext_ln655_fu_157_p1);
 
-assign data_4_fu_145_p1 = y_in;
+assign data_1_fu_145_p1 = y_in;
 
 assign data_fu_133_p1 = x_in;
 
 assign fps_x_exp_fu_137_p3 = {{data_fu_133_p1[30:23]}};
 
-assign fps_y_exp_fu_149_p3 = {{data_4_fu_145_p1[30:23]}};
+assign fps_y_exp_fu_149_p3 = {{data_1_fu_145_p1[30:23]}};
 
 assign grp_atan2_generic_float_Pipeline_1_fu_118_ap_start = grp_atan2_generic_float_Pipeline_1_fu_118_ap_start_reg;
 
@@ -649,13 +649,13 @@ assign icmp_ln655_fu_171_p2 = ((add_ln655_fu_161_p2 < zext_ln655_1_fu_167_p1) ? 
 
 assign icmp_ln662_fu_177_p2 = ((fps_y_exp_fu_149_p3 == 8'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln702_1_fu_341_p2 = (($signed(tmp_34_fu_331_p4) > $signed(5'd0)) ? 1'b1 : 1'b0);
+assign icmp_ln702_1_fu_341_p2 = (($signed(tmp_24_fu_331_p4) > $signed(5'd0)) ? 1'b1 : 1'b0);
 
 assign icmp_ln702_2_fu_361_p2 = ((and_ln702_1_fu_356_p2 != 40'd0) ? 1'b1 : 1'b0);
 
 assign icmp_ln702_3_fu_406_p2 = (($signed(add_ln702_fu_326_p2) > $signed(6'd0)) ? 1'b1 : 1'b0);
 
-assign icmp_ln702_fu_271_p2 = ((grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out == 40'd0) ? 1'b1 : 1'b0);
+assign icmp_ln702_fu_271_p2 = ((grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out == 40'd0) ? 1'b1 : 1'b0);
 
 assign lshr_ln695_fu_245_p2 = zext_ln681_fu_232_p1 >> zext_ln695_fu_236_p1;
 
@@ -669,13 +669,13 @@ assign or_ln702_fu_400_p2 = (phi_ln702_fu_367_p2 | and_ln702_fu_394_p2);
 
 assign phi_ln702_fu_367_p2 = (icmp_ln702_2_fu_361_p2 & icmp_ln702_1_fu_341_p2);
 
-assign pi_assign_fu_518_p5 = {{zext_ln702_4_fu_476_p1[63:32]}, {tmp_14_fu_511_p3}, {zext_ln702_4_fu_476_p1[22:0]}};
+assign pi_assign_fu_518_p5 = {{zext_ln702_4_fu_476_p1[63:32]}, {tmp_57_fu_511_p3}, {zext_ln702_4_fu_476_p1[22:0]}};
 
 assign select_ln695_fu_215_p3 = ((tmp_fu_201_p3[0:0] == 1'b1) ? sub_ln695_fu_209_p2 : trunc_ln688_fu_189_p1);
 
-assign select_ln702_1_fu_488_p3 = ((tmp_37_fu_480_p3[0:0] == 1'b1) ? 8'd127 : 8'd126);
+assign select_ln702_1_fu_488_p3 = ((tmp_27_fu_480_p3[0:0] == 1'b1) ? 8'd127 : 8'd126);
 
-assign select_ln702_fu_291_p3 = ((tmp_33_fu_277_p3[0:0] == 1'b1) ? sub_ln702_fu_285_p2 : grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out);
+assign select_ln702_fu_291_p3 = ((tmp_23_fu_277_p3[0:0] == 1'b1) ? sub_ln702_fu_285_p2 : grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out);
 
 assign sext_ln702_1_fu_435_p1 = $signed(sub_ln702_2_fu_430_p2);
 
@@ -697,35 +697,35 @@ assign sub_ln702_3_fu_496_p2 = (7'd1 - trunc_ln702_1_reg_608);
 
 assign sub_ln702_4_fu_320_p2 = (6'd1 - sub_ln702_1_fu_314_p2);
 
-assign sub_ln702_fu_285_p2 = (40'd0 - grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out);
+assign sub_ln702_fu_285_p2 = (40'd0 - grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out);
 
-assign tmp_14_fu_511_p3 = {{tmp_33_reg_594}, {add_ln702_3_fu_505_p2}};
+assign tmp_23_fu_277_p3 = grp_atan2_generic_float_Pipeline_1_fu_118_z_4_out[32'd39];
 
-assign tmp_33_fu_277_p3 = grp_atan2_generic_float_Pipeline_1_fu_118_z_2_out[32'd39];
+assign tmp_24_fu_331_p4 = {{add_ln702_fu_326_p2[5:1]}};
 
-assign tmp_34_fu_331_p4 = {{add_ln702_fu_326_p2[5:1]}};
+assign tmp_25_fu_373_p3 = add_ln702_fu_326_p2[32'd5];
 
-assign tmp_35_fu_373_p3 = add_ln702_fu_326_p2[32'd5];
+assign tmp_27_fu_480_p3 = add_ln702_2_fu_460_p2[32'd25];
 
-assign tmp_37_fu_480_p3 = add_ln702_2_fu_460_p2[32'd25];
+assign tmp_57_fu_511_p3 = {{tmp_23_reg_594}, {add_ln702_3_fu_505_p2}};
 
 assign tmp_fu_201_p3 = d_exp_fu_183_p2[32'd8];
 
-assign trunc_ln342_1_fu_197_p1 = data_4_fu_145_p1[22:0];
+assign trunc_ln342_1_fu_197_p1 = data_1_fu_145_p1[22:0];
 
 assign trunc_ln342_fu_193_p1 = data_fu_133_p1[22:0];
 
 assign trunc_ln688_fu_189_p1 = d_exp_fu_183_p2[7:0];
 
-assign trunc_ln702_1_fu_310_p1 = tmp_19_fu_299_p3[6:0];
+assign trunc_ln702_1_fu_310_p1 = tmp_s_fu_299_p3[6:0];
 
-assign trunc_ln702_fu_306_p1 = tmp_19_fu_299_p3[5:0];
+assign trunc_ln702_fu_306_p1 = tmp_s_fu_299_p3[5:0];
 
 assign x_fu_258_p4 = {{{{1'd1}, {trunc_ln342_reg_561}}}, {16'd0}};
 
-assign xor_ln702_fu_381_p2 = (tmp_35_fu_373_p3 ^ 1'd1);
+assign xor_ln702_fu_381_p2 = (tmp_25_fu_373_p3 ^ 1'd1);
 
-assign y_1_fu_251_p3 = ((tmp_reg_571[0:0] == 1'b1) ? shl_ln695_fu_239_p2 : lshr_ln695_fu_245_p2);
+assign y_2_fu_251_p3 = ((tmp_reg_571[0:0] == 1'b1) ? shl_ln695_fu_239_p2 : lshr_ln695_fu_245_p2);
 
 assign y_fu_223_p4 = {{{{1'd1}, {trunc_ln342_1_reg_566}}}, {16'd0}};
 

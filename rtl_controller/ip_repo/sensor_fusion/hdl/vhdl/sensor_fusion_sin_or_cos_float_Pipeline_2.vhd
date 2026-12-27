@@ -17,7 +17,7 @@ port (
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
     result : IN STD_LOGIC_VECTOR (28 downto 0);
-    c_1_reload : IN STD_LOGIC_VECTOR (31 downto 0);
+    c_5_reload : IN STD_LOGIC_VECTOR (31 downto 0);
     c_reload : IN STD_LOGIC_VECTOR (31 downto 0);
     shift_1_out : OUT STD_LOGIC_VECTOR (31 downto 0);
     shift_1_out_ap_vld : OUT STD_LOGIC;
@@ -345,7 +345,7 @@ begin
     in_shift_2_fu_187_p1 <= select_ln291_1_fu_180_p3(29 - 1 downto 0);
     lshr_ln291_fu_170_p2 <= std_logic_vector(shift_right(unsigned(zext_ln291_fu_166_p1),to_integer(unsigned('0' & select_ln291_reg_230(31-1 downto 0)))));
     select_ln290_fu_106_p3 <= 
-        c_1_reload when (ap_phi_mux_i_phi_fu_89_p4(0) = '1') else 
+        c_5_reload when (ap_phi_mux_i_phi_fu_89_p4(0) = '1') else 
         c_reload;
     select_ln291_1_fu_180_p3 <= 
         lshr_ln291_fu_170_p2 when (tmp_reg_225(0) = '1') else 

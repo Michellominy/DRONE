@@ -14,10 +14,10 @@ module sensor_fusion_atan2_generic_float_Pipeline_1 (
         ap_done,
         ap_idle,
         ap_ready,
-        y_1,
+        y_3,
         zext_ln681,
-        z_2_out,
-        z_2_out_ap_vld
+        z_4_out,
+        z_4_out_ap_vld
 );
 
 parameter    ap_ST_fsm_pp0_stage0 = 1'd1;
@@ -28,13 +28,13 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-input  [42:0] y_1;
+input  [42:0] y_3;
 input  [39:0] zext_ln681;
-output  [39:0] z_2_out;
-output   z_2_out_ap_vld;
+output  [39:0] z_4_out;
+output   z_4_out_ap_vld;
 
 reg ap_idle;
-reg z_2_out_ap_vld;
+reg z_4_out_ap_vld;
 
 (* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
 wire    ap_CS_fsm_pp0_stage0;
@@ -77,14 +77,14 @@ wire   [42:0] y_s_fu_178_p2;
 wire   [42:0] sub_ln101_fu_184_p2;
 wire   [42:0] add_ln101_fu_190_p2;
 wire   [42:0] x_s_fu_204_p2;
-wire   [42:0] add_ln101_1_fu_216_p2;
-wire   [42:0] sub_ln101_1_fu_210_p2;
+wire   [42:0] add_ln101_4_fu_216_p2;
+wire   [42:0] sub_ln101_4_fu_210_p2;
 wire   [0:0] tmp_fu_240_p3;
 wire   [38:0] trunc_ln_fu_230_p4;
 wire   [38:0] zext_ln163_fu_248_p1;
 wire   [39:0] zext_ln164_fu_271_p1;
-wire   [39:0] sub_ln101_2_fu_274_p2;
-wire   [39:0] add_ln101_2_fu_280_p2;
+wire   [39:0] sub_ln101_5_fu_274_p2;
+wire   [39:0] add_ln101_5_fu_280_p2;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -179,7 +179,7 @@ end
 always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
         if ((ap_loop_init == 1'b1)) begin
-            a_1_fu_68 <= y_1;
+            a_1_fu_68 <= y_3;
         end else if ((ap_enable_reg_pp0_iter1 == 1'b1)) begin
             a_1_fu_68 <= y_fu_222_p3;
         end
@@ -284,9 +284,9 @@ end
 
 always @ (*) begin
     if (((icmp_ln138_reg_336 == 1'd1) & (1'b0 == ap_block_pp0_stage0_11001) & (1'b1 == ap_CS_fsm_pp0_stage0) & (ap_loop_exit_ready_pp0_iter1_reg == 1'b1))) begin
-        z_2_out_ap_vld = 1'b1;
+        z_4_out_ap_vld = 1'b1;
     end else begin
-        z_2_out_ap_vld = 1'b0;
+        z_4_out_ap_vld = 1'b0;
     end
 end
 
@@ -303,9 +303,9 @@ end
 
 assign add_fu_167_p3 = a_1_fu_68[32'd42];
 
-assign add_ln101_1_fu_216_p2 = (x_s_fu_204_p2 + a_1_fu_68);
+assign add_ln101_4_fu_216_p2 = (x_s_fu_204_p2 + a_1_fu_68);
 
-assign add_ln101_2_fu_280_p2 = (zext_ln164_fu_271_p1 + a_2_fu_72);
+assign add_ln101_5_fu_280_p2 = (zext_ln164_fu_271_p1 + a_2_fu_72);
 
 assign add_ln101_fu_190_p2 = (y_s_fu_178_p2 + a_fu_64);
 
@@ -337,9 +337,9 @@ assign cordic_ctab_table_128_address0 = zext_ln138_fu_151_p1;
 
 assign icmp_ln138_fu_139_p2 = ((ap_sig_allocacmp_k_1 == 6'd42) ? 1'b1 : 1'b0);
 
-assign sub_ln101_1_fu_210_p2 = (a_1_fu_68 - x_s_fu_204_p2);
+assign sub_ln101_4_fu_210_p2 = (a_1_fu_68 - x_s_fu_204_p2);
 
-assign sub_ln101_2_fu_274_p2 = (a_2_fu_72 - zext_ln164_fu_271_p1);
+assign sub_ln101_5_fu_274_p2 = (a_2_fu_72 - zext_ln164_fu_271_p1);
 
 assign sub_ln101_fu_184_p2 = (a_fu_64 - y_s_fu_178_p2);
 
@@ -351,13 +351,13 @@ assign x_fu_196_p3 = ((add_fu_167_p3[0:0] == 1'b1) ? sub_ln101_fu_184_p2 : add_l
 
 assign x_s_fu_204_p2 = $signed(a_fu_64) >>> zext_ln159_fu_175_p1;
 
-assign y_fu_222_p3 = ((add_fu_167_p3[0:0] == 1'b1) ? add_ln101_1_fu_216_p2 : sub_ln101_1_fu_210_p2);
+assign y_fu_222_p3 = ((add_fu_167_p3[0:0] == 1'b1) ? add_ln101_4_fu_216_p2 : sub_ln101_4_fu_210_p2);
 
 assign y_s_fu_178_p2 = $signed(a_1_fu_68) >>> zext_ln159_fu_175_p1;
 
-assign z_2_out = a_2_fu_72;
+assign z_4_out = a_2_fu_72;
 
-assign z_fu_286_p3 = ((add_reg_345[0:0] == 1'b1) ? sub_ln101_2_fu_274_p2 : add_ln101_2_fu_280_p2);
+assign z_fu_286_p3 = ((add_reg_345[0:0] == 1'b1) ? sub_ln101_5_fu_274_p2 : add_ln101_5_fu_280_p2);
 
 assign zext_ln138_fu_151_p1 = ap_sig_allocacmp_k_1;
 

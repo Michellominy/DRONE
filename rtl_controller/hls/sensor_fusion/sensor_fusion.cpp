@@ -1,6 +1,6 @@
 #include "sensor_fusion.h"
-#include "comp_filter.h" 
-// #include "6-state_mekf.h"
+// #include "comp_filter.h" 
+#include "6-state_mekf.h"
 
 // Timing constants (100 MHz clock)
 const float CLK_PERIOD_SEC = 1.0f / 100000000.0f;
@@ -97,8 +97,8 @@ void sensor_fusion(
         -m_cal[2]
     };
 
-    comp_filter(acc_meas, gyro_meas, mag_meas, *dt, *roll, *pitch, *yaw);
-    // six_state_mekf(acc_meas, gyro_meas, mag_meas, *dt, *roll, *pitch, *yaw);
+    // comp_filter(acc_meas, gyro_meas, mag_meas, *dt, *roll, *pitch, *yaw);
+    six_state_mekf(acc_meas, gyro_meas, mag_meas, *dt, *roll, *pitch, *yaw);
     
     axis_128_t packet_out;
     packet_out.data.range(31, 0)   = (ap_uint<32>)roll->range(31, 0);

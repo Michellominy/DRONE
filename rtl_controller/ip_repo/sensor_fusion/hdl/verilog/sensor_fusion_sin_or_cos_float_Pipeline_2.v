@@ -15,7 +15,7 @@ module sensor_fusion_sin_or_cos_float_Pipeline_2 (
         ap_idle,
         ap_ready,
         result,
-        c_1_reload,
+        c_5_reload,
         c_reload,
         shift_1_out,
         shift_1_out_ap_vld,
@@ -32,7 +32,7 @@ output   ap_done;
 output   ap_idle;
 output   ap_ready;
 input  [28:0] result;
-input  [31:0] c_1_reload;
+input  [31:0] c_5_reload;
 input  [31:0] c_reload;
 output  [31:0] shift_1_out;
 output   shift_1_out_ap_vld;
@@ -317,7 +317,7 @@ assign in_shift_2_fu_187_p1 = select_ln291_1_fu_180_p3[28:0];
 
 assign lshr_ln291_fu_170_p2 = zext_ln291_fu_166_p1 >> select_ln291_reg_230;
 
-assign select_ln290_fu_106_p3 = ((ap_phi_mux_i_phi_fu_89_p4[0:0] == 1'b1) ? c_1_reload : c_reload);
+assign select_ln290_fu_106_p3 = ((ap_phi_mux_i_phi_fu_89_p4[0:0] == 1'b1) ? c_5_reload : c_reload);
 
 assign select_ln291_1_fu_180_p3 = ((tmp_reg_225[0:0] == 1'b1) ? lshr_ln291_fu_170_p2 : shl_ln291_fu_175_p2);
 

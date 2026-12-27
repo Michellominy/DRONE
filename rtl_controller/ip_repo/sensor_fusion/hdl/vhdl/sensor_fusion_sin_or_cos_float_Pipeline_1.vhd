@@ -18,8 +18,8 @@ port (
     ap_ready : OUT STD_LOGIC;
     out_bits_1 : IN STD_LOGIC_VECTOR (31 downto 0);
     out_bits : IN STD_LOGIC_VECTOR (31 downto 0);
-    c_1_out : OUT STD_LOGIC_VECTOR (31 downto 0);
-    c_1_out_ap_vld : OUT STD_LOGIC;
+    c_5_out : OUT STD_LOGIC_VECTOR (31 downto 0);
+    c_5_out_ap_vld : OUT STD_LOGIC;
     c_out : OUT STD_LOGIC_VECTOR (31 downto 0);
     c_out_ap_vld : OUT STD_LOGIC );
 end;
@@ -54,15 +54,15 @@ attribute shreg_extract : string;
     signal i_fu_36 : STD_LOGIC_VECTOR (1 downto 0) := "00";
     signal add_ln282_fu_88_p2 : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_loop_init : STD_LOGIC;
-    signal ap_sig_allocacmp_i_1 : STD_LOGIC_VECTOR (1 downto 0);
+    signal ap_sig_allocacmp_i_13 : STD_LOGIC_VECTOR (1 downto 0);
     signal c_fu_40 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
-    signal c_2_fu_136_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal c_1_fu_44 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
-    signal c_3_fu_128_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal c_3_fu_136_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal c_2_fu_44 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
+    signal c_4_fu_128_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal icmp_ln283_1_fu_100_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal tmp_9_fu_114_p1 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_s_fu_114_p1 : STD_LOGIC_VECTOR (31 downto 0);
     signal icmp_ln283_fu_122_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal tmp_9_fu_114_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_s_fu_114_p3 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_done_reg : STD_LOGIC := '0';
     signal ap_continue_int : STD_LOGIC;
     signal ap_done_int : STD_LOGIC;
@@ -71,8 +71,8 @@ attribute shreg_extract : string;
     signal ap_start_int : STD_LOGIC;
     signal ap_ready_sig : STD_LOGIC;
     signal ap_done_sig : STD_LOGIC;
-    signal tmp_9_fu_114_p0 : STD_LOGIC_VECTOR (31 downto 0);
-    signal tmp_9_fu_114_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal tmp_s_fu_114_p0 : STD_LOGIC_VECTOR (31 downto 0);
+    signal tmp_s_fu_114_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_ce_reg : STD_LOGIC;
 
     component sensor_fusion_ctlz_32_32_1_1 IS
@@ -104,13 +104,13 @@ attribute shreg_extract : string;
 
 
 begin
-    ctlz_32_32_1_1_U29 : component sensor_fusion_ctlz_32_32_1_1
+    ctlz_32_32_1_1_U14 : component sensor_fusion_ctlz_32_32_1_1
     generic map (
         din_WIDTH => 32,
         dout_WIDTH => 32)
     port map (
-        din => tmp_9_fu_114_p1,
-        dout => tmp_9_fu_114_p3);
+        din => tmp_s_fu_114_p1,
+        dout => tmp_s_fu_114_p3);
 
     flow_control_loop_pipe_sequential_init_U : component sensor_fusion_flow_control_loop_pipe_sequential_init
     port map (
@@ -175,8 +175,8 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if (((icmp_ln282_fu_82_p2 = ap_const_lv1_0) and (ap_const_boolean_0 = ap_block_state1_pp0_stage0_iter0) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
-                c_1_fu_44 <= c_3_fu_128_p3;
-                c_fu_40 <= c_2_fu_136_p3;
+                c_2_fu_44 <= c_4_fu_128_p3;
+                c_fu_40 <= c_3_fu_136_p3;
             end if;
         end if;
     end process;
@@ -190,7 +190,7 @@ begin
                 ap_NS_fsm <= "X";
         end case;
     end process;
-    add_ln282_fu_88_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_1) + unsigned(ap_const_lv2_1));
+    add_ln282_fu_88_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_13) + unsigned(ap_const_lv2_1));
     ap_CS_fsm_state1 <= ap_CS_fsm(0);
 
     ap_ST_fsm_state1_blk_assign_proc : process(ap_block_state1_pp0_stage0_iter0)
@@ -252,32 +252,32 @@ begin
     end process;
 
 
-    ap_sig_allocacmp_i_1_assign_proc : process(ap_CS_fsm_state1, i_fu_36, ap_loop_init)
+    ap_sig_allocacmp_i_13_assign_proc : process(ap_CS_fsm_state1, i_fu_36, ap_loop_init)
     begin
         if (((ap_loop_init = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-            ap_sig_allocacmp_i_1 <= ap_const_lv2_0;
+            ap_sig_allocacmp_i_13 <= ap_const_lv2_0;
         else 
-            ap_sig_allocacmp_i_1 <= i_fu_36;
+            ap_sig_allocacmp_i_13 <= i_fu_36;
         end if; 
     end process;
 
-    c_1_out <= c_1_fu_44;
+    c_3_fu_136_p3 <= 
+        tmp_s_fu_114_p3 when (icmp_ln283_fu_122_p2(0) = '1') else 
+        c_fu_40;
+    c_4_fu_128_p3 <= 
+        c_2_fu_44 when (icmp_ln283_fu_122_p2(0) = '1') else 
+        tmp_s_fu_114_p3;
+    c_5_out <= c_2_fu_44;
 
-    c_1_out_ap_vld_assign_proc : process(ap_CS_fsm_state1, ap_block_state1_pp0_stage0_iter0, icmp_ln282_fu_82_p2, ap_loop_exit_ready)
+    c_5_out_ap_vld_assign_proc : process(ap_CS_fsm_state1, ap_block_state1_pp0_stage0_iter0, icmp_ln282_fu_82_p2, ap_loop_exit_ready)
     begin
         if (((ap_loop_exit_ready = ap_const_logic_1) and (icmp_ln282_fu_82_p2 = ap_const_lv1_1) and (ap_const_boolean_0 = ap_block_state1_pp0_stage0_iter0) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-            c_1_out_ap_vld <= ap_const_logic_1;
+            c_5_out_ap_vld <= ap_const_logic_1;
         else 
-            c_1_out_ap_vld <= ap_const_logic_0;
+            c_5_out_ap_vld <= ap_const_logic_0;
         end if; 
     end process;
 
-    c_2_fu_136_p3 <= 
-        tmp_9_fu_114_p3 when (icmp_ln283_fu_122_p2(0) = '1') else 
-        c_fu_40;
-    c_3_fu_128_p3 <= 
-        c_1_fu_44 when (icmp_ln283_fu_122_p2(0) = '1') else 
-        tmp_9_fu_114_p3;
     c_out <= c_fu_40;
 
     c_out_ap_vld_assign_proc : process(ap_CS_fsm_state1, ap_block_state1_pp0_stage0_iter0, icmp_ln282_fu_82_p2, ap_loop_exit_ready)
@@ -289,10 +289,10 @@ begin
         end if; 
     end process;
 
-    icmp_ln282_fu_82_p2 <= "1" when (ap_sig_allocacmp_i_1 = ap_const_lv2_2) else "0";
-    icmp_ln283_1_fu_100_p2 <= "1" when (ap_sig_allocacmp_i_1 = ap_const_lv2_1) else "0";
-    icmp_ln283_fu_122_p2 <= "1" when (ap_sig_allocacmp_i_1 = ap_const_lv2_0) else "0";
-    tmp_9_fu_114_p1 <= 
+    icmp_ln282_fu_82_p2 <= "1" when (ap_sig_allocacmp_i_13 = ap_const_lv2_2) else "0";
+    icmp_ln283_1_fu_100_p2 <= "1" when (ap_sig_allocacmp_i_13 = ap_const_lv2_1) else "0";
+    icmp_ln283_fu_122_p2 <= "1" when (ap_sig_allocacmp_i_13 = ap_const_lv2_0) else "0";
+    tmp_s_fu_114_p1 <= 
         out_bits_1 when (icmp_ln283_1_fu_100_p2(0) = '1') else 
         out_bits;
 end behav;

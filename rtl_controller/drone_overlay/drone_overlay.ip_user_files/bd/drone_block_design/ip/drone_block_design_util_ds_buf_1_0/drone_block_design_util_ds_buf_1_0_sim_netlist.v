@@ -1,11 +1,11 @@
 // Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
-// Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-// Date        : Sun Jun 21 22:17:17 2026
-// Host        : Michel-PC running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode funcsim
-//               c:/Users/lomin/Documents/git/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0_sim_netlist.v
+// Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+// Date        : Thu Oct 29 12:33:50 2026
+// Host        : xilinx-Standard-PC-Q35-ICH9-2009 running 64-bit Ubuntu 24.04.5 LTS
+// Command     : write_verilog -force -mode funcsim -rename_top drone_block_design_util_ds_buf_1_0 -prefix
+//               drone_block_design_util_ds_buf_1_0_ drone_block_design_util_ds_buf_1_0_sim_netlist.v
 // Design      : drone_block_design_util_ds_buf_1_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -253,7 +253,6 @@ endmodule
 (* C_BUFGCE_DIV = "1" *) (* C_BUFG_GT_SYNC = "0" *) (* C_BUF_TYPE = "IOBUF" *) 
 (* C_DIVBY2 = "0" *) (* C_MODE = "PERFORMANCE" *) (* C_OBUFDS_GTE5_ADV = "2'b00" *) 
 (* C_REFCLK_ICNTL_TX = "5'b00000" *) (* C_SIM_DEVICE = "VERSAL_AI_CORE_ES1" *) (* C_SIZE = "1" *) 
-(* ORIG_REF_NAME = "util_ds_buf" *) 
 module drone_block_design_util_ds_buf_1_0_util_ds_buf
    (IBUF_DS_P,
     IBUF_DS_N,

@@ -3,32 +3,32 @@
 # SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Thu Oct 29 12:33:25 2026
-# Process ID         : 12403
-# Current directory  : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1
+# Start of session at: Sun Dec 27 00:06:26 2026
+# Process ID         : 26839
+# Current directory  : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1
 # Command line       : vivado -log drone_block_design_pid_controller_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source drone_block_design_pid_controller_0_0.tcl
-# Log file           : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/drone_block_design_pid_controller_0_0.vds
-# Journal file       : /home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/vivado.jou
+# Log file           : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/drone_block_design_pid_controller_0_0.vds
+# Journal file       : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/vivado.jou
 # Running On         : xilinx-Standard-PC-Q35-ICH9-2009
 # Platform           : Ubuntu
 # Operating System   : Ubuntu 24.04.5 LTS
 # Processor Detail   : AMD Ryzen 5 9600X 6-Core Processor
-# CPU Frequency      : 3899.998 MHz
+# CPU Frequency      : 3899.996 MHz
 # CPU Physical cores : 4
 # CPU Logical cores  : 4
 # Host memory        : 16694 MB
 # Swap memory        : 4294 MB
 # Total Virtual      : 20989 MB
-# Available Virtual  : 16855 MB
+# Available Virtual  : 17540 MB
 #-----------------------------------------------------------
 source drone_block_design_pid_controller_0_0.tcl -notrace
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
-WARNING: [IP_Flow 19-2207] Repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0' already exists; ignoring attempt to add it again.
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/motor_controller_1_0'. The path is contained within another repository.
-WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/imu_1_0'. The path is contained within another repository.
-INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/xilinx/Documents/DRONE/fpga_controller/ip_repo'.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-2207] Repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0' already exists; ignoring attempt to add it again.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/motor_controller_1_0'. The path is contained within another repository.
+WARNING: [IP_Flow 19-3685] Ignored loading user repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo/imu_1_0'. The path is contained within another repository.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/xilinx/2025.2/data/ip'.
 Command: synth_design -top drone_block_design_pid_controller_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
 Starting synth_design
@@ -37,143 +37,143 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020
 INFO: [Device 21-403] Loading part xc7z020clg400-1
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 12540
+INFO: [Synth 8-7075] Helper process launched with PID 27236
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2228.859 ; gain = 484.156 ; free physical = 2520 ; free virtual = 11099
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 2228.980 ; gain = 481.875 ; free physical = 322 ; free virtual = 11542
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'drone_block_design_pid_controller_0_0' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/synth/drone_block_design_pid_controller_0_0.vhd:92]
-INFO: [Synth 8-3491] module 'pid_controller' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:11' bound to instance 'U0' of component 'pid_controller' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/synth/drone_block_design_pid_controller_0_0.vhd:214]
-INFO: [Synth 8-638] synthesizing module 'pid_controller' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:47]
+INFO: [Synth 8-638] synthesizing module 'drone_block_design_pid_controller_0_0' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/synth/drone_block_design_pid_controller_0_0.vhd:92]
+INFO: [Synth 8-3491] module 'pid_controller' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:11' bound to instance 'U0' of component 'pid_controller' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/synth/drone_block_design_pid_controller_0_0.vhd:214]
+INFO: [Synth 8-638] synthesizing module 'pid_controller' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:47]
 	Parameter ID bound to: 1 - type: integer 
 	Parameter NUM_STAGE bound to: 2 - type: integer 
 	Parameter din0_WIDTH bound to: 20 - type: integer 
 	Parameter din1_WIDTH bound to: 32 - type: integer 
 	Parameter dout_WIDTH bound to: 48 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_mul_20s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_20s_32s_48_2_1.vhd:7' bound to instance 'mul_20s_32s_48_2_1_U1' of component 'pid_controller_mul_20s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:513]
-INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_20s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_20s_32s_48_2_1.vhd:27]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_20s_32s_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_20s_32s_48_2_1.vhd:27]
+INFO: [Synth 8-3491] module 'pid_controller_mul_20s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_20s_32s_48_2_1.vhd:7' bound to instance 'mul_20s_32s_48_2_1_U1' of component 'pid_controller_mul_20s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:513]
+INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_20s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_20s_32s_48_2_1.vhd:27]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_20s_32s_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_20s_32s_48_2_1.vhd:27]
 	Parameter ID bound to: 1 - type: integer 
 	Parameter NUM_STAGE bound to: 2 - type: integer 
 	Parameter din0_WIDTH bound to: 21 - type: integer 
 	Parameter din1_WIDTH bound to: 32 - type: integer 
 	Parameter dout_WIDTH bound to: 48 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_mul_21s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:7' bound to instance 'mul_21s_32s_48_2_1_U2' of component 'pid_controller_mul_21s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:528]
-INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_21s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:27]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_21s_32s_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:27]
+INFO: [Synth 8-3491] module 'pid_controller_mul_21s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:7' bound to instance 'mul_21s_32s_48_2_1_U2' of component 'pid_controller_mul_21s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:528]
+INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_21s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:27]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_21s_32s_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:27]
 	Parameter ID bound to: 1 - type: integer 
 	Parameter NUM_STAGE bound to: 2 - type: integer 
 	Parameter din0_WIDTH bound to: 21 - type: integer 
 	Parameter din1_WIDTH bound to: 32 - type: integer 
 	Parameter dout_WIDTH bound to: 48 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_mul_21s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:7' bound to instance 'mul_21s_32s_48_2_1_U3' of component 'pid_controller_mul_21s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:543]
+INFO: [Synth 8-3491] module 'pid_controller_mul_21s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_21s_32s_48_2_1.vhd:7' bound to instance 'mul_21s_32s_48_2_1_U3' of component 'pid_controller_mul_21s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:543]
 	Parameter ID bound to: 1 - type: integer 
 	Parameter NUM_STAGE bound to: 2 - type: integer 
 	Parameter din0_WIDTH bound to: 32 - type: integer 
 	Parameter din1_WIDTH bound to: 32 - type: integer 
 	Parameter dout_WIDTH bound to: 48 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_mul_32s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:7' bound to instance 'mul_32s_32s_48_2_1_U4' of component 'pid_controller_mul_32s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:558]
-INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_32s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:27]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_32s_32s_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:27]
+INFO: [Synth 8-3491] module 'pid_controller_mul_32s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:7' bound to instance 'mul_32s_32s_48_2_1_U4' of component 'pid_controller_mul_32s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:558]
+INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_32s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:27]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_32s_32s_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:27]
 	Parameter ID bound to: 1 - type: integer 
 	Parameter NUM_STAGE bound to: 2 - type: integer 
 	Parameter din0_WIDTH bound to: 32 - type: integer 
 	Parameter din1_WIDTH bound to: 32 - type: integer 
 	Parameter dout_WIDTH bound to: 48 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_mul_32s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:7' bound to instance 'mul_32s_32s_48_2_1_U5' of component 'pid_controller_mul_32s_32s_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:573]
+INFO: [Synth 8-3491] module 'pid_controller_mul_32s_32s_48_2_1' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_32s_32s_48_2_1.vhd:7' bound to instance 'mul_32s_32s_48_2_1_U5' of component 'pid_controller_mul_32s_32s_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:573]
 	Parameter ID bound to: 1 - type: integer 
 	Parameter NUM_STAGE bound to: 2 - type: integer 
 	Parameter din0_WIDTH bound to: 33 - type: integer 
 	Parameter din1_WIDTH bound to: 24 - type: integer 
 	Parameter dout_WIDTH bound to: 48 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_mul_33s_24ns_48_2_1' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:7' bound to instance 'mul_33s_24ns_48_2_1_U6' of component 'pid_controller_mul_33s_24ns_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:588]
-INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_33s_24ns_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:27]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_33s_24ns_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:27]
+INFO: [Synth 8-3491] module 'pid_controller_mul_33s_24ns_48_2_1' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:7' bound to instance 'mul_33s_24ns_48_2_1_U6' of component 'pid_controller_mul_33s_24ns_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:588]
+INFO: [Synth 8-638] synthesizing module 'pid_controller_mul_33s_24ns_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:27]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller_mul_33s_24ns_48_2_1' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:27]
 	Parameter ID bound to: 1 - type: integer 
 	Parameter NUM_STAGE bound to: 2 - type: integer 
 	Parameter din0_WIDTH bound to: 33 - type: integer 
 	Parameter din1_WIDTH bound to: 24 - type: integer 
 	Parameter dout_WIDTH bound to: 48 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_mul_33s_24ns_48_2_1' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:7' bound to instance 'mul_33s_24ns_48_2_1_U7' of component 'pid_controller_mul_33s_24ns_48_2_1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:603]
+INFO: [Synth 8-3491] module 'pid_controller_mul_33s_24ns_48_2_1' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_mul_33s_24ns_48_2_1.vhd:7' bound to instance 'mul_33s_24ns_48_2_1_U7' of component 'pid_controller_mul_33s_24ns_48_2_1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:603]
 	Parameter DataWidth bound to: 128 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_data_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:618]
-INFO: [Synth 8-638] synthesizing module 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:29]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller_regslice_both' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:29]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_data_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:618]
+INFO: [Synth 8-638] synthesizing module 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller_regslice_both' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:29]
 	Parameter DataWidth bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_keep_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:632]
-INFO: [Synth 8-638] synthesizing module 'pid_controller_regslice_both__parameterized1' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:29]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller_regslice_both__parameterized1' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:29]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_keep_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:632]
+INFO: [Synth 8-638] synthesizing module 'pid_controller_regslice_both__parameterized1' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller_regslice_both__parameterized1' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:29]
 	Parameter DataWidth bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_strb_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:646]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_strb_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:646]
 	Parameter DataWidth bound to: 1 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_last_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:660]
-INFO: [Synth 8-638] synthesizing module 'pid_controller_regslice_both__parameterized3' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:29]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller_regslice_both__parameterized3' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:29]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_sensor_in_V_last_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:660]
+INFO: [Synth 8-638] synthesizing module 'pid_controller_regslice_both__parameterized3' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller_regslice_both__parameterized3' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:29]
 	Parameter DataWidth bound to: 128 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_data_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:674]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_data_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:674]
 	Parameter DataWidth bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_keep_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:688]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_keep_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:688]
 	Parameter DataWidth bound to: 16 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_strb_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:702]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_strb_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:702]
 	Parameter DataWidth bound to: 1 - type: integer 
-INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_last_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:716]
-INFO: [Synth 8-256] done synthesizing module 'pid_controller' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:47]
-INFO: [Synth 8-256] done synthesizing module 'drone_block_design_pid_controller_0_0' (0#1) [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/synth/drone_block_design_pid_controller_0_0.vhd:92]
+INFO: [Synth 8-3491] module 'pid_controller_regslice_both' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller_regslice_both.vhd:11' bound to instance 'regslice_both_correction_out_V_last_V_U' of component 'pid_controller_regslice_both' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:716]
+INFO: [Synth 8-256] done synthesizing module 'pid_controller' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'drone_block_design_pid_controller_0_0' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/synth/drone_block_design_pid_controller_0_0.vhd:92]
 INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
 INFO: [Synth 8-7129] Port reset in module pid_controller_mul_33s_24ns_48_2_1 is either unconnected or has no load
 INFO: [Synth 8-7129] Port reset in module pid_controller_mul_32s_32s_48_2_1 is either unconnected or has no load
 INFO: [Synth 8-7129] Port reset in module pid_controller_mul_21s_32s_48_2_1 is either unconnected or has no load
 INFO: [Synth 8-7129] Port reset in module pid_controller_mul_20s_32s_48_2_1 is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 2324.828 ; gain = 580.125 ; free physical = 2241 ; free virtual = 10832
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2324.949 ; gain = 577.844 ; free physical = 233 ; free virtual = 11324
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 2330.766 ; gain = 586.062 ; free physical = 2228 ; free virtual = 10820
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2336.824 ; gain = 589.719 ; free physical = 233 ; free virtual = 11324
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 2330.766 ; gain = 586.062 ; free physical = 2228 ; free virtual = 10820
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2336.824 ; gain = 589.719 ; free physical = 233 ; free virtual = 11324
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2330.766 ; gain = 0.000 ; free physical = 2221 ; free virtual = 10822
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2336.824 ; gain = 0.000 ; free physical = 238 ; free virtual = 11329
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/constraints/pid_controller_ooc.xdc] for cell 'U0'
-Finished Parsing XDC File [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/constraints/pid_controller_ooc.xdc] for cell 'U0'
-Parsing XDC File [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/dont_touch.xdc]
-Finished Parsing XDC File [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/dont_touch.xdc]
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/constraints/pid_controller_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/constraints/pid_controller_ooc.xdc] for cell 'U0'
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2437.230 ; gain = 0.000 ; free physical = 2151 ; free virtual = 10753
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2448.562 ; gain = 0.000 ; free physical = 221 ; free virtual = 11312
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2437.266 ; gain = 0.000 ; free physical = 2151 ; free virtual = 10753
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2448.598 ; gain = 0.000 ; free physical = 220 ; free virtual = 11311
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:11 . Memory (MB): peak = 2437.266 ; gain = 692.562 ; free physical = 2037 ; free virtual = 10641
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2448.598 ; gain = 701.492 ; free physical = 191 ; free virtual = 11286
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:11 . Memory (MB): peak = 2445.234 ; gain = 700.531 ; free physical = 2037 ; free virtual = 10641
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2456.566 ; gain = 709.461 ; free physical = 191 ; free virtual = 11286
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:11 . Memory (MB): peak = 2445.234 ; gain = 700.531 ; free physical = 2037 ; free virtual = 10642
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 2456.566 ; gain = 709.461 ; free physical = 191 ; free virtual = 11286
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'pid_controller_regslice_both'
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'pid_controller_regslice_both__parameterized1'
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'pid_controller_regslice_both__parameterized3'
-INFO: [Synth 8-3936] Found unconnected internal register 'add_ln42_1_reg_1650_reg' and it is trimmed from '42' to '37' bits. [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:881]
-INFO: [Synth 8-3936] Found unconnected internal register 'add_ln42_reg_1634_reg' and it is trimmed from '42' to '37' bits. [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:883]
-INFO: [Synth 8-3936] Found unconnected internal register 'add_ln42_2_reg_1713_reg' and it is trimmed from '42' to '36' bits. [/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/958f/hdl/vhdl/pid_controller.vhd:897]
+INFO: [Synth 8-3936] Found unconnected internal register 'add_ln42_1_reg_1650_reg' and it is trimmed from '42' to '37' bits. [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:881]
+INFO: [Synth 8-3936] Found unconnected internal register 'add_ln42_reg_1634_reg' and it is trimmed from '42' to '37' bits. [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:883]
+INFO: [Synth 8-3936] Found unconnected internal register 'add_ln42_2_reg_1713_reg' and it is trimmed from '42' to '36' bits. [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/c8fc/hdl/vhdl/pid_controller.vhd:897]
 INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
 INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
 ---------------------------------------------------------------------------------------------------
@@ -207,7 +207,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'pid_controller_regslice_both__parameterized3'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 2445.234 ; gain = 700.531 ; free physical = 1906 ; free virtual = 10518
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 2456.566 ; gain = 709.461 ; free physical = 193 ; free virtual = 11190
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -441,7 +441,7 @@ INFO: [Synth 8-3332] Sequential element (mul_32s_32s_48_2_1_U5/buff0_reg[43]) is
 INFO: [Synth 8-3332] Sequential element (mul_32s_32s_48_2_1_U5/buff0_reg[42]) is unused and will be removed from module pid_controller.
 INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:15 . Memory (MB): peak = 2445.234 ; gain = 700.531 ; free physical = 1405 ; free virtual = 10018
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:15 . Memory (MB): peak = 2456.566 ; gain = 709.461 ; free physical = 217 ; free virtual = 10882
 ---------------------------------------------------------------------------------
  Sort Area is  mul_21s_32s_48_2_1_U2/tmp_product_11 : 0 0 : 3320 6186 : Used 1 time 0
  Sort Area is  mul_21s_32s_48_2_1_U2/tmp_product_11 : 0 1 : 2866 6186 : Used 1 time 0
@@ -497,19 +497,19 @@ Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:18 . Memory (MB): peak = 2576.234 ; gain = 831.531 ; free physical = 2637 ; free virtual = 11251
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:18 . Memory (MB): peak = 2575.566 ; gain = 828.461 ; free physical = 4341 ; free virtual = 14900
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:20 . Memory (MB): peak = 2660.859 ; gain = 916.156 ; free physical = 2312 ; free virtual = 10928
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 2661.191 ; gain = 914.086 ; free physical = 4374 ; free virtual = 14928
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:21 . Memory (MB): peak = 2660.859 ; gain = 916.156 ; free physical = 4102 ; free virtual = 12717
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 2661.191 ; gain = 914.086 ; free physical = 4387 ; free virtual = 14941
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -527,37 +527,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:24 . Memory (MB): peak = 2790.672 ; gain = 1045.969 ; free physical = 3219 ; free virtual = 11835
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.004 ; gain = 1043.898 ; free physical = 4321 ; free virtual = 14876
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:24 . Memory (MB): peak = 2790.672 ; gain = 1045.969 ; free physical = 3219 ; free virtual = 11834
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.004 ; gain = 1043.898 ; free physical = 4321 ; free virtual = 14876
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:25 . Memory (MB): peak = 2790.672 ; gain = 1045.969 ; free physical = 3128 ; free virtual = 11754
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.004 ; gain = 1043.898 ; free physical = 4342 ; free virtual = 14897
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:25 . Memory (MB): peak = 2790.672 ; gain = 1045.969 ; free physical = 3116 ; free virtual = 11733
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.004 ; gain = 1043.898 ; free physical = 4342 ; free virtual = 14897
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:25 . Memory (MB): peak = 2790.672 ; gain = 1045.969 ; free physical = 3089 ; free virtual = 11707
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.004 ; gain = 1043.898 ; free physical = 4342 ; free virtual = 14897
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:25 . Memory (MB): peak = 2790.672 ; gain = 1045.969 ; free physical = 3089 ; free virtual = 11707
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.004 ; gain = 1043.898 ; free physical = 4342 ; free virtual = 14897
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -610,18 +610,18 @@ Report Cell Usage:
 |13    |FDSE    |    41|
 +------+--------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:25 . Memory (MB): peak = 2790.672 ; gain = 1045.969 ; free physical = 3089 ; free virtual = 11707
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.004 ; gain = 1043.898 ; free physical = 4342 ; free virtual = 14897
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 2790.672 ; gain = 939.469 ; free physical = 3089 ; free virtual = 11707
-Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:25 . Memory (MB): peak = 2790.680 ; gain = 1045.969 ; free physical = 3089 ; free virtual = 11707
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 2791.004 ; gain = 932.125 ; free physical = 4342 ; free virtual = 14897
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 2791.012 ; gain = 1043.898 ; free physical = 4350 ; free virtual = 14905
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2790.680 ; gain = 0.000 ; free physical = 3089 ; free virtual = 11707
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2791.012 ; gain = 0.000 ; free physical = 4517 ; free virtual = 15072
 INFO: [Netlist 29-17] Analyzing 255 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2814.684 ; gain = 0.000 ; free physical = 3090 ; free virtual = 11695
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2815.016 ; gain = 0.000 ; free physical = 4522 ; free virtual = 15080
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
@@ -629,14 +629,14 @@ Synth Design complete | Checksum: 504ccaea
 INFO: [Common 17-83] Releasing license: Synthesis
 169 Infos, 5 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:28 . Memory (MB): peak = 2814.719 ; gain = 1124.312 ; free physical = 3061 ; free virtual = 11666
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1837.261; main = 1754.796; forked = 217.469
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3655.090; main = 2814.688; forked = 994.227
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2838.695 ; gain = 0.000 ; free physical = 3053 ; free virtual = 11658
-INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/drone_block_design_pid_controller_0_0.dcp' has been generated.
-INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP drone_block_design_pid_controller_0_0, cache-ID = 652cdd06b0689c82
+synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:25 . Memory (MB): peak = 2815.051 ; gain = 1252.586 ; free physical = 4522 ; free virtual = 15080
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2050.825; main = 1938.506; forked = 283.340
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3655.410; main = 2815.020; forked = 994.215
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2839.027 ; gain = 0.000 ; free physical = 4522 ; free virtual = 15081
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/drone_block_design_pid_controller_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP drone_block_design_pid_controller_0_0, cache-ID = 038c01a11bd556d1
 INFO: [Coretcl 2-1174] Renamed 14 cell refs.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2838.695 ; gain = 0.000 ; free physical = 2823 ; free virtual = 11433
-INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/fpga_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/drone_block_design_pid_controller_0_0.dcp' has been generated.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2839.027 ; gain = 0.000 ; free physical = 4524 ; free virtual = 15087
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_pid_controller_0_0_synth_1/drone_block_design_pid_controller_0_0.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file drone_block_design_pid_controller_0_0_utilization_synth.rpt -pb drone_block_design_pid_controller_0_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Thu Oct 29 12:34:01 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 00:06:58 2026...

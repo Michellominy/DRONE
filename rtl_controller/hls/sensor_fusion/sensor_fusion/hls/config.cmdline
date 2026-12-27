@@ -1,3 +1,3 @@
-relativeroot=/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion
-original_argv=--mode hls --package --config /home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/hls_config.cfg --work_dir sensor_fusion 
+relativeroot=/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion
+original_argv=--mode hls --package --config /home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/hls_config.cfg --work_dir sensor_fusion 
 

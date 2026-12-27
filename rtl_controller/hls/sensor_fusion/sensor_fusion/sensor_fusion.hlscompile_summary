@@ -1,6 +1,6 @@
 <ENTRY>
 {
- "thisFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/sensor_fusion.hlscompile_summary",
+ "thisFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/sensor_fusion.hlscompile_summary",
  "connectId": "",
  "serverToken": "",
  "timestamp": "0"
@@ -9,39 +9,39 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "Sun Dec 20 14:17:41 2026",
- "timestampMillis": "1797794261142",
+ "dateTimestamp": "Sat Dec 26 23:48:36 2026",
+ "timestampMillis": "1798346916796",
  "buildStep": {
-  "cmdId": "feb7d943-c18e-4e15-982a-3a605b5ac584",
+  "cmdId": "b32ffd8c-d496-4b0a-8823-925fcf8954c5",
   "name": "v++",
-  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/logs/sensor_fusion.steps.log",
-  "commandLine": "/tools/xilinx/2025.2/Vitis/bin/unwrapped/lnx64.o/v++  -c --mode hls --config /home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/hls_config.cfg --work_dir sensor_fusion ",
+  "logFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/logs/sensor_fusion.steps.log",
+  "commandLine": "/tools/xilinx/2025.2/Vitis/bin/unwrapped/lnx64.o/v++  -c --mode hls --config /home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/hls_config.cfg --work_dir sensor_fusion ",
   "args": [
    "-c",
    "--mode",
    "hls",
    "--config",
-   "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/hls_config.cfg",
+   "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/hls_config.cfg",
    "--work_dir",
    "sensor_fusion"
   ],
   "iniFiles": [
    {
-    "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/hls_config.cfg",
+    "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/hls_config.cfg",
     "content": "part=xc7z020clg400-1\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=100MHz\nsyn.top=sensor_fusion\npackage.output.file=/home/xilinx/Documents/DRONE/fpga_controller/ip_repo/sensor_fusion.zip\ntb.file=sensor_fusion_tb.cpp\ntb.file=test_data.csv\ntb.file=test_bench_gen.py\nsyn.file=sensor_fusion.cpp\nsyn.file=sensor_fusion.h\nsyn.file=comp_filter.cpp\nsyn.file=6-state_mekf.cpp\nsyn.file=common.h\nsyn.file=comp_filter.h\nsyn.file=6-state_mekf.h"
    }
   ],
-  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion"
+  "cwd": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 20 14:17:41 2026",
- "timestampMillis": "1797794261142",
+ "dateTimestamp": "Sat Dec 26 23:48:36 2026",
+ "timestampMillis": "1798346916796",
  "status": {
-  "cmdId": "feb7d943-c18e-4e15-982a-3a605b5ac584",
+  "cmdId": "b32ffd8c-d496-4b0a-8823-925fcf8954c5",
   "state": "CS_RUNNING"
  }
 }
@@ -49,8 +49,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "Sun Dec 20 14:17:43 2026",
- "timestampMillis": "1797794263306",
+ "dateTimestamp": "Sat Dec 26 23:48:38 2026",
+ "timestampMillis": "1798346918235",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -69,13 +69,13 @@
      "uuid": ""
     },
     "sources": [
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion.cpp",
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion.h",
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/comp_filter.cpp",
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/6-state_mekf.cpp",
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/common.h",
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/comp_filter.h",
-     "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/6-state_mekf.h"
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion.cpp",
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion.h",
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/comp_filter.cpp",
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/6-state_mekf.cpp",
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/common.h",
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/comp_filter.h",
+     "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/6-state_mekf.h"
     ],
     "psSources": [],
     "cuNames": [],
@@ -91,26 +91,26 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "Sun Dec 20 14:17:43 2026",
- "timestampMillis": "1797794263306",
+ "dateTimestamp": "Sat Dec 26 23:48:38 2026",
+ "timestampMillis": "1798346918236",
  "buildStep": {
-  "cmdId": "1e176fd7-bc7b-4f80-a538-f8ace5eafac8",
+  "cmdId": "0ad0ad4d-6aec-4a90-acfc-ffc977e3a64c",
   "name": "",
-  "logFile": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls/hls.log",
+  "logFile": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/hls/hls.log",
   "commandLine": "",
   "args": [],
   "iniFiles": [],
-  "cwd": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion"
+  "cwd": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 20 14:17:43 2026",
- "timestampMillis": "1797794263307",
+ "dateTimestamp": "Sat Dec 26 23:48:38 2026",
+ "timestampMillis": "1798346918236",
  "status": {
-  "cmdId": "1e176fd7-bc7b-4f80-a538-f8ace5eafac8",
+  "cmdId": "0ad0ad4d-6aec-4a90-acfc-ffc977e3a64c",
   "state": "CS_RUNNING"
  }
 }
@@ -118,10 +118,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:17:43 2026",
- "timestampMillis": "1797794263307",
+ "dateTimestamp": "Sat Dec 26 23:48:38 2026",
+ "timestampMillis": "1798346918237",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls/hls_data.json",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/hls/hls_data.json",
   "name": "",
   "fileType": "JSON",
   "reportType": "HLS_SYNTHESIS",
@@ -132,10 +132,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:17:43 2026",
- "timestampMillis": "1797794263307",
+ "dateTimestamp": "Sat Dec 26 23:48:38 2026",
+ "timestampMillis": "1798346918238",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls/syn/report/csynth.rpt",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/hls/syn/report/csynth.rpt",
   "name": "",
   "fileType": "TEXT",
   "reportType": "HLS_SYNTHESIS",
@@ -146,10 +146,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:17:43 2026",
- "timestampMillis": "1797794263310",
+ "dateTimestamp": "Sat Dec 26 23:48:38 2026",
+ "timestampMillis": "1798346918238",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls/syn/report/csynth.xml",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/hls/syn/report/csynth.xml",
   "name": "",
   "fileType": "XML",
   "reportType": "HLS_SYNTHESIS",
@@ -160,10 +160,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:18:39 2026",
- "timestampMillis": "1797794319012",
+ "dateTimestamp": "Sat Dec 26 23:49:39 2026",
+ "timestampMillis": "1798346979843",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/hls",
   "name": "",
   "fileType": "DIR",
   "reportType": "HLS_DATAFLOW",
@@ -174,10 +174,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:18:39 2026",
- "timestampMillis": "1797794319013",
+ "dateTimestamp": "Sat Dec 26 23:49:39 2026",
+ "timestampMillis": "1798346979844",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/hls",
   "name": "",
   "fileType": "DIR",
   "reportType": "HLS_FUNCTION_CALL_GRAPH",
@@ -188,10 +188,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:18:39 2026",
- "timestampMillis": "1797794319013",
+ "dateTimestamp": "Sat Dec 26 23:49:39 2026",
+ "timestampMillis": "1798346979844",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/hls",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/hls",
   "name": "",
   "fileType": "DIR",
   "reportType": "HLS_SCHEDULE",
@@ -202,10 +202,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 20 14:18:39 2026",
- "timestampMillis": "1797794319013",
+ "dateTimestamp": "Sat Dec 26 23:49:39 2026",
+ "timestampMillis": "1798346979844",
  "status": {
-  "cmdId": "1e176fd7-bc7b-4f80-a538-f8ace5eafac8",
+  "cmdId": "0ad0ad4d-6aec-4a90-acfc-ffc977e3a64c",
   "state": "CS_PASSED"
  }
 }
@@ -213,10 +213,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "Sun Dec 20 14:18:39 2026",
- "timestampMillis": "1797794319109",
+ "dateTimestamp": "Sat Dec 26 23:49:40 2026",
+ "timestampMillis": "1798346980011",
  "status": {
-  "cmdId": "feb7d943-c18e-4e15-982a-3a605b5ac584",
+  "cmdId": "b32ffd8c-d496-4b0a-8823-925fcf8954c5",
   "state": "CS_PASSED"
  }
 }
@@ -224,10 +224,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:18:39 2026",
- "timestampMillis": "1797794319121",
+ "dateTimestamp": "Sat Dec 26 23:49:40 2026",
+ "timestampMillis": "1798346980050",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/reports/v++_compile_sensor_fusion_guidance.html",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/reports/v++_compile_sensor_fusion_guidance.html",
   "name": "",
   "fileType": "HTML",
   "reportType": "GLOBAL_RULECHECK_GUIDANCE",
@@ -238,10 +238,10 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "Sun Dec 20 14:18:39 2026",
- "timestampMillis": "1797794319121",
+ "dateTimestamp": "Sat Dec 26 23:49:40 2026",
+ "timestampMillis": "1798346980053",
  "report": {
-  "path": "/home/xilinx/Documents/DRONE/fpga_controller/hls/sensor_fusion/sensor_fusion/reports/.db/v++_compile_sensor_fusion_guidance.pb3",
+  "path": "/home/xilinx/Documents/DRONE/rtl_controller/hls/sensor_fusion/sensor_fusion/reports/.db/v++_compile_sensor_fusion_guidance.pb3",
   "name": "",
   "fileType": "BINARY_PROTOBUF",
   "reportType": "GLOBAL_RULECHECK_GUIDANCE",

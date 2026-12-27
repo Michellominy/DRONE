@@ -16,8 +16,8 @@ module sensor_fusion_sin_or_cos_float_Pipeline_1 (
         ap_ready,
         out_bits_1,
         out_bits,
-        c_1_out,
-        c_1_out_ap_vld,
+        c_5_out,
+        c_5_out_ap_vld,
         c_out,
         c_out_ap_vld
 );
@@ -32,13 +32,13 @@ output   ap_idle;
 output   ap_ready;
 input  [31:0] out_bits_1;
 input  [31:0] out_bits;
-output  [31:0] c_1_out;
-output   c_1_out_ap_vld;
+output  [31:0] c_5_out;
+output   c_5_out_ap_vld;
 output  [31:0] c_out;
 output   c_out_ap_vld;
 
 reg ap_idle;
-reg c_1_out_ap_vld;
+reg c_5_out_ap_vld;
 reg c_out_ap_vld;
 
 (* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
@@ -51,15 +51,15 @@ reg    ap_ready_int;
 reg   [1:0] i_fu_36;
 wire   [1:0] add_ln282_fu_88_p2;
 wire    ap_loop_init;
-reg   [1:0] ap_sig_allocacmp_i_1;
+reg   [1:0] ap_sig_allocacmp_i_13;
 reg   [31:0] c_fu_40;
-wire   [31:0] c_2_fu_136_p3;
-reg   [31:0] c_1_fu_44;
-wire   [31:0] c_3_fu_128_p3;
+wire   [31:0] c_3_fu_136_p3;
+reg   [31:0] c_2_fu_44;
+wire   [31:0] c_4_fu_128_p3;
 wire   [0:0] icmp_ln283_1_fu_100_p2;
-wire   [31:0] tmp_9_fu_114_p1;
+wire   [31:0] tmp_s_fu_114_p1;
 wire   [0:0] icmp_ln283_fu_122_p2;
-wire   [31:0] tmp_9_fu_114_p3;
+wire   [31:0] tmp_s_fu_114_p3;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -68,8 +68,8 @@ reg    ap_ST_fsm_state1_blk;
 wire    ap_start_int;
 wire    ap_ready_sig;
 wire    ap_done_sig;
-wire   [31:0] tmp_9_fu_114_p0;
-wire   [0:0] tmp_9_fu_114_p2;
+wire   [31:0] tmp_s_fu_114_p0;
+wire   [0:0] tmp_s_fu_114_p2;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -77,16 +77,16 @@ initial begin
 #0 ap_CS_fsm = 1'd1;
 #0 i_fu_36 = 2'd0;
 #0 c_fu_40 = 32'd0;
-#0 c_1_fu_44 = 32'd0;
+#0 c_2_fu_44 = 32'd0;
 #0 ap_done_reg = 1'b0;
 end
 
 sensor_fusion_ctlz_32_32_1_1 #(
     .din_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-ctlz_32_32_1_1_U29(
-    .din(tmp_9_fu_114_p1),
-    .dout(tmp_9_fu_114_p3)
+ctlz_32_32_1_1_U14(
+    .din(tmp_s_fu_114_p1),
+    .dout(tmp_s_fu_114_p3)
 );
 
 sensor_fusion_flow_control_loop_pipe_sequential_init flow_control_loop_pipe_sequential_init_U(
@@ -136,8 +136,8 @@ end
 
 always @ (posedge ap_clk) begin
     if (((icmp_ln282_fu_82_p2 == 1'd0) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        c_1_fu_44 <= c_3_fu_128_p3;
-        c_fu_40 <= c_2_fu_136_p3;
+        c_2_fu_44 <= c_4_fu_128_p3;
+        c_fu_40 <= c_3_fu_136_p3;
     end
 end
 
@@ -183,17 +183,17 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_sig_allocacmp_i_1 = 2'd0;
+        ap_sig_allocacmp_i_13 = 2'd0;
     end else begin
-        ap_sig_allocacmp_i_1 = i_fu_36;
+        ap_sig_allocacmp_i_13 = i_fu_36;
     end
 end
 
 always @ (*) begin
     if (((ap_loop_exit_ready == 1'b1) & (icmp_ln282_fu_82_p2 == 1'd1) & (1'b0 == ap_block_state1_pp0_stage0_iter0) & (1'b1 == ap_CS_fsm_state1))) begin
-        c_1_out_ap_vld = 1'b1;
+        c_5_out_ap_vld = 1'b1;
     end else begin
-        c_1_out_ap_vld = 1'b0;
+        c_5_out_ap_vld = 1'b0;
     end
 end
 
@@ -216,7 +216,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln282_fu_88_p2 = (ap_sig_allocacmp_i_1 + 2'd1);
+assign add_ln282_fu_88_p2 = (ap_sig_allocacmp_i_13 + 2'd1);
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -230,20 +230,20 @@ assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
 assign ap_ready = ap_ready_sig;
 
-assign c_1_out = c_1_fu_44;
+assign c_3_fu_136_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? tmp_s_fu_114_p3 : c_fu_40);
 
-assign c_2_fu_136_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? tmp_9_fu_114_p3 : c_fu_40);
+assign c_4_fu_128_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? c_2_fu_44 : tmp_s_fu_114_p3);
 
-assign c_3_fu_128_p3 = ((icmp_ln283_fu_122_p2[0:0] == 1'b1) ? c_1_fu_44 : tmp_9_fu_114_p3);
+assign c_5_out = c_2_fu_44;
 
 assign c_out = c_fu_40;
 
-assign icmp_ln282_fu_82_p2 = ((ap_sig_allocacmp_i_1 == 2'd2) ? 1'b1 : 1'b0);
+assign icmp_ln282_fu_82_p2 = ((ap_sig_allocacmp_i_13 == 2'd2) ? 1'b1 : 1'b0);
 
-assign icmp_ln283_1_fu_100_p2 = ((ap_sig_allocacmp_i_1 == 2'd1) ? 1'b1 : 1'b0);
+assign icmp_ln283_1_fu_100_p2 = ((ap_sig_allocacmp_i_13 == 2'd1) ? 1'b1 : 1'b0);
 
-assign icmp_ln283_fu_122_p2 = ((ap_sig_allocacmp_i_1 == 2'd0) ? 1'b1 : 1'b0);
+assign icmp_ln283_fu_122_p2 = ((ap_sig_allocacmp_i_13 == 2'd0) ? 1'b1 : 1'b0);
 
-assign tmp_9_fu_114_p1 = ((icmp_ln283_1_fu_100_p2[0:0] == 1'b1) ? out_bits_1 : out_bits);
+assign tmp_s_fu_114_p1 = ((icmp_ln283_1_fu_100_p2[0:0] == 1'b1) ? out_bits_1 : out_bits);
 
 endmodule //sensor_fusion_sin_or_cos_float_Pipeline_1
