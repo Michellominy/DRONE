@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg400-1" LaunchTime="1798348117" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/drone_block_design_wrapper.dcp">
+<GenRun Id="synth_1" LaunchPart="xc7z020clg400-1" LaunchTime="1798383868" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/drone_block_design_wrapper.dcp">
   <File Type="VDS-TIMING-PB" Name="drone_block_design_wrapper_timing_summary_synth.pb"/>
   <File Type="VDS-TIMINGSUMMARY" Name="drone_block_design_wrapper_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="drone_block_design_wrapper.dcp"/>
@@ -27,7 +27,6 @@
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
       <Option Name="TopModule" Val="drone_block_design_wrapper"/>
-      <Option Name="TopAutoSet" Val="TRUE"/>
     </Config>
   </FileSet>
   <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
@@ -62,9 +61,14 @@
     </StratHandle>
     <Step Id="synth_design"/>
   </Strategy>
-  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_imu_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_axi_interconnect_0_imp_xbar_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_axi_interconnect_0_imp_auto_ds_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_motor_controller_0_2"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_sensor_fusion_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_util_ds_buf_1_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_util_ds_buf_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_axi_interconnect_0_imp_auto_pc_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_rst_ps7_0_100M_2"/>
   <BlockFileSet Type="BlockSrcs" Name="drone_block_design_pid_controller_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_control_manager_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="drone_block_design_motor_controller_0_1"/>
   <BlockFileSet Type="BlockSrcs" Name="drone_block_design_processing_system7_0_0"/>
 </GenRun>

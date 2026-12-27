@@ -3,8 +3,8 @@
 # SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Sun Dec 27 00:23:01 2026
-# Process ID         : 32750
+# Start of session at: Sun Dec 27 10:05:15 2026
+# Process ID         : 56008
 # Current directory  : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1
 # Command line       : vivado -log drone_block_design_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source drone_block_design_wrapper.tcl -notrace
 # Log file           : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper.vdi
@@ -19,23 +19,44 @@
 # Host memory        : 16694 MB
 # Swap memory        : 4294 MB
 # Total Virtual      : 20989 MB
-# Available Virtual  : 17486 MB
+# Available Virtual  : 15552 MB
 #-----------------------------------------------------------
 source drone_block_design_wrapper.tcl -notrace
-Command: open_checkpoint drone_block_design_wrapper_routed.dcp
-
-Starting open_checkpoint Task
-
-Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1555.879 ; gain = 66.047 ; free physical = 4537 ; free virtual = 16276
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/xilinx/2025.2/data/ip'.
+Command: link_design -top drone_block_design_wrapper -part xc7z020clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
 INFO: [Device 21-403] Loading part xc7z020clg400-1
-Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 1778.320 ; gain = 0.000 ; free physical = 4330 ; free virtual = 16069
-INFO: [Netlist 29-17] Analyzing 283 Unisim elements for replacement
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_processing_system7_0_0/drone_block_design_processing_system7_0_0.dcp' for cell 'drone_block_design_i/processing_system7_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2.dcp' for cell 'drone_block_design_i/rst_ps7_0_100M'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_xbar_0/drone_block_design_axi_interconnect_0_imp_xbar_0.dcp' for cell 'drone_block_design_i/axi_interconnect_0/xbar'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_ds_0/drone_block_design_axi_interconnect_0_imp_auto_ds_0.dcp' for cell 'drone_block_design_i/axi_interconnect_0/m01_couplers/auto_ds'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_pc_0/drone_block_design_axi_interconnect_0_imp_auto_pc_0.dcp' for cell 'drone_block_design_i/axi_interconnect_0/m01_couplers/auto_pc'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_us_0/drone_block_design_axi_interconnect_0_imp_auto_us_0.dcp' for cell 'drone_block_design_i/axi_interconnect_0/s00_couplers/auto_us'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_control_manager_0_1/drone_block_design_control_manager_0_1.dcp' for cell 'drone_block_design_i/flight_controller/control_manager_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_imu_0_2/drone_block_design_imu_0_2.dcp' for cell 'drone_block_design_i/flight_controller/imu_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_mixer_module_0_1/drone_block_design_mixer_module_0_1.dcp' for cell 'drone_block_design_i/flight_controller/mixer_module_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_motor_controller_0_2/drone_block_design_motor_controller_0_2.dcp' for cell 'drone_block_design_i/flight_controller/motor_controller_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/drone_block_design_pid_controller_0_0.dcp' for cell 'drone_block_design_i/flight_controller/pid_controller_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_sensor_fusion_0_0/drone_block_design_sensor_fusion_0_0.dcp' for cell 'drone_block_design_i/flight_controller/sensor_fusion_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0.dcp' for cell 'drone_block_design_i/flight_controller/util_ds_buf_0'
+INFO: [Project 1-454] Reading design checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0.dcp' for cell 'drone_block_design_i/flight_controller/util_ds_buf_1'
+Netlist sorting complete. Time (s): cpu = 00:00:00.6 ; elapsed = 00:00:00.6 . Memory (MB): peak = 1965.672 ; gain = 0.000 ; free physical = 5822 ; free virtual = 14144
+INFO: [Netlist 29-17] Analyzing 4567 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-1115] Found multi-term driver net: drone_block_design_i/flight_controller/util_ds_buf_1/U0/<const0>.
+WARNING: [Netlist 29-1115] Found multi-term driver net: drone_block_design_i/flight_controller/util_ds_buf_0/U0/<const0>.
 INFO: [Project 1-479] Netlist was created with Vivado 2025.2
 INFO: [Project 1-570] Preparing netlist for logic optimization
 WARNING: [Constraints 18-550] Could not create 'DRIVE' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_I[0]' is not directly connected to top level port. 'DRIVE' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_I[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_I[0]' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'DRIVE' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_O[0]' is not directly connected to top level port. 'DRIVE' is ignored for synthesis but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_O[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_O[0]' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'DRIVE' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_T[0]' is not directly connected to top level port. 'DRIVE' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_T[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_0/IOBUF_IO_T[0]' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
@@ -48,38 +69,1166 @@ WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'dr
 WARNING: [Constraints 18-550] Could not create 'DRIVE' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_1/IOBUF_IO_T[0]' is not directly connected to top level port. 'DRIVE' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_1/IOBUF_IO_T[0]' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
 WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'drone_block_design_i/flight_controller/util_ds_buf_1/IOBUF_IO_T[0]' is not directly connected to top level port. 'SLEW' is ignored for synthesis but preserved for implementation.
-Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1865.039 ; gain = 1.000 ; free physical = 4213 ; free virtual = 15952
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-INFO: [Designutils 20-5722] Start Reading Physical Databases.
-Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3742 ; free virtual = 15481
-Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3742 ; free virtual = 15481
-Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3742 ; free virtual = 15481
-Read placeStorage: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3742 ; free virtual = 15481
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3742 ; free virtual = 15481
-Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3734 ; free virtual = 15473
-Read Physdb Files: Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.11 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3734 ; free virtual = 15473
-Restored from archive | CPU: 0.140000 secs | Memory: 4.678619 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2398.477 ; gain = 7.938 ; free physical = 3734 ; free virtual = 15473
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2398.477 ; gain = 0.000 ; free physical = 3734 ; free virtual = 15473
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_processing_system7_0_0/drone_block_design_processing_system7_0_0.xdc] for cell 'drone_block_design_i/processing_system7_0/inst'
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_processing_system7_0_0/drone_block_design_processing_system7_0_0.xdc] for cell 'drone_block_design_i/processing_system7_0/inst'
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2_board.xdc] for cell 'drone_block_design_i/rst_ps7_0_100M/U0'
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2_board.xdc] for cell 'drone_block_design_i/rst_ps7_0_100M/U0'
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0_board.xdc] for cell 'drone_block_design_i/flight_controller/util_ds_buf_0/U0'
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0_board.xdc] for cell 'drone_block_design_i/flight_controller/util_ds_buf_0/U0'
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0_board.xdc] for cell 'drone_block_design_i/flight_controller/util_ds_buf_1/U0'
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0_board.xdc] for cell 'drone_block_design_i/flight_controller/util_ds_buf_1/U0'
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc]
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.srcs/constrs_1/new/imu_constraints.xdc]
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_us_0/drone_block_design_axi_interconnect_0_imp_auto_us_0_clocks.xdc] for cell 'drone_block_design_i/axi_interconnect_0/s00_couplers/auto_us/inst'
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_us_0/drone_block_design_axi_interconnect_0_imp_auto_us_0_clocks.xdc] for cell 'drone_block_design_i/axi_interconnect_0/s00_couplers/auto_us/inst'
+Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_ds_0/drone_block_design_axi_interconnect_0_imp_auto_ds_0_clocks.xdc] for cell 'drone_block_design_i/axi_interconnect_0/m01_couplers/auto_ds/inst'
+Finished Parsing XDC File [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_ds_0/drone_block_design_axi_interconnect_0_imp_auto_ds_0_clocks.xdc] for cell 'drone_block_design_i/axi_interconnect_0/m01_couplers/auto_ds/inst'
+INFO: [Project 1-1714] 8 XPM XDC files have been applied to the design.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2793.715 ; gain = 0.000 ; free physical = 5199 ; free virtual = 13520
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 2 instances were transformed.
+  A total of 1080 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
+  RAM16X1S => RAM32X1S (RAMS32): 1030 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 11 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 5 instances
 
-INFO: [Project 1-604] Checkpoint was created with Vivado v2025.2 (64-bit) build 6299465
-open_checkpoint: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 2398.512 ; gain = 974.727 ; free physical = 3734 ; free virtual = 15473
+26 Infos, 20 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:15 . Memory (MB): peak = 2793.750 ; gain = 1173.812 ; free physical = 5199 ; free virtual = 13520
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:00.63 ; elapsed = 00:00:00.27 . Memory (MB): peak = 2793.750 ; gain = 0.000 ; free physical = 5207 ; free virtual = 13528
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 2793.750 ; gain = 0.000 ; free physical = 5196 ; free virtual = 13517
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3131.527 ; gain = 0.000 ; free physical = 4873 ; free virtual = 13194
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3131.527 ; gain = 0.000 ; free physical = 4873 ; free virtual = 13194
+Phase 1 Initialization | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3131.527 ; gain = 0.000 ; free physical = 4873 ; free virtual = 13194
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3147.527 ; gain = 16.000 ; free physical = 4842 ; free virtual = 13163
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.77 . Memory (MB): peak = 3147.527 ; gain = 16.000 ; free physical = 4849 ; free virtual = 13171
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.81 . Memory (MB): peak = 3147.527 ; gain = 16.000 ; free physical = 4849 ; free virtual = 13171
+Phase 2 Timer Update And Timing Data Collection | Checksum: ed8ab2b3
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.82 . Memory (MB): peak = 3147.527 ; gain = 16.000 ; free physical = 4849 ; free virtual = 13171
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 19 inverters resulting in an inversion of 229 pins
+INFO: [Opt 31-138] Pushed 29 inverter(s) to 261 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 22d5be4c0
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3147.527 ; gain = 16.000 ; free physical = 4857 ; free virtual = 13178
+Retarget | Checksum: 22d5be4c0
+INFO: [Opt 31-389] Phase Retarget created 2053 cells and removed 2611 cells
+INFO: [Opt 31-1021] In phase Retarget, 54 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 2 inverter(s) to 8 load pin(s).
+Phase 4 Constant propagation | Checksum: 1b2f7074b
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3147.527 ; gain = 16.000 ; free physical = 4857 ; free virtual = 13178
+Constant propagation | Checksum: 1b2f7074b
+INFO: [Opt 31-389] Phase Constant propagation created 862 cells and removed 2231 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 54 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3147.527 ; gain = 0.000 ; free physical = 4865 ; free virtual = 13186
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3147.527 ; gain = 0.000 ; free physical = 4865 ; free virtual = 13186
+Phase 5 Sweep | Checksum: 161c7d2e3
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3147.527 ; gain = 16.000 ; free physical = 4865 ; free virtual = 13186
+Sweep | Checksum: 161c7d2e3
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 1521 cells
+INFO: [Opt 31-1021] In phase Sweep, 192 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 161c7d2e3
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 3179.543 ; gain = 48.016 ; free physical = 4874 ; free virtual = 13196
+BUFG optimization | Checksum: 161c7d2e3
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 1f4862429
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 3179.543 ; gain = 48.016 ; free physical = 4874 ; free virtual = 13196
+Shift Register Optimization | Checksum: 1f4862429
+INFO: [Opt 31-389] Phase Shift Register Optimization created 7 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 1824502d4
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 3179.543 ; gain = 48.016 ; free physical = 4874 ; free virtual = 13196
+Post Processing Netlist | Checksum: 1824502d4
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 66 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 15ffa2c27
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 3179.543 ; gain = 48.016 ; free physical = 4883 ; free virtual = 13205
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3179.543 ; gain = 0.000 ; free physical = 4883 ; free virtual = 13205
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 15ffa2c27
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 3179.543 ; gain = 48.016 ; free physical = 4883 ; free virtual = 13205
+Phase 9 Finalization | Checksum: 15ffa2c27
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 3179.543 ; gain = 48.016 ; free physical = 4883 ; free virtual = 13205
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |            2053  |            2611  |                                             54  |
+|  Constant propagation         |             862  |            2231  |                                             54  |
+|  Sweep                        |               0  |            1521  |                                            192  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               7  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                             66  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 15ffa2c27
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 3179.543 ; gain = 48.016 ; free physical = 4883 ; free virtual = 13205
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 10 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 0 newly gated: 8 Total Ports: 20
+Ending PowerOpt Patch Enables Task | Checksum: 1de302c89
+
+Time (s): cpu = 00:00:00.3 ; elapsed = 00:00:00.28 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4874 ; free virtual = 13197
+Ending Power Optimization Task | Checksum: 1de302c89
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:05 . Memory (MB): peak = 3283.562 ; gain = 104.020 ; free physical = 4878 ; free virtual = 13201
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 1de302c89
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4878 ; free virtual = 13201
+Netlist sorting complete. Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4878 ; free virtual = 13201
+INFO: [Common 17-83] Releasing license: Implementation
+57 Infos, 20 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:13 . Memory (MB): peak = 3283.562 ; gain = 489.812 ; free physical = 4878 ; free virtual = 13201
+INFO: [Vivado 12-24828] Executing command : report_drc -file drone_block_design_wrapper_drc_opted.rpt -pb drone_block_design_wrapper_drc_opted.pb -rpx drone_block_design_wrapper_drc_opted.rpx
+Command: report_drc -file drone_block_design_wrapper_drc_opted.rpt -pb drone_block_design_wrapper_drc_opted.pb -rpx drone_block_design_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4872 ; free virtual = 13196
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4872 ; free virtual = 13196
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.26 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4856 ; free virtual = 13190
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.13 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4853 ; free virtual = 13191
+Wrote PlaceStorage: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4853 ; free virtual = 13191
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4853 ; free virtual = 13191
+Wrote Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4852 ; free virtual = 13191
+Write Physdb Complete: Time (s): cpu = 00:00:00.55 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4852 ; free virtual = 13191
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors, 29 Advisories
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 4 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4709 ; free virtual = 13048
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 1057039d4
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4709 ; free virtual = 13048
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4709 ; free virtual = 13048
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 1cf7b25c2
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4728 ; free virtual = 13067
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 170d44d41
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:10 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4735 ; free virtual = 13074
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 170d44d41
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:10 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4751 ; free virtual = 13090
+Phase 1 Placer Initialization | Checksum: 170d44d41
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:10 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4750 ; free virtual = 13089
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 1c103f3f5
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:13 . Memory (MB): peak = 3283.562 ; gain = 0.000 ; free physical = 4765 ; free virtual = 13104
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 264a92de6
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:00:15 . Memory (MB): peak = 3300.555 ; gain = 16.992 ; free physical = 4763 ; free virtual = 13102
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 185ee3b14
+
+Time (s): cpu = 00:00:32 ; elapsed = 00:00:15 . Memory (MB): peak = 3300.555 ; gain = 16.992 ; free physical = 4763 ; free virtual = 13102
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 1939c6627
+
+Time (s): cpu = 00:01:13 ; elapsed = 00:00:36 . Memory (MB): peak = 3330.383 ; gain = 46.820 ; free physical = 4744 ; free virtual = 13083
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 16a5a1e45
+
+Time (s): cpu = 00:01:19 ; elapsed = 00:00:38 . Memory (MB): peak = 3342.383 ; gain = 58.820 ; free physical = 4728 ; free virtual = 13068
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 200 LUTNM shape to break, 5237 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 33, two critical 167, total 0, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 2393 nets or LUTs. Breaked 0 LUT, combined 2393 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1401] No candidate cells found for Shift Register optimization.
+INFO: [Physopt 32-677] No candidate cells for Shift Register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3360.812 ; gain = 0.000 ; free physical = 4721 ; free virtual = 13060
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |           2393  |                  2393  |           0  |           1  |  00:00:01  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            0  |           2393  |                  2393  |           0  |           9  |  00:00:02  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 1b6c413b1
+
+Time (s): cpu = 00:01:27 ; elapsed = 00:00:42 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4720 ; free virtual = 13059
+Phase 2.5 Global Place Phase2 | Checksum: 14b11be20
+
+Time (s): cpu = 00:01:29 ; elapsed = 00:00:43 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4720 ; free virtual = 13059
+Phase 2 Global Placement | Checksum: 14b11be20
+
+Time (s): cpu = 00:01:29 ; elapsed = 00:00:44 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4720 ; free virtual = 13059
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 1e1551958
+
+Time (s): cpu = 00:01:35 ; elapsed = 00:00:46 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4718 ; free virtual = 13058
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 1a69e3b4b
+
+Time (s): cpu = 00:01:46 ; elapsed = 00:00:50 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4719 ; free virtual = 13059
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 21394a3bc
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:00:51 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4719 ; free virtual = 13059
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 1b9dd1f9e
+
+Time (s): cpu = 00:01:47 ; elapsed = 00:00:51 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4719 ; free virtual = 13059
+
+Phase 3.5 Fast Optimization
+Phase 3.5 Fast Optimization | Checksum: 1f7f2dabd
+
+Time (s): cpu = 00:01:59 ; elapsed = 00:00:55 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4728 ; free virtual = 13067
+
+Phase 3.6 Small Shape Detail Placement
+Phase 3.6 Small Shape Detail Placement | Checksum: 130e55609
+
+Time (s): cpu = 00:02:16 ; elapsed = 00:01:12 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4725 ; free virtual = 13064
+
+Phase 3.7 Re-assign LUT pins
+Phase 3.7 Re-assign LUT pins | Checksum: 219f5bfe0
+
+Time (s): cpu = 00:02:18 ; elapsed = 00:01:15 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4726 ; free virtual = 13065
+
+Phase 3.8 Pipeline Register Optimization
+Phase 3.8 Pipeline Register Optimization | Checksum: 231036b0c
+
+Time (s): cpu = 00:02:19 ; elapsed = 00:01:15 . Memory (MB): peak = 3360.812 ; gain = 77.250 ; free physical = 4726 ; free virtual = 13065
+
+Phase 3.9 Fast Optimization
+Phase 3.9 Fast Optimization | Checksum: 21e685eb7
+
+Time (s): cpu = 00:02:36 ; elapsed = 00:01:21 . Memory (MB): peak = 3456.812 ; gain = 173.250 ; free physical = 4629 ; free virtual = 12969
+Phase 3 Detail Placement | Checksum: 21e685eb7
+
+Time (s): cpu = 00:02:36 ; elapsed = 00:01:21 . Memory (MB): peak = 3456.812 ; gain = 173.250 ; free physical = 4630 ; free virtual = 12969
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1f1fc170e
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 4 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.768 | TNS=-1069.944 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1cec03b58
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.46 . Memory (MB): peak = 3463.812 ; gain = 0.000 ; free physical = 4621 ; free virtual = 12960
+INFO: [Place 46-33] Processed net drone_block_design_i/flight_controller/sensor_fusion_0/U0/grp_six_state_mekf_fu_364/grp_p_anonymous_namespace_ekf_vector_update_fu_1426/grp_p_anonymous_namespace_ekf_vector_update_Pipeline_VITIS_LOOP_254_4_VITIS_LOOP_256_s_fu_732/flow_control_loop_pipe_sequential_init_U/ap_rst_n_0, BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-56] BUFG insertion identified 1 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 1, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 2914ba08f
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.78 . Memory (MB): peak = 3463.812 ; gain = 0.000 ; free physical = 4621 ; free virtual = 12960
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1f1fc170e
+
+Time (s): cpu = 00:02:51 ; elapsed = 00:01:28 . Memory (MB): peak = 3463.812 ; gain = 180.250 ; free physical = 4621 ; free virtual = 12960
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-11.181. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 264c8e8eb
+
+Time (s): cpu = 00:03:12 ; elapsed = 00:01:40 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+
+Time (s): cpu = 00:03:12 ; elapsed = 00:01:40 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+Phase 4.1 Post Commit Optimization | Checksum: 264c8e8eb
+
+Time (s): cpu = 00:03:13 ; elapsed = 00:01:40 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 264c8e8eb
+
+Time (s): cpu = 00:03:13 ; elapsed = 00:01:40 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                4x4|                4x4|
+|___________|___________________|___________________|
+|      South|                4x4|                4x4|
+|___________|___________________|___________________|
+|       East|                4x4|                8x8|
+|___________|___________________|___________________|
+|       West|                4x4|                4x4|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 264c8e8eb
+
+Time (s): cpu = 00:03:13 ; elapsed = 00:01:40 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+Phase 4.3 Placer Reporting | Checksum: 264c8e8eb
+
+Time (s): cpu = 00:03:13 ; elapsed = 00:01:41 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4611 ; free virtual = 12950
+
+Time (s): cpu = 00:03:13 ; elapsed = 00:01:41 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 1595dbfd6
+
+Time (s): cpu = 00:03:14 ; elapsed = 00:01:41 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+Ending Placer Task | Checksum: 924b2778
+
+Time (s): cpu = 00:03:14 ; elapsed = 00:01:41 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+101 Infos, 20 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:03:19 ; elapsed = 00:01:44 . Memory (MB): peak = 3472.812 ; gain = 189.250 ; free physical = 4611 ; free virtual = 12950
+INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_io -file drone_block_design_wrapper_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.08 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4606 ; free virtual = 12945
+INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file drone_block_design_wrapper_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00.2 ; elapsed = 00:00:00.13 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4604 ; free virtual = 12943
+INFO: [Vivado 12-24828] Executing command : report_utilization -file drone_block_design_wrapper_utilization_placed.rpt -pb drone_block_design_wrapper_utilization_placed.pb
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4605 ; free virtual = 12945
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4605 ; free virtual = 12945
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.13 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4578 ; free virtual = 12938
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.75 ; elapsed = 00:00:00.2 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4572 ; free virtual = 12938
+Wrote PlaceStorage: Time (s): cpu = 00:00:04 ; elapsed = 00:00:01 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4500 ; free virtual = 12928
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4492 ; free virtual = 12929
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4492 ; free virtual = 12930
+Write Physdb Complete: Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4492 ; free virtual = 12930
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper_placed.dcp' has been generated.
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:04 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4545 ; free virtual = 12913
+INFO: [Vivado_Tcl 4-1435] PhysOpt_Tcl_Interface Runtime Before Starting Physical Synthesis Task | CPU: 10.58s |  WALL: 4.11s
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4545 ; free virtual = 12913
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 4 CPUs
+WARNING: [Place 30-34] Design utilization is very high. Please run report_utilization command to see design utilization.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.181 | TNS=-1031.272 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1dd690f4a
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4563 ; free virtual = 12932
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.181 | TNS=-1031.272 |
+
+Phase 2 DSP Register Optimization
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Phase 2 DSP Register Optimization | Checksum: 1dd690f4a
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4563 ; free virtual = 12932
+
+Phase 3 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.181 | TNS=-1031.272 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks[1]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 32 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks1_in[1]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.141 | TNS=-1030.660 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks[12]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 32 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks1_in[12]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.140 | TNS=-1030.139 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks[11]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 32 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks1_in[11]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.137 | TNS=-1029.749 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks[8]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks1_in[8]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 17 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/A[3]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.130 | TNS=-1029.623 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.118 | TNS=-1029.407 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/A[17]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us10_in. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 10 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_2_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.093 | TNS=-1028.957 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__0/i__carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_4_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.074 | TNS=-1028.615 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2[29]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us3[14]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us4[14]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__1_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__0_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 15 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.054 | TNS=-1026.041 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks_reg_n_0_[4]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 27 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks[4]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.054 | TNS=-1025.520 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks_reg_n_0_[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__2/i__carry__2_n_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 10 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_3__3_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.026 | TNS=-1025.016 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_2__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__6_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_4__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_6__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_6__4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_7__4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 16 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_11_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-11.005 | TNS=-1024.638 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_11_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___140_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___140_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___140_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__1_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__1_i_14_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.981 | TNS=-1024.206 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_5_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.977 | TNS=-1024.116 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m3_ticks_reg_n_0_[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m3_ticks[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-663] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__1_i_6_n_0.  Re-placed instance drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__1_i_6
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__1_i_6_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.976 | TNS=-1023.306 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 23 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.956 | TNS=-1022.946 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_8_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 26 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.953 | TNS=-1021.902 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m4_ticks_reg_n_0_[7]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 27 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m4_ticks[7]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.936 | TNS=-1021.546 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m4_ticks_reg_n_0_[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m4_ticks[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 12 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_17_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.932 | TNS=-1021.384 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__1_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__4/i__carry__2_n_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 9 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_3__7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.931 | TNS=-1020.610 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 14 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__0_i_10_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.927 | TNS=-1020.196 |
+INFO: [Physopt 32-663] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_12_n_0.  Re-placed instance drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_12
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.923 | TNS=-1020.124 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 18 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_12_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.908 | TNS=-1019.692 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry_i_11_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6[18]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks_i_19_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/p_0_in[17]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6__140_carry__2_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6__140_carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6__140_carry__1_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.899 | TNS=-1018.972 |
+INFO: [Physopt 32-663] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_15_n_0.  Re-placed instance drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_15
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.898 | TNS=-1018.738 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__1_i_7_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 17 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__1_i_15_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.889 | TNS=-1018.576 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___89_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_8__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_n_96. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-601] Processed net drone_block_design_i/flight_controller/mixer_module_0/U0/regslice_both_motor_out_V_data_V_U/motor_out_TDATA[32]. Net driver drone_block_design_i/flight_controller/mixer_module_0/U0/regslice_both_motor_out_V_data_V_U/data_p1_reg[32] was replaced.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/mixer_module_0/U0/regslice_both_motor_out_V_data_V_U/motor_out_TDATA[32]. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.889 | TNS=-1017.820 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__4/i__carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 11 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_4__7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.886 | TNS=-1015.894 |
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 9 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_16_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.868 | TNS=-1015.336 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry__1_i_10_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6[25]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_carry_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/p_0_in[21]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6__140_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6__140_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 22 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6__140_carry__2_i_7_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.855 | TNS=-1014.634 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__2_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__6/i__carry__2_n_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-608] Optimized 1 net.  Swapped 11 pins.
+INFO: [Physopt 32-735] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_2__10_n_0. Optimization improves timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.847 | TNS=-1014.400 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_7__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/mixer_module_0/U0/regslice_both_motor_out_V_data_V_U/motor_out_TDATA[34]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks_reg_n_0_[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__2/i__carry__2_n_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_2__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__6_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_4__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_6__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_11_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___140_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___89_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_7__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_n_96. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/mixer_module_0/U0/regslice_both_motor_out_V_data_V_U/motor_out_TDATA[34]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.847 | TNS=-1014.400 |
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+Phase 3 Critical Path Optimization | Checksum: 1dd690f4a
+
+Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+
+Phase 4 Critical Path Optimization
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.847 | TNS=-1014.400 |
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks_reg_n_0_[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__2/i__carry__2_n_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_2__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__6_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__5_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__3_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_4__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_6__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_6__4_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_11_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_13_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___140_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___140_carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___89_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__0_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_7__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_n_96. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/mixer_module_0/U0/regslice_both_motor_out_V_data_V_U/motor_out_TDATA[34]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks_reg_n_0_[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/m2_ticks[9]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_i_1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us1_inferred__2/i__carry__2_n_1. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__2_i_2__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us2_inferred__0/i__carry__6_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_4__1_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__1_i_6__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_9_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry__0_i_11_n_7. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_14_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___140_carry__3_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___140_carry__2_i_2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/throttle_us6_inferred__0/i___89_carry__1_n_6. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i___89_carry_i_6_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/val_int1_inferred__0/i__carry__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/i__carry_i_7__2_n_0. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/motor_controller_0/U0/q16_to_ticks__0_n_96. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-702] Processed net drone_block_design_i/flight_controller/mixer_module_0/U0/regslice_both_motor_out_V_data_V_U/motor_out_TDATA[34]. Optimizations did not improve timing on the net.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-10.847 | TNS=-1014.400 |
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+Phase 4 Critical Path Optimization | Checksum: 1dd690f4a
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:08 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-10.847 | TNS=-1014.400 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  DSP Register   |          0.000  |          0.000  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Critical Path  |          0.334  |         16.872  |            0  |              0  |                    30  |           0  |           2  |  00:00:04  |
+|  Total          |          0.334  |         16.872  |            0  |              0  |                    30  |           0  |           3  |  00:00:05  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+Ending Physical Synthesis Task | Checksum: 28b7aa56c
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:08 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+INFO: [Common 17-83] Releasing license: Implementation
+369 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:12 . Memory (MB): peak = 3472.812 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4557 ; free virtual = 12926
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.35 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4541 ; free virtual = 12922
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.71 ; elapsed = 00:00:00.19 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4533 ; free virtual = 12922
+Wrote PlaceStorage: Time (s): cpu = 00:00:04 ; elapsed = 00:00:01 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4467 ; free virtual = 12920
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.11 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4459 ; free virtual = 12920
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4459 ; free virtual = 12921
+Write Physdb Complete: Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4459 ; free virtual = 12921
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper_physopt.dcp' has been generated.
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 4 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: d5fdef9f ConstDB: 0 ShapeSum: e0f7f879 RouteDB: 15f972f0
+Post Restoration Checksum: NetGraph: acfe3a7b | NumContArr: 645f2447 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 296af53fc
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:11 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4534 ; free virtual = 12931
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 296af53fc
+
+Time (s): cpu = 00:00:22 ; elapsed = 00:00:12 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4534 ; free virtual = 12931
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 296af53fc
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:12 . Memory (MB): peak = 3487.773 ; gain = 0.000 ; free physical = 4534 ; free virtual = 12931
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 1813faa84
+
+Time (s): cpu = 00:00:40 ; elapsed = 00:00:18 . Memory (MB): peak = 3495.773 ; gain = 8.000 ; free physical = 4521 ; free virtual = 12919
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-10.665| TNS=-935.736| WHS=-0.359 | THS=-447.444|
+
+
+Phase 2.4 Soft Constraint Pins - Fast Budgeting
+Phase 2.4 Soft Constraint Pins - Fast Budgeting | Checksum: 159c21584
+
+Time (s): cpu = 00:00:46 ; elapsed = 00:00:21 . Memory (MB): peak = 3508.805 ; gain = 21.031 ; free physical = 4516 ; free virtual = 12913
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 85959
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 85959
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 1e3afce03
+
+Time (s): cpu = 00:00:46 ; elapsed = 00:00:21 . Memory (MB): peak = 3508.805 ; gain = 21.031 ; free physical = 4516 ; free virtual = 12913
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 1e3afce03
+
+Time (s): cpu = 00:00:46 ; elapsed = 00:00:21 . Memory (MB): peak = 3508.805 ; gain = 21.031 ; free physical = 4516 ; free virtual = 12913
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 21ea9fada
+
+Time (s): cpu = 00:00:54 ; elapsed = 00:00:23 . Memory (MB): peak = 3508.805 ; gain = 21.031 ; free physical = 4516 ; free virtual = 12913
+Phase 4 Initial Routing | Checksum: 21ea9fada
+
+Time (s): cpu = 00:00:54 ; elapsed = 00:00:23 . Memory (MB): peak = 3508.805 ; gain = 21.031 ; free physical = 4516 ; free virtual = 12913
+INFO: [Route 35-580] Design has 121 pins with tight setup and hold constraints.
+
+The top 5 pins with tight setup and hold constraints:
+
++====================+===================+===================================================================================================================================================================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                                                                                                                                                               |
++====================+===================+===================================================================================================================================================================================+
+| clk_fpga_0         | clk_fpga_0        | drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks_reg[9]/D                                                                                                    |
+| clk_fpga_0         | clk_fpga_0        | drone_block_design_i/flight_controller/motor_controller_0/U0/m1_ticks_reg[10]/D                                                                                                   |
+| clk_fpga_0         | clk_fpga_0        | drone_block_design_i/flight_controller/sensor_fusion_0/U0/grp_six_state_mekf_fu_364/p_ZZ14six_state_mekfPfS_S_fR8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES4_35_reg[5]/D |
+| clk_fpga_0         | clk_fpga_0        | drone_block_design_i/flight_controller/sensor_fusion_0/U0/grp_six_state_mekf_fu_364/grp_atan2_cordic_float_s_fu_1759/UnifiedRetVal_reg_94_reg[26]/D                               |
+| clk_fpga_0         | clk_fpga_0        | drone_block_design_i/flight_controller/sensor_fusion_0/U0/grp_six_state_mekf_fu_364/grp_atan2_cordic_float_s_fu_1759/UnifiedRetVal_reg_94_reg[29]/D                               |
++--------------------+-------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+File with complete list of pins: tight_setup_hold_pins.txt
+
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 17175
+ Number of Nodes with overlaps = 1411
+ Number of Nodes with overlaps = 436
+ Number of Nodes with overlaps = 146
+ Number of Nodes with overlaps = 67
+ Number of Nodes with overlaps = 9
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-12.230| TNS=-16922.551| WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 21dbec207
+
+Time (s): cpu = 00:02:07 ; elapsed = 00:01:07 . Memory (MB): peak = 3516.805 ; gain = 29.031 ; free physical = 4493 ; free virtual = 12901
+
+Phase 5.2 Global Iteration 1
+ Number of Nodes with overlaps = 1452
+ Number of Nodes with overlaps = 325
+ Number of Nodes with overlaps = 64
+ Number of Nodes with overlaps = 18
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-12.137| TNS=-17281.816| WHS=N/A    | THS=N/A    |
+
+Phase 5.2 Global Iteration 1 | Checksum: 291d79710
+
+Time (s): cpu = 00:02:25 ; elapsed = 00:01:18 . Memory (MB): peak = 3516.805 ; gain = 29.031 ; free physical = 4493 ; free virtual = 12901
+
+Phase 5.3 Global Iteration 2
+ Number of Nodes with overlaps = 1353
+ Number of Nodes with overlaps = 263
+ Number of Nodes with overlaps = 65
+ Number of Nodes with overlaps = 19
+ Number of Nodes with overlaps = 14
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-12.341| TNS=-17288.153| WHS=N/A    | THS=N/A    |
+
+Phase 5.3 Global Iteration 2 | Checksum: 2a4bc553d
+
+Time (s): cpu = 00:02:44 ; elapsed = 00:01:30 . Memory (MB): peak = 3516.805 ; gain = 29.031 ; free physical = 4494 ; free virtual = 12902
+Phase 5 Rip-up And Reroute | Checksum: 2a4bc553d
+
+Time (s): cpu = 00:02:45 ; elapsed = 00:01:30 . Memory (MB): peak = 3516.805 ; gain = 29.031 ; free physical = 4494 ; free virtual = 12902
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 3315af82d
+
+Time (s): cpu = 00:02:46 ; elapsed = 00:01:31 . Memory (MB): peak = 3516.805 ; gain = 29.031 ; free physical = 4494 ; free virtual = 12902
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-12.022| TNS=-16978.981| WHS=N/A    | THS=N/A    |
+
+ Number of Nodes with overlaps = 0
+Phase 6.1 Delay CleanUp | Checksum: 2cfe007e5
+
+Time (s): cpu = 00:02:48 ; elapsed = 00:01:32 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4485 ; free virtual = 12893
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 2cfe007e5
+
+Time (s): cpu = 00:02:48 ; elapsed = 00:01:32 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4485 ; free virtual = 12893
+Phase 6 Delay and Skew Optimization | Checksum: 2cfe007e5
+
+Time (s): cpu = 00:02:49 ; elapsed = 00:01:32 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4485 ; free virtual = 12893
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-12.020| TNS=-11408.467| WHS=0.018  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 25d9cee85
+
+Time (s): cpu = 00:02:51 ; elapsed = 00:01:33 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4485 ; free virtual = 12893
+Phase 7 Post Hold Fix | Checksum: 25d9cee85
+
+Time (s): cpu = 00:02:51 ; elapsed = 00:01:33 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4485 ; free virtual = 12893
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 33.1114 %
+  Global Horizontal Routing Utilization  = 37.0429 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+
+--GLOBAL Congestion:
+Utilization threshold used for congestion level computation: 0.85
+Congestion Report
+North Dir 2x2 Area, Max Cong = 87.1622%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_L_X40Y114 -> INT_R_X41Y115
+   INT_L_X54Y110 -> INT_R_X55Y111
+   INT_L_X42Y108 -> INT_R_X43Y109
+South Dir 2x2 Area, Max Cong = 87.6126%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_L_X42Y92 -> INT_R_X43Y93
+East Dir 2x2 Area, Max Cong = 95.5882%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_L_X36Y110 -> INT_R_X37Y111
+   INT_L_X36Y106 -> INT_R_X37Y107
+   INT_L_X36Y104 -> INT_R_X37Y105
+   INT_L_X38Y102 -> INT_R_X39Y103
+   INT_L_X36Y100 -> INT_R_X37Y101
+West Dir 2x2 Area, Max Cong = 91.9118%, Congestion bounded by tiles (Lower Left Tile -> Upper Right Tile):
+   INT_L_X42Y110 -> INT_R_X43Y111
+   INT_L_X54Y110 -> INT_R_X55Y111
+   INT_L_X42Y106 -> INT_R_X43Y107
+   INT_L_X54Y106 -> INT_R_X55Y107
+   INT_L_X42Y104 -> INT_R_X43Y105
+
+------------------------------
+Reporting congestion hotspots
+------------------------------
+Direction: North
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 2 Aspect Ratio: 0.5 Sparse Ratio: 0.5
+Direction: South
+----------------
+Congested clusters found at Level 0
+Effective congestion level: 2 Aspect Ratio: 0.6 Sparse Ratio: 0.5625
+Direction: East
+----------------
+Congested clusters found at Level 1
+Effective congestion level: 3 Aspect Ratio: 0.333333 Sparse Ratio: 0.5
+Direction: West
+----------------
+Congested clusters found at Level 1
+Effective congestion level: 2 Aspect Ratio: 0.75 Sparse Ratio: 1.5
+
+Phase 8 Route finalize | Checksum: 25d9cee85
+
+Time (s): cpu = 00:02:52 ; elapsed = 00:01:33 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4485 ; free virtual = 12893
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 25d9cee85
+
+Time (s): cpu = 00:02:52 ; elapsed = 00:01:33 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4484 ; free virtual = 12892
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 221ef0136
+
+Time (s): cpu = 00:02:56 ; elapsed = 00:01:37 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4486 ; free virtual = 12894
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 221ef0136
+
+Time (s): cpu = 00:02:57 ; elapsed = 00:01:37 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4486 ; free virtual = 12894
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-12.020| TNS=-11408.467| WHS=0.018  | THS=0.000  |
+
+WARNING: [Route 35-328] Router estimated timing not met.
+Resolution: For a complete and accurate timing signoff, report_timing_summary must be run after route_design. Alternatively, route_design can be run with the -timing_summary option to enable a complete timing signoff at the end of route_design.
+Phase 12 Post Router Timing | Checksum: 221ef0136
+
+Time (s): cpu = 00:02:57 ; elapsed = 00:01:37 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4486 ; free virtual = 12894
+Total Elapsed time in route_design: 96.75 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 2d31982a8
+
+Time (s): cpu = 00:02:57 ; elapsed = 00:01:37 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4486 ; free virtual = 12894
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 2d31982a8
+
+Time (s): cpu = 00:02:57 ; elapsed = 00:01:37 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4486 ; free virtual = 12894
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+383 Infos, 22 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:02:58 ; elapsed = 00:01:37 . Memory (MB): peak = 3519.805 ; gain = 32.031 ; free physical = 4486 ; free virtual = 12894
+INFO: [Vivado 12-24828] Executing command : report_drc -file drone_block_design_wrapper_drc_routed.rpt -pb drone_block_design_wrapper_drc_routed.pb -rpx drone_block_design_wrapper_drc_routed.rpx
+Command: report_drc -file drone_block_design_wrapper_drc_routed.rpt -pb drone_block_design_wrapper_drc_routed.pb -rpx drone_block_design_wrapper_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper_drc_routed.rpt.
+report_drc completed successfully
+INFO: [Vivado 12-24828] Executing command : report_methodology -file drone_block_design_wrapper_methodology_drc_routed.rpt -pb drone_block_design_wrapper_methodology_drc_routed.pb -rpx drone_block_design_wrapper_methodology_drc_routed.rpx
+Command: report_methodology -file drone_block_design_wrapper_methodology_drc_routed.rpt -pb drone_block_design_wrapper_methodology_drc_routed.pb -rpx drone_block_design_wrapper_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 8 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper_methodology_drc_routed.rpt.
+report_methodology completed successfully
+report_methodology: Time (s): cpu = 00:00:21 ; elapsed = 00:00:07 . Memory (MB): peak = 3519.805 ; gain = 0.000 ; free physical = 4483 ; free virtual = 12894
+INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file drone_block_design_wrapper_timing_summary_routed.rpt -pb drone_block_design_wrapper_timing_summary_routed.pb -rpx drone_block_design_wrapper_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 4 CPUs
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+INFO: [Vivado 12-24838] Running report commands "report_bus_skew, report_incremental_reuse, report_route_status" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file drone_block_design_wrapper_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file drone_block_design_wrapper_bus_skew_routed.rpt -pb drone_block_design_wrapper_bus_skew_routed.pb -rpx drone_block_design_wrapper_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 4 CPUs
+INFO: [Vivado 12-24828] Executing command : report_route_status -file drone_block_design_wrapper_route_status.rpt -pb drone_block_design_wrapper_route_status.pb
+INFO: [Vivado 12-24828] Executing command : report_power -file drone_block_design_wrapper_power_routed.rpt -pb drone_block_design_wrapper_power_summary_routed.pb -rpx drone_block_design_wrapper_power_routed.rpx
+Command: report_power -file drone_block_design_wrapper_power_routed.rpt -pb drone_block_design_wrapper_power_summary_routed.pb -rpx drone_block_design_wrapper_power_routed.rpx
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+403 Infos, 22 Warnings, 1 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:14 ; elapsed = 00:00:08 . Memory (MB): peak = 3566.836 ; gain = 47.031 ; free physical = 4397 ; free virtual = 12830
+INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file drone_block_design_wrapper_clock_utilization_routed.rpt
+generate_parallel_reports: Time (s): cpu = 00:00:53 ; elapsed = 00:00:24 . Memory (MB): peak = 3566.836 ; gain = 47.031 ; free physical = 4432 ; free virtual = 12866
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3566.836 ; gain = 0.000 ; free physical = 4432 ; free virtual = 12866
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3566.836 ; gain = 0.000 ; free physical = 4432 ; free virtual = 12866
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.31 ; elapsed = 00:00:00.08 . Memory (MB): peak = 3587.719 ; gain = 20.883 ; free physical = 4381 ; free virtual = 12831
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.7 . Memory (MB): peak = 3611.211 ; gain = 44.375 ; free physical = 4317 ; free virtual = 12802
+Wrote PlaceStorage: Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3611.211 ; gain = 0.000 ; free physical = 4260 ; free virtual = 12794
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.11 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3611.211 ; gain = 0.000 ; free physical = 4252 ; free virtual = 12794
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3611.211 ; gain = 0.000 ; free physical = 4252 ; free virtual = 12795
+Write Physdb Complete: Time (s): cpu = 00:00:06 ; elapsed = 00:00:02 . Memory (MB): peak = 3611.211 ; gain = 44.375 ; free physical = 4252 ; free virtual = 12795
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/impl_1/drone_block_design_wrapper_routed.dcp' has been generated.
 Command: write_bitstream -force drone_block_design_wrapper.bit
 Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
 Running DRC as a precondition to command write_bitstream
-INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1704] No user IP repositories specified
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/xilinx/2025.2/data/ip'.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
 INFO: [DRC 23-27] Running DRC with 8 threads
 INFO: [Vivado 12-3199] DRC finished with 0 Errors
 INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
@@ -94,7 +1243,7 @@ Creating bitstream...
 Writing bitstream ./drone_block_design_wrapper.bit...
 INFO: [Vivado 12-1842] Bitgen Completed Successfully.
 INFO: [Common 17-83] Releasing license: Implementation
-22 Infos, 15 Warnings, 0 Critical Warnings and 0 Errors encountered.
+414 Infos, 22 Warnings, 1 Critical Warnings and 0 Errors encountered.
 write_bitstream completed successfully
-write_bitstream: Time (s): cpu = 00:00:06 ; elapsed = 00:00:24 . Memory (MB): peak = 2836.914 ; gain = 438.402 ; free physical = 3280 ; free virtual = 15023
-INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 00:23:31 2026...
+write_bitstream: Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 4044.055 ; gain = 432.844 ; free physical = 3896 ; free virtual = 12368
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 10:10:29 2026...

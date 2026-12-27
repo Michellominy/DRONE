@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-| Date             : Sun Dec 27 00:10:02 2026
+| Date             : Sun Dec 27 10:09:53 2026
 | Host             : xilinx-Standard-PC-Q35-ICH9-2009 running 64-bit Ubuntu 24.04.5 LTS
 | Command          : report_power -file drone_block_design_wrapper_power_routed.rpt -pb drone_block_design_wrapper_power_summary_routed.pb -rpx drone_block_design_wrapper_power_routed.rpx
 | Design           : drone_block_design_wrapper
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 1.411        |
+| Total On-Chip Power (W)  | 2.176        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.274        |
-| Device Static (W)        | 0.138        |
+| Dynamic (W)              | 2.017        |
+| Device Static (W)        | 0.160        |
 | Effective TJA (C/W)      | 11.5         |
-| Max Ambient (C)          | 68.7         |
-| Junction Temperature (C) | 41.3         |
+| Max Ambient (C)          | 59.9         |
+| Junction Temperature (C) | 50.1         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -49,23 +49,26 @@ Table of Contents
 1.1 On-Chip Components
 ----------------------
 
-+-------------------------+-----------+----------+-----------+-----------------+
-| On-Chip                 | Power (W) | Used     | Available | Utilization (%) |
-+-------------------------+-----------+----------+-----------+-----------------+
-| Clocks                  |     0.007 |        3 |       --- |             --- |
-| Slice Logic             |     0.001 |     4466 |       --- |             --- |
-|   LUT as Logic          |     0.001 |     2082 |     53200 |            3.91 |
-|   Register              |    <0.001 |     1344 |    106400 |            1.26 |
-|   CARRY4                |    <0.001 |      277 |     13300 |            2.08 |
-|   LUT as Shift Register |    <0.001 |       73 |     17400 |            0.42 |
-|   Others                |     0.000 |      188 |       --- |             --- |
-| Signals                 |     0.003 |     3469 |       --- |             --- |
-| DSPs                    |     0.000 |        4 |       220 |            1.82 |
-| I/O                     |     0.002 |        7 |       125 |            5.60 |
-| PS7                     |     1.260 |        1 |       --- |             --- |
-| Static Power            |     0.138 |          |           |                 |
-| Total                   |     1.411 |          |           |                 |
-+-------------------------+-----------+----------+-----------+-----------------+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.129 |        3 |       --- |             --- |
+| Slice Logic              |     0.198 |   105281 |       --- |             --- |
+|   LUT as Logic           |     0.174 |    46470 |     53200 |           87.35 |
+|   CARRY4                 |     0.011 |     2681 |     13300 |           20.16 |
+|   Register               |     0.010 |    39877 |    106400 |           37.48 |
+|   LUT as Shift Register  |     0.002 |      678 |     17400 |            3.90 |
+|   LUT as Distributed RAM |     0.001 |     1112 |     17400 |            6.39 |
+|   F7/F8 Muxes            |    <0.001 |      530 |     53200 |            1.00 |
+|   Others                 |     0.000 |     5501 |       --- |             --- |
+| Signals                  |     0.308 |    85829 |       --- |             --- |
+| Block RAM                |     0.005 |       10 |       140 |            7.14 |
+| DSPs                     |     0.112 |      183 |       220 |           83.18 |
+| I/O                      |     0.004 |        7 |       125 |            5.60 |
+| PS7                      |     1.260 |        1 |       --- |             --- |
+| Static Power             |     0.160 |          |           |                 |
+| Total                    |     2.176 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
 
 
 1.2 Power Supply Summary
@@ -74,8 +77,8 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.025 |       0.012 |      0.013 |       NA    | Unspecified | NA         |
-| Vccaux    |       1.800 |     0.014 |       0.000 |      0.014 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.771 |       0.752 |      0.019 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.017 |       0.000 |      0.017 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.002 |       0.001 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -83,11 +86,11 @@ Table of Contents
 | Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccbram   |       1.000 |     0.001 |       0.000 |      0.001 |       NA    | Unspecified | NA         |
+| Vccbram   |       1.000 |     0.002 |       0.000 |      0.002 |       NA    | Unspecified | NA         |
 | MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | MGTVccaux |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
-| Vccpint   |       1.000 |     0.678 |       0.651 |      0.027 |       NA    | Unspecified | NA         |
+| Vccpint   |       1.000 |     0.687 |       0.651 |      0.036 |       NA    | Unspecified | NA         |
 | Vccpaux   |       1.800 |     0.036 |       0.026 |      0.010 |       NA    | Unspecified | NA         |
 | Vccpll    |       1.800 |     0.017 |       0.014 |      0.003 |       NA    | Unspecified | NA         |
 | Vcco_ddr  |       1.500 |     0.354 |       0.352 |      0.002 |       NA    | Unspecified | NA         |
@@ -150,14 +153,19 @@ Table of Contents
 +----------------------------+-----------+
 | Name                       | Power (W) |
 +----------------------------+-----------+
-| drone_block_design_wrapper |     1.274 |
-|   drone_block_design_i     |     1.272 |
-|     axi_mem_intercon       |     0.006 |
-|       s00_couplers         |     0.006 |
-|     flight_controller      |     0.005 |
-|       imu_0                |     0.001 |
-|       mixer_module_0       |     0.002 |
-|       motor_controller_0   |     0.001 |
+| drone_block_design_wrapper |     2.017 |
+|   drone_block_design_i     |     2.012 |
+|     axi_interconnect_0     |     0.014 |
+|       m01_couplers         |     0.008 |
+|       s00_couplers         |     0.004 |
+|       xbar                 |     0.003 |
+|     flight_controller      |     0.736 |
+|       control_manager_0    |     0.003 |
+|       imu_0                |     0.003 |
+|       mixer_module_0       |     0.013 |
+|       motor_controller_0   |     0.016 |
+|       pid_controller_0     |     0.018 |
+|       sensor_fusion_0      |     0.683 |
 |     processing_system7_0   |     1.261 |
 |       inst                 |     1.261 |
 +----------------------------+-----------+

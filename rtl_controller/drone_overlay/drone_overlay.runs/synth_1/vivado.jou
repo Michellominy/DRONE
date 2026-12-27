@@ -3,8 +3,8 @@
 # SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Sun Dec 27 00:08:38 2026
-# Process ID         : 28473
+# Start of session at: Sun Dec 27 10:04:57 2026
+# Process ID         : 55722
 # Current directory  : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/synth_1
 # Command line       : vivado -log drone_block_design_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source drone_block_design_wrapper.tcl
 # Log file           : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/synth_1/drone_block_design_wrapper.vds
@@ -19,6 +19,6 @@
 # Host memory        : 16694 MB
 # Swap memory        : 4294 MB
 # Total Virtual      : 20989 MB
-# Available Virtual  : 17679 MB
+# Available Virtual  : 15393 MB
 #-----------------------------------------------------------
 source drone_block_design_wrapper.tcl -notrace

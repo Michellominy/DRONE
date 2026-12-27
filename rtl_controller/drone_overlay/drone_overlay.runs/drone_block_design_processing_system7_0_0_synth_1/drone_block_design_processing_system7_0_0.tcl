@@ -76,13 +76,7 @@ set_property parent.project_path /home/xilinx/Documents/DRONE/rtl_controller/dro
 set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language VHDL [current_project]
-set_property ip_repo_paths {
-  /home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0
-  /home/xilinx/Documents/DRONE/rtl_controller/ip_repo/control_manager_1_0
-  /home/xilinx/Documents/DRONE/rtl_controller/ip_repo/motor_controller_1_0
-  /home/xilinx/Documents/DRONE/rtl_controller/ip_repo/imu_1_0
-  /home/xilinx/Documents/DRONE/rtl_controller/ip_repo
-} [current_project]
+set_property ip_repo_paths /home/xilinx/Documents/DRONE/rtl_controller/ip_repo [current_project]
 update_ip_catalog
 set_property ip_output_repo /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]

@@ -2,18 +2,18 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
-// Date        : Thu Oct 29 12:33:50 2026
+// Date        : Sun Dec 27 00:45:15 2026
 // Host        : xilinx-Standard-PC-Q35-ICH9-2009 running 64-bit Ubuntu 24.04.5 LTS
 // Command     : write_verilog -force -mode funcsim -rename_top drone_block_design_util_ds_buf_1_0 -prefix
-//               drone_block_design_util_ds_buf_1_0_ drone_block_design_util_ds_buf_1_0_sim_netlist.v
-// Design      : drone_block_design_util_ds_buf_1_0
+//               drone_block_design_util_ds_buf_1_0_ drone_block_design_util_ds_buf_0_0_sim_netlist.v
+// Design      : drone_block_design_util_ds_buf_0_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
 // Device      : xc7z020clg400-1
 // --------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CHECK_LICENSE_TYPE = "drone_block_design_util_ds_buf_1_0,util_ds_buf,{}" *) (* downgradeipidentifiedwarnings = "yes" *) (* x_core_info = "util_ds_buf,Vivado 2025.2" *) 
+(* CHECK_LICENSE_TYPE = "drone_block_design_util_ds_buf_0_0,util_ds_buf,{}" *) (* downgradeipidentifiedwarnings = "yes" *) (* x_core_info = "util_ds_buf,Vivado 2025.2" *) 
 (* NotValidForBitStream *)
 module drone_block_design_util_ds_buf_1_0
    (IOBUF_IO_T,
@@ -22,7 +22,7 @@ module drone_block_design_util_ds_buf_1_0
     IOBUF_IO_IO);
   input [0:0]IOBUF_IO_T;
   (* x_interface_info = "xilinx.com:signal:clock:1.0 IOBUF_IO_I CLK" *) (* x_interface_mode = "slave IOBUF_IO_I" *) (* x_interface_parameter = "XIL_INTERFACENAME IOBUF_IO_I, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, INSERT_VIP 0" *) input [0:0]IOBUF_IO_I;
-  (* x_interface_info = "xilinx.com:signal:clock:1.0 IOBUF_IO_O CLK" *) (* x_interface_mode = "master IOBUF_IO_O" *) (* x_interface_parameter = "XIL_INTERFACENAME IOBUF_IO_O, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN drone_block_design_util_ds_buf_1_0_IOBUF_IO_O, INSERT_VIP 0" *) output [0:0]IOBUF_IO_O;
+  (* x_interface_info = "xilinx.com:signal:clock:1.0 IOBUF_IO_O CLK" *) (* x_interface_mode = "master IOBUF_IO_O" *) (* x_interface_parameter = "XIL_INTERFACENAME IOBUF_IO_O, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN drone_block_design_util_ds_buf_0_0_IOBUF_IO_O, INSERT_VIP 0" *) output [0:0]IOBUF_IO_O;
   inout [0:0]IOBUF_IO_IO;
 
   (* DRIVE = "12" *) (* IBUF_LOW_PWR *) (* SLEW = "SLOW" *) wire [0:0]IOBUF_IO_I;

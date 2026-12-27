@@ -2,7 +2,7 @@
    "ActiveEmotionalView":"Default View",
    "Default View_Layers":"/flight_controller/util_ds_buf_3_IOBUF_IO_O:true|/flight_controller/S_AXI_ARESETN_1:true|/flight_controller/control_manager_0_reset_states:true|/flight_controller/util_ds_buf_2_IOBUF_IO_O:true|/flight_controller/util_ds_buf_0_IOBUF_IO_O:true|/flight_controller/S_AXI_ACLK_1:true|/flight_controller/util_ds_buf_1_IOBUF_IO_O:true|",
    "Default View_ScaleFactor":"0.687908",
-   "Default View_TopLeft":"-260,-45",
+   "Default View_TopLeft":"-387,-45",
    "Display-IntfAXI4Lite":"true",
    "Display-IntfAXIStream":"true",
    "Display-PortTypeClock":"true",
@@ -16,75 +16,67 @@
    "Interrupt and AXI-4 Lite_TopLeft":"-323,-361",
    "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
 #  -string -flagsOSRD
-preplace port S_AXI -pg 1 -lvl 0 -x -10 -y 170 -defaultsOSRD
-preplace port port-id_S_AXI_ACLK -pg 1 -lvl 0 -x -10 -y 200 -defaultsOSRD
-preplace port port-id_S_AXI_ARESETN -pg 1 -lvl 0 -x -10 -y 230 -defaultsOSRD
-preplace port port-id_imu_int_0 -pg 1 -lvl 0 -x -10 -y 760 -defaultsOSRD
-preplace portBus imu_scl -pg 1 -lvl 7 -x 2380 -y 820 -defaultsOSRD
-preplace portBus imu_sda -pg 1 -lvl 7 -x 2380 -y 970 -defaultsOSRD
-preplace portBus motor_pins_0 -pg 1 -lvl 7 -x 2380 -y 500 -defaultsOSRD
-preplace inst sensor_fusion_0 -pg 1 -lvl 3 -x 920 -y 720 -defaultsOSRD
-preplace inst pid_controller_0 -pg 1 -lvl 4 -x 1380 -y 230 -defaultsOSRD
-preplace inst mixer_module_0 -pg 1 -lvl 5 -x 1820 -y 400 -defaultsOSRD
-preplace inst util_ds_buf_0 -pg 1 -lvl 6 -x 2210 -y 810 -defaultsOSRD
-preplace inst util_ds_buf_1 -pg 1 -lvl 6 -x 2210 -y 960 -defaultsOSRD
-preplace inst xlconstant_0 -pg 1 -lvl 5 -x 1820 -y 970 -defaultsOSRD
-preplace inst xlconstant_1 -pg 1 -lvl 5 -x 1820 -y 820 -defaultsOSRD
-preplace inst imu_0 -pg 1 -lvl 2 -x 610 -y 770 -defaultsOSRD
-preplace inst motor_controller_0 -pg 1 -lvl 6 -x 2210 -y 500 -defaultsOSRD
-preplace inst control_manager_0 -pg 1 -lvl 1 -x 270 -y 280 -defaultsOSRD
-preplace netloc Net 1 6 1 NJ 820
-preplace netloc Net1 1 6 1 NJ 970
-preplace netloc S_AXI_ACLK_1 1 0 6 10 650 500 650 760 500 1160 500 1600 260 2060J
-preplace netloc S_AXI_ARESETN_1 1 0 6 20 660 480J 660 770 510 1170 510 1590 250 2070J
-preplace netloc control_manager_0_adj_throttle_m1 1 1 4 NJ 420 NJ 420 1180J 480 1610
-preplace netloc control_manager_0_adj_throttle_m2 1 1 4 NJ 440 NJ 440 1190J 460 1580
-preplace netloc control_manager_0_adj_throttle_m3 1 1 4 NJ 460 NJ 460 1150J 520 1630
-preplace netloc control_manager_0_adj_throttle_m4 1 1 4 NJ 480 NJ 480 1140J 490 1620
-preplace netloc control_manager_0_e_stop_out 1 1 5 460J 520 NJ 520 1120J 530 1570J 550 2070
-preplace netloc control_manager_0_fusion_ap_start 1 1 2 NJ 60 750
-preplace netloc control_manager_0_imu_start_init 1 1 1 450 120n
-preplace netloc control_manager_0_kd_pitch 1 1 3 NJ 320 NJ 320 N
-preplace netloc control_manager_0_kd_roll 1 1 3 NJ 260 NJ 260 N
-preplace netloc control_manager_0_kd_yaw 1 1 3 NJ 380 NJ 380 N
-preplace netloc control_manager_0_ki_pitch 1 1 3 NJ 300 NJ 300 N
-preplace netloc control_manager_0_ki_roll 1 1 3 NJ 240 NJ 240 N
-preplace netloc control_manager_0_ki_yaw 1 1 3 NJ 360 NJ 360 N
-preplace netloc control_manager_0_kp_pitch 1 1 3 NJ 280 NJ 280 N
-preplace netloc control_manager_0_kp_roll 1 1 3 NJ 220 NJ 220 N
-preplace netloc control_manager_0_kp_yaw 1 1 3 NJ 340 NJ 340 N
-preplace netloc control_manager_0_mixer_ap_start 1 1 4 NJ 100 NJ 100 1100J 470 1570
-preplace netloc control_manager_0_pca_start_init 1 1 5 470J 530 NJ 530 1110J 540 NJ 540 2050
-preplace netloc control_manager_0_pid_ap_start 1 1 3 NJ 80 NJ 80 N
-preplace netloc control_manager_0_reset_states 1 1 3 NJ 400 NJ 400 N
-preplace netloc control_manager_0_setpoint_pitch 1 1 3 NJ 180 NJ 180 N
-preplace netloc control_manager_0_setpoint_roll 1 1 3 NJ 160 NJ 160 N
-preplace netloc control_manager_0_setpoint_yaw 1 1 3 NJ 200 NJ 200 N
-preplace netloc imu_0_ready 1 0 3 30 900 NJ 900 720
-preplace netloc imu_0_scl_t 1 2 4 730 580 NJ 580 NJ 580 2070J
-preplace netloc imu_0_sda_t 1 2 4 770 870 NJ 870 1630J 900 2030J
-preplace netloc imu_int_0_1 1 0 2 NJ 760 NJ
-preplace netloc mixer_module_0_motor_1 1 0 6 120 560 NJ 560 NJ 560 NJ 560 NJ 560 2040
-preplace netloc mixer_module_0_motor_2 1 0 6 90 590 440J 570 NJ 570 NJ 570 NJ 570 2030
-preplace netloc mixer_module_0_motor_3 1 0 6 80 600 460J 590 720J 550 1110J 590 NJ 590 2020
-preplace netloc mixer_module_0_motor_4 1 0 6 70 610 470J 600 NJ 600 NJ 600 NJ 600 2010
-preplace netloc motor_controller_0_motor_pins 1 6 1 2360J 500n
-preplace netloc motor_controller_0_ready 1 0 7 60 620 480J 610 NJ 610 NJ 610 NJ 610 NJ 610 2350
-preplace netloc sensor_fusion_0_dt 1 0 4 110 570 420J 490 NJ 490 1100
-preplace netloc sensor_fusion_0_pitch 1 0 4 50 630 490J 620 NJ 620 1070
-preplace netloc sensor_fusion_0_roll 1 0 4 100 580 430J 540 NJ 540 1080
-preplace netloc sensor_fusion_0_yaw 1 0 4 40 640 500J 630 740J 590 1090
-preplace netloc util_ds_buf_0_IOBUF_IO_O 1 1 6 500 880 NJ 880 NJ 880 NJ 880 NJ 880 2350
-preplace netloc util_ds_buf_1_IOBUF_IO_O 1 1 6 460 890 NJ 890 NJ 890 NJ 890 NJ 890 2350
-preplace netloc xlconstant_0_dout 1 5 1 NJ 970
-preplace netloc xlconstant_1_dout 1 5 1 NJ 820
-preplace netloc S_AXI_1 1 0 1 10J 160n
-preplace netloc imu_0_m_axis 1 2 1 750 720n
-preplace netloc mixer_module_0_motor_out 1 5 1 2050 360n
-preplace netloc pid_controller_0_correction_out 1 4 1 1630 230n
-preplace netloc sensor_fusion_0_fusion_out 1 3 1 1130 100n
-levelinfo -pg 1 -10 270 610 920 1380 1820 2210 2380
-pagesize -pg 1 -db -bbox -sgen -160 0 2560 1030
+preplace port S_AXI -pg 1 -lvl 0 -x 0 -y -150 -defaultsOSRD
+preplace port port-id_S_AXI_ACLK -pg 1 -lvl 0 -x 0 -y 200 -defaultsOSRD
+preplace port port-id_S_AXI_ARESETN -pg 1 -lvl 0 -x 0 -y 230 -defaultsOSRD
+preplace port port-id_imu_int_0 -pg 1 -lvl 0 -x 0 -y 760 -defaultsOSRD
+preplace portBus imu_scl -pg 1 -lvl 6 -x 2570 -y 820 -defaultsOSRD
+preplace portBus imu_sda -pg 1 -lvl 6 -x 2570 -y 970 -defaultsOSRD
+preplace portBus motor_pins_0 -pg 1 -lvl 6 -x 2570 -y 500 -defaultsOSRD
+preplace inst sensor_fusion_0 -pg 1 -lvl 2 -x 730 -y 750 -defaultsOSRD
+preplace inst pid_controller_0 -pg 1 -lvl 3 -x 1290 -y 240 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 5 -x 2140 -y 810 -defaultsOSRD
+preplace inst util_ds_buf_1 -pg 1 -lvl 5 -x 2140 -y 960 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 4 -x 1730 -y 810 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 4 -x 1730 -y 1070 -defaultsOSRD
+preplace inst control_manager_0 -pg 1 -lvl 1 -x 300 -y -30 -defaultsOSRD
+preplace inst mixer_module_0 -pg 1 -lvl 4 -x 1730 -y 330 -defaultsOSRD
+preplace inst motor_controller_0 -pg 1 -lvl 5 -x 2140 -y 270 -defaultsOSRD
+preplace inst imu_0 -pg 1 -lvl 1 -x 300 -y 760 -defaultsOSRD
+preplace netloc Net 1 5 1 NJ 820
+preplace netloc Net1 1 5 1 NJ 970
+preplace netloc S_AXI_ACLK_1 1 0 5 60 290 560 130 1030 10 1510 150 1980
+preplace netloc S_AXI_ARESETN_1 1 0 5 70 300 570 150 1020 -30 1540 160 1960
+preplace netloc xlconstant_1_dout 1 4 1 1990 810n
+preplace netloc xlconstant_0_dout 1 4 1 1940 970n
+preplace netloc control_manager_0_kd_yaw 1 1 2 NJ 70 950
+preplace netloc control_manager_0_ki_yaw 1 1 2 NJ 50 960
+preplace netloc control_manager_0_kp_yaw 1 1 2 NJ 30 970
+preplace netloc control_manager_0_kd_pitch 1 1 2 NJ 10 980
+preplace netloc control_manager_0_ki_pitch 1 1 2 NJ -10 990
+preplace netloc control_manager_0_kp_pitch 1 1 2 NJ -30 1010
+preplace netloc control_manager_0_kd_roll 1 1 2 NJ -50 930
+preplace netloc control_manager_0_ki_roll 1 1 2 NJ -70 1050
+preplace netloc control_manager_0_kp_roll 1 1 2 NJ -90 1060
+preplace netloc control_manager_0_setpoint_yaw 1 1 2 NJ -110 1070
+preplace netloc control_manager_0_setpoint_pitch 1 1 2 NJ -130 1080
+preplace netloc control_manager_0_setpoint_roll 1 1 2 NJ -150 1090
+preplace netloc control_manager_0_reset_states 1 1 2 NJ 90 940
+preplace netloc control_manager_0_pid_ap_start 1 1 2 NJ -230 1100
+preplace netloc sensor_fusion_0_roll 1 0 3 90 280 NJ 280 890
+preplace netloc sensor_fusion_0_pitch 1 0 3 130 260 NJ 260 900
+preplace netloc sensor_fusion_0_yaw 1 0 3 110 270 NJ 270 910
+preplace netloc sensor_fusion_0_dt 1 0 3 150 250 NJ 250 920
+preplace netloc control_manager_0_fusion_ap_start 1 1 1 490J -250n
+preplace netloc control_manager_0_mixer_ap_start 1 1 3 NJ -210 NJ -210 1550
+preplace netloc control_manager_0_adj_throttle_m1 1 1 3 460J -20 NJ -20 1520
+preplace netloc control_manager_0_adj_throttle_m2 1 1 3 480J 0 NJ 0 1480
+preplace netloc control_manager_0_adj_throttle_m3 1 1 3 450J -80 NJ -80 1530
+preplace netloc control_manager_0_adj_throttle_m4 1 1 3 470J -40 NJ -40 1490
+preplace netloc mixer_module_0_motor_1 1 0 5 80 -350 NJ -350 NJ -350 NJ -350 1910
+preplace netloc mixer_module_0_motor_2 1 0 5 100 -340 NJ -340 NJ -340 NJ -340 1920
+preplace netloc mixer_module_0_motor_3 1 0 5 120 -330 NJ -330 NJ -330 NJ -330 1930
+preplace netloc mixer_module_0_motor_4 1 0 5 140 -310 NJ -310 NJ -310 NJ -310 1940
+preplace netloc control_manager_0_e_stop_out 1 1 4 500J 20 1000J -50 NJ -50 1970
+preplace netloc control_manager_0_pca_start_init 1 1 4 NJ -170 NJ -170 NJ -170 1990
+preplace netloc motor_controller_0_ready 1 0 6 130 -320 NJ -320 NJ -320 NJ -320 NJ -320 2290
+preplace netloc motor_controller_0_motor_pins 1 5 1 2290 280n
+preplace netloc sensor_fusion_0_fusion_out 1 2 1 1040 110n
+preplace netloc S_AXI_1 1 0 1 N -150
+preplace netloc pid_controller_0_correction_out 1 3 1 1500 240n
+preplace netloc mixer_module_0_motor_out 1 4 1 1950 230n
+levelinfo -pg 1 0 300 730 1290 1730 2140 2570
+pagesize -pg 1 -db -bbox -sgen -270 -360 3010 1170
 "
 }
 0

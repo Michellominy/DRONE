@@ -1,0 +1,310 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Dec 27 09:54:32 2026
+# Process ID         : 50383
+# Current directory  : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_motor_controller_0_2_synth_1
+# Command line       : vivado -log drone_block_design_motor_controller_0_2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source drone_block_design_motor_controller_0_2.tcl
+# Log file           : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_motor_controller_0_2_synth_1/drone_block_design_motor_controller_0_2.vds
+# Journal file       : /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_motor_controller_0_2_synth_1/vivado.jou
+# Running On         : xilinx-Standard-PC-Q35-ICH9-2009
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen 5 9600X 6-Core Processor
+# CPU Frequency      : 3899.996 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 16694 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20989 MB
+# Available Virtual  : 15765 MB
+#-----------------------------------------------------------
+source drone_block_design_motor_controller_0_2.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/xilinx/Documents/DRONE/rtl_controller/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/xilinx/2025.2/data/ip'.
+Command: synth_design -top drone_block_design_motor_controller_0_2 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 50417
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2235.984 ; gain = 491.156 ; free physical = 5621 ; free virtual = 13885
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'drone_block_design_motor_controller_0_2' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_motor_controller_0_2/synth/drone_block_design_motor_controller_0_2.vhd:70]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter PWM_FREQ bound to: 400 - type: integer 
+	Parameter MIN_ALLOWED_MOTOR_US bound to: 1100 - type: integer 
+	Parameter MAX_ALLOWED_MOTOR_US bound to: 1250 - type: integer 
+	Parameter MIN_MOTOR_US bound to: 1000 - type: integer 
+	Parameter MAX_MOTOR_US bound to: 2000 - type: integer 
+INFO: [Synth 8-3491] module 'motor_controller' declared at '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/b602/d0e1/motor_controller.vhd:5' bound to instance 'U0' of component 'motor_controller' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_motor_controller_0_2/synth/drone_block_design_motor_controller_0_2.vhd:113]
+INFO: [Synth 8-638] synthesizing module 'motor_controller' [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/b602/d0e1/motor_controller.vhd:37]
+WARNING: [Synth 8-7193] Integer conversion function is truncating input [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/b602/d0e1/motor_controller.vhd:110]
+WARNING: [Synth 8-7193] Integer conversion function is truncating input [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/b602/d0e1/motor_controller.vhd:110]
+WARNING: [Synth 8-7193] Integer conversion function is truncating input [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/b602/d0e1/motor_controller.vhd:110]
+WARNING: [Synth 8-7193] Integer conversion function is truncating input [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/b602/d0e1/motor_controller.vhd:110]
+INFO: [Synth 8-256] done synthesizing module 'motor_controller' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ipshared/b602/d0e1/motor_controller.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'drone_block_design_motor_controller_0_2' (0#1) [/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/ip/drone_block_design_motor_controller_0_2/synth/drone_block_design_motor_controller_0_2.vhd:70]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2326.922 ; gain = 582.094 ; free physical = 5519 ; free virtual = 13784
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2341.766 ; gain = 596.938 ; free physical = 5517 ; free virtual = 13782
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2341.766 ; gain = 596.938 ; free physical = 5517 ; free virtual = 13782
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2341.766 ; gain = 0.000 ; free physical = 5517 ; free virtual = 13782
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2455.504 ; gain = 0.000 ; free physical = 5516 ; free virtual = 13781
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2455.539 ; gain = 0.000 ; free physical = 5516 ; free virtual = 13781
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2455.539 ; gain = 710.711 ; free physical = 5530 ; free virtual = 13795
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2463.508 ; gain = 718.680 ; free physical = 5530 ; free virtual = 13795
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2463.508 ; gain = 718.680 ; free physical = 5530 ; free virtual = 13795
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'motor_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                s_uninit |                               00 |                               00
+             s_arm_delay |                               01 |                               01
+                  s_idle |                               10 |                               10
+                 s_estop |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'motor_controller'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2463.508 ; gain = 718.680 ; free physical = 5528 ; free virtual = 13794
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 8     
+	   2 Input   31 Bit       Adders := 4     
+	   2 Input   29 Bit       Adders := 1     
++---Registers : 
+	               29 Bit    Registers := 1     
+	               18 Bit    Registers := 4     
+	                4 Bit    Registers := 1     
++---Multipliers : 
+	               9x32  Multipliers := 4     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 12    
+	   2 Input   31 Bit        Muxes := 4     
+	   2 Input   29 Bit        Muxes := 2     
+	   4 Input   29 Bit        Muxes := 1     
+	   2 Input   18 Bit        Muxes := 12    
+	   4 Input   18 Bit        Muxes := 4     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 4     
+	   2 Input    1 Bit        Muxes := 6     
+	   4 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP q16_to_ticks, operation Mode is: A*(B:0x64).
+DSP Report: operator q16_to_ticks is absorbed into DSP q16_to_ticks.
+DSP Report: Generating DSP q16_to_ticks, operation Mode is: A*(B:0x64).
+DSP Report: operator q16_to_ticks is absorbed into DSP q16_to_ticks.
+DSP Report: Generating DSP q16_to_ticks, operation Mode is: A*(B:0x64).
+DSP Report: operator q16_to_ticks is absorbed into DSP q16_to_ticks.
+DSP Report: Generating DSP q16_to_ticks, operation Mode is: A*(B:0x64).
+DSP Report: operator q16_to_ticks is absorbed into DSP q16_to_ticks.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2463.508 ; gain = 718.680 ; free physical = 5529 ; free virtual = 13794
+---------------------------------------------------------------------------------
+ Sort Area is  q16_to_ticks_0 : 0 0 : 436 436 : Used 1 time 0
+ Sort Area is  q16_to_ticks_2 : 0 0 : 436 436 : Used 1 time 0
+ Sort Area is  q16_to_ticks_3 : 0 0 : 436 436 : Used 1 time 0
+ Sort Area is  q16_to_ticks_4 : 0 0 : 436 436 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|motor_controller | A*(B:0x64)  | 18     | 8      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|motor_controller | A*(B:0x64)  | 18     | 8      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|motor_controller | A*(B:0x64)  | 18     | 8      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|motor_controller | A*(B:0x64)  | 18     | 8      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2463.508 ; gain = 718.680 ; free physical = 5529 ; free virtual = 13794
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2463.508 ; gain = 718.680 ; free physical = 5529 ; free virtual = 13794
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.320 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.320 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.320 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.320 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.320 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.320 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|motor_controller | A*B         | 30     | 7      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|motor_controller | A*B         | 30     | 7      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|motor_controller | A*B         | 30     | 7      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|motor_controller | A*B         | 30     | 7      | -      | -      | 26     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY4  |   240|
+|2     |DSP48E1 |     4|
+|3     |LUT1    |   118|
+|4     |LUT2    |   382|
+|5     |LUT3    |   619|
+|6     |LUT4    |   290|
+|7     |LUT5    |   228|
+|8     |LUT6    |   104|
+|9     |FDRE    |   101|
+|10    |FDSE    |    24|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.320 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2547.320 ; gain = 688.719 ; free physical = 5428 ; free virtual = 13694
+Synthesis Optimization Complete : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2547.328 ; gain = 802.492 ; free physical = 5428 ; free virtual = 13694
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2565.133 ; gain = 0.000 ; free physical = 5581 ; free virtual = 13847
+INFO: [Netlist 29-17] Analyzing 244 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'drone_block_design_motor_controller_0_2' is not ideal for floorplanning, since the cellview 'motor_controller' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2685.770 ; gain = 0.000 ; free physical = 5485 ; free virtual = 13751
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 4c6d115c
+INFO: [Common 17-83] Releasing license: Synthesis
+25 Infos, 5 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:12 . Memory (MB): peak = 2685.805 ; gain = 1065.867 ; free physical = 5485 ; free virtual = 13750
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1798.760; main = 1798.760; forked = 0.000
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 2685.773; main = 2685.773; forked = 0.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2709.781 ; gain = 0.000 ; free physical = 5485 ; free virtual = 13750
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_motor_controller_0_2_synth_1/drone_block_design_motor_controller_0_2.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP drone_block_design_motor_controller_0_2, cache-ID = f9d343a0a5778318
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2709.781 ; gain = 0.000 ; free physical = 5484 ; free virtual = 13752
+INFO: [Common 17-1381] The checkpoint '/home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.runs/drone_block_design_motor_controller_0_2_synth_1/drone_block_design_motor_controller_0_2.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file drone_block_design_motor_controller_0_2_utilization_synth.rpt -pb drone_block_design_motor_controller_0_2_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 09:54:46 2026...

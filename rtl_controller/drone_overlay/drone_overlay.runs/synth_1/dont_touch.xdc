@@ -9,9 +9,6 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block
 # IP: bd/drone_block_design/ip/drone_block_design_processing_system7_0_0/drone_block_design_processing_system7_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_processing_system7_0_0 || ORIG_REF_NAME==drone_block_design_processing_system7_0_0} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_0/drone_block_design_axi_mem_intercon_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_axi_mem_intercon_0 || ORIG_REF_NAME==drone_block_design_axi_mem_intercon_0} -quiet] -quiet
-
 # IP: bd/drone_block_design/ip/drone_block_design_rst_ps7_0_100M_2/drone_block_design_rst_ps7_0_100M_2.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_rst_ps7_0_100M_2 || ORIG_REF_NAME==drone_block_design_rst_ps7_0_100M_2} -quiet] -quiet
 
@@ -21,31 +18,43 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block
 # IP: bd/drone_block_design/ip/drone_block_design_pid_controller_0_0/drone_block_design_pid_controller_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_pid_controller_0_0 || ORIG_REF_NAME==drone_block_design_pid_controller_0_0} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_mixer_module_0_0/drone_block_design_mixer_module_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_mixer_module_0_0 || ORIG_REF_NAME==drone_block_design_mixer_module_0_0} -quiet] -quiet
-
 # IP: bd/drone_block_design/ip/drone_block_design_util_ds_buf_0_0/drone_block_design_util_ds_buf_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_util_ds_buf_0_0 || ORIG_REF_NAME==drone_block_design_util_ds_buf_0_0} -quiet] -quiet
 
 # IP: bd/drone_block_design/ip/drone_block_design_util_ds_buf_1_0/drone_block_design_util_ds_buf_1_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_util_ds_buf_1_0 || ORIG_REF_NAME==drone_block_design_util_ds_buf_1_0} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_xlconstant_0_0/drone_block_design_xlconstant_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_xlconstant_0_0 || ORIG_REF_NAME==drone_block_design_xlconstant_0_0} -quiet] -quiet
+# IP: bd/drone_block_design/ip/drone_block_design_xlconstant_1_1/drone_block_design_xlconstant_1_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_xlconstant_1_1 || ORIG_REF_NAME==drone_block_design_xlconstant_1_1} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_xlconstant_1_0/drone_block_design_xlconstant_1_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_xlconstant_1_0 || ORIG_REF_NAME==drone_block_design_xlconstant_1_0} -quiet] -quiet
+# IP: bd/drone_block_design/ip/drone_block_design_xlconstant_0_1/drone_block_design_xlconstant_0_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_xlconstant_0_1 || ORIG_REF_NAME==drone_block_design_xlconstant_0_1} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_imu_0_0/drone_block_design_imu_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_imu_0_0 || ORIG_REF_NAME==drone_block_design_imu_0_0} -quiet] -quiet
+# IP: bd/drone_block_design/ip/drone_block_design_control_manager_0_1/drone_block_design_control_manager_0_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_control_manager_0_1 || ORIG_REF_NAME==drone_block_design_control_manager_0_1} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_motor_controller_0_1/drone_block_design_motor_controller_0_1.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_motor_controller_0_1 || ORIG_REF_NAME==drone_block_design_motor_controller_0_1} -quiet] -quiet
+# IP: bd/drone_block_design/ip/drone_block_design_mixer_module_0_1/drone_block_design_mixer_module_0_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_mixer_module_0_1 || ORIG_REF_NAME==drone_block_design_mixer_module_0_1} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_control_manager_0_0/drone_block_design_control_manager_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_control_manager_0_0 || ORIG_REF_NAME==drone_block_design_control_manager_0_0} -quiet] -quiet
+# IP: bd/drone_block_design/ip/drone_block_design_motor_controller_0_2/drone_block_design_motor_controller_0_2.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_motor_controller_0_2 || ORIG_REF_NAME==drone_block_design_motor_controller_0_2} -quiet] -quiet
 
-# IP: bd/drone_block_design/ip/drone_block_design_axi_mem_intercon_imp_auto_us_0/drone_block_design_axi_mem_intercon_imp_auto_us_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_axi_mem_intercon_imp_auto_us_0 || ORIG_REF_NAME==drone_block_design_axi_mem_intercon_imp_auto_us_0} -quiet] -quiet
+# IP: bd/drone_block_design/ip/drone_block_design_imu_0_2/drone_block_design_imu_0_2.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_imu_0_2 || ORIG_REF_NAME==drone_block_design_imu_0_2} -quiet] -quiet
+
+# IP: bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_xbar_0/drone_block_design_axi_interconnect_0_imp_xbar_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_axi_interconnect_0_imp_xbar_0 || ORIG_REF_NAME==drone_block_design_axi_interconnect_0_imp_xbar_0} -quiet] -quiet
+
+# IP: bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_us_0/drone_block_design_axi_interconnect_0_imp_auto_us_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_axi_interconnect_0_imp_auto_us_0 || ORIG_REF_NAME==drone_block_design_axi_interconnect_0_imp_auto_us_0} -quiet] -quiet
+
+# IP: bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_ds_0/drone_block_design_axi_interconnect_0_imp_auto_ds_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_axi_interconnect_0_imp_auto_ds_0 || ORIG_REF_NAME==drone_block_design_axi_interconnect_0_imp_auto_ds_0} -quiet] -quiet
+
+# IP: bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_imp_auto_pc_0/drone_block_design_axi_interconnect_0_imp_auto_pc_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_axi_interconnect_0_imp_auto_pc_0 || ORIG_REF_NAME==drone_block_design_axi_interconnect_0_imp_auto_pc_0} -quiet] -quiet
+
+# IP: bd/drone_block_design/ip/drone_block_design_axi_interconnect_0_0/drone_block_design_axi_interconnect_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==drone_block_design_axi_interconnect_0_0 || ORIG_REF_NAME==drone_block_design_axi_interconnect_0_0} -quiet] -quiet
 
 # XDC: /home/xilinx/Documents/DRONE/rtl_controller/drone_overlay/drone_overlay.gen/sources_1/bd/drone_block_design/drone_block_design_ooc.xdc
